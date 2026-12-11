@@ -274,7 +274,14 @@ export default function App() {
       <div className="sidebar-bottom"><span className="leaf-line"><Icon name="leaf" size={17} /> Cropwise price intelligence</span><span>Crop Price Prediction · v1.0</span></div>
     </aside>
     <main className="main-content">
-      <header className="topbar"><div className="mobile-brand"><span className="brand-mark"><Icon name="leaf" size={20} /></span><strong>Cropwise</strong></div><div className="breadcrumb">Cropwise <span>/</span> {pageName}</div><button className={`api-status api-${apiState}`} onClick={checkHealth} type="button" aria-label={`API status ${apiState}; click to check again`}><span className="status-light" /><span>{apiState === 'checking' ? 'Connecting' : apiState === 'online' ? 'API connected' : 'API unavailable'}</span>{apiState === 'offline' && <span aria-hidden="true">↻</span>}</button></header>
+      <header className="topbar">
+        <div className="mobile-brand">
+          <span className="brand-mark">
+            <Icon name="leaf" size={20} />
+          </span>
+          <strong>Cropwise</strong>
+        </div>
+        <div className="breadcrumb">Cropwise <span>/</span> {pageName}</div></header>
       {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} selectedSeries={selectedSeries} onMarkets={() => setPage('markets')} />}
       {page === 'forecast' && <ForecastPage {...{ apiState, checkHealth, commodities, commodity, setCommodity, market, setMarket, markets, variety, setVariety, varieties, horizon, setHorizon, loading, catalogError, predictionError, result, setResult, setPredictionError, canPredict, handlePrediction }} />}
       {page === 'markets' && <Suspense fallback={<section className="panel loading-page" role="status">Loading market price tools…</section>}><MarketPricesPage commodities={commodities} /></Suspense>}
