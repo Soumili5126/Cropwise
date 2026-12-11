@@ -1,0 +1,123 @@
+name: Deploy main to VPS
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-vps-main
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pushed commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Build frontend assets
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Package commit and built frontend
+        run: |
+          mkdir -p "$RUNNER_TEMP/deploy-source"
+          git archive --format=tar.gz "$GITHUB_SHA" | tar -xz -C "$RUNNER_TEMP/deploy-source"
+          mkdir -p "$RUNNER_TEMP/deploy-source/frontend/dist"
+          cp -a frontend/dist/. "$RUNNER_TEMP/deploy-source/frontend/dist/"
+
+      - name: Sync commit to the existing project directory
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_SSH_PASSPHRASE: ${{ secrets.VPS_SSH_PASSPHRASE }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          : "${VPS_HOST:?Missing repository secret VPS_HOST}"
+          : "${VPS_SSH_KEY:?Missing repository secret VPS_SSH_KEY}"
+          : "${VPS_USER:?Missing repository secret VPS_USER}"
+          if [[ ! "$VPS_HOST" =~ ^[A-Za-z0-9.-]+$ ]]; then
+            echo "VPS_HOST must be a hostname or IPv4 address."
+            exit 1
+          fi
+          if [[ ! "$VPS_USER" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "VPS_USER contains unsupported characters."
+            exit 1
+          fi
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$VPS_SSH_KEY" | tr -d '\r' > "$HOME/.ssh/vps_deploy_key"
+          chmod 600 "$HOME/.ssh/vps_deploy_key"
+
+          cat > "$RUNNER_TEMP/ssh-askpass" <<'ASKPASS'
+          #!/bin/sh
+          printf '%s\n' "$VPS_SSH_PASSPHRASE"
+          ASKPASS
+          chmod 700 "$RUNNER_TEMP/ssh-askpass"
+
+          eval "$(ssh-agent -s)"
+          trap 'ssh-agent -k >/dev/null' EXIT
+          DISPLAY=:0 SSH_ASKPASS="$RUNNER_TEMP/ssh-askpass" SSH_ASKPASS_REQUIRE=force \
+            ssh-add "$HOME/.ssh/vps_deploy_key" </dev/null
+
+          ssh-keyscan -H "$VPS_HOST" >> "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/known_hosts"
+
+          source="$RUNNER_TEMP/deploy-source/"
+          remote="$VPS_USER@$VPS_HOST"
+          destination="/var/www/html/crop-price-prediction-ai/"
+
+          ssh -o BatchMode=yes "$remote" "mkdir -p '$destination'"
+          rsync --archive --no-owner --no-group --compress --delete \
+            --exclude='/.env' \
+            --exclude='/.venv/***' \
+            --exclude='/venv/***' \
+            --exclude='/datasets/raw/***' \
+            --exclude='/datasets/processed/***' \
+            --exclude='/backend/db.sqlite3' \
+            --exclude='/backend/staticfiles/***' \
+            --exclude='/staticfiles/***' \
+            --exclude='/frontend/node_modules/***' \
+            --exclude='/**/__pycache__/***' \
+            --exclude='/.pytest_cache/***' \
+            -e 'ssh -o BatchMode=yes' \
+            "$source" "$remote:$destination"
+
+          ssh -o BatchMode=yes "$remote" sh -s -- "$destination" "$GITHUB_SHA" <<'REMOTE'
+          set -eu
+          destination=$1
+          commit=$2
+
+          cd "$destination"
+          if [ ! -x .venv/bin/python ]; then
+            echo "Missing $destination/.venv/bin/python; provision the server virtual environment first." >&2
+            exit 1
+          fi
+
+          . .venv/bin/activate
+          python -m pip install -r requirements.txt
+          python backend/manage.py makemigrations --noinput
+          python backend/manage.py migrate --noinput
+          python backend/manage.py collectstatic --noinput
+          sudo -n systemctl restart crop-price-api.service
+          printf '%s\n' "$commit" > .deployed-commit
+          printf 'Deployed commit %s to %s and restarted crop-price-api.service\n' "$commit" "$destination"
+          REMOTE
