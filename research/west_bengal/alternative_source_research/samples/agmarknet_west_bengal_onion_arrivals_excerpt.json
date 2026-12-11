@@ -1,0 +1,41 @@
+{
+  "source": "AGMARKNET Onion Commodity Profile; arrivals reported as DMI-sourced state aggregates",
+  "source_url": "https://agmarknet.gov.in/Others/Onion.pdf#page=18",
+  "retrieval_method": "bounded excerpt returned by official-source web index; direct HTTP URL currently returns the AGMARKNET 2.0 HTML application shell",
+  "sample_scope": "West Bengal state total, not Nadia and not a market-level series",
+  "sample_rows": [
+    {
+      "reporting_period": "2018-09 to 2019-08",
+      "state_exact": "West Bengal",
+      "commodity": "Onion",
+      "arrivals": 285945,
+      "unit": "tonnes",
+      "weighted_average_modal_price": 1400,
+      "price_unit": "INR per quintal"
+    },
+    {
+      "reporting_period": "2019-09 to 2020-08",
+      "state_exact": "West Bengal",
+      "commodity": "Onion",
+      "arrivals": 182396,
+      "unit": "tonnes",
+      "weighted_average_modal_price": 2753,
+      "price_unit": "INR per quintal"
+    },
+    {
+      "reporting_period": "2020-09 to 2021-08",
+      "state_exact": "West Bengal",
+      "commodity": "Onion",
+      "arrivals": 203539,
+      "unit": "tonnes",
+      "weighted_average_modal_price": 2962,
+      "price_unit": "INR per quintal"
+    }
+  ],
+  "published_at": null,
+  "row_publication_timestamp": null,
+  "market_identity": "state aggregate only; no market ID or exact market label",
+  "variety": null,
+  "raw_document_bytes_locally_preserved": false,
+  "limitation": "The indexed official report excerpt is a bounded descriptive sample with explicit tonnes and periods. The PDF body could not be downloaded from the current URL, so this JSON is an attributed transcription of the displayed rows, not a substitute for raw PDF bytes or market-level source data."
+}

@@ -1,0 +1,11 @@
+Crop,Commodity,Market,Variety,Total_Observations,Latest_Observation_Date,Days_Since_Latest,Observations_Last_30_Days,Freshness_Status,History_Status,Data_Status
+onion,Onion,Bara Bazar (Posta Bazar),Nasik,1962,2025-11-04,387,0,stale,sufficient_history,stale
+onion,Onion,Bara Bazar (Posta Bazar),Other,3094,2025-10-20,402,0,stale,sufficient_history,stale
+onion,Onion,Bara Bazar (Posta Bazar) APMC,Nasik,206,2026-11-25,1,21,fresh,sufficient_history,fresh
+onion,Onion,Bara Bazar (Posta Bazar) APMC,Other,197,2026-11-25,1,21,fresh,sufficient_history,fresh
+potato,Potato,Bara Bazar (Posta Bazar),Jyoti,2134,2025-11-03,388,0,stale,sufficient_history,stale
+potato,Potato,Bara Bazar (Posta Bazar),Other,2649,2025-10-10,412,0,stale,sufficient_history,stale
+potato,Potato,Bara Bazar (Posta Bazar) APMC,Jyoti,158,2026-11-25,1,16,fresh,sufficient_history,fresh
+potato,Potato,Bara Bazar (Posta Bazar) APMC,Other,116,2026-10-14,43,0,stale,sufficient_history,stale
+tomato,Tomato,Sealdah Koley Market,Other,4721,2025-11-05,386,0,stale,sufficient_history,stale
+tomato,Tomato,Sealdah Koley Market APMC,Other,290,2026-11-25,1,25,fresh,sufficient_history,fresh

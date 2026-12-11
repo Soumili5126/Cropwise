@@ -1,0 +1,7 @@
+variety_exact,exact_market_series,exact_market_count,observations_across_exact_markets,earliest_series_start,latest_series_end,median_of_exact_market_medians_inr_per_quintal,range_of_exact_market_medians_inr_per_quintal,summary_semantics,source_dataset,analysis_date
+Big,1,1,448,2008-02-05,2011-12-05,1432.5,0.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11
+Dry F.A.Q.,1,1,1204,2016-08-01,2025-03-06,2000.0,0.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11
+Local,5,5,538,2012-03-06,2026-10-21,1575.0,1900.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11
+Nasik,6,6,3268,2008-11-01,2026-12-08,2650.0,1000.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11
+Onion,4,4,2605,2011-12-03,2026-12-08,2000.0,3250.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11
+Other,7,7,7482,2011-03-31,2026-12-07,2200.0,1720.0,distribution across separately analyzed exact market series; observations are not merged,historical_observations.csv,2026-12-11

@@ -1,0 +1,40 @@
+{
+  "agricultural_location_status": "unmapped",
+  "historical_weather": {
+    "directory": "historical_observations/",
+    "source_status": "not_collected_no_validated_nadia_production_coordinate",
+    "use": "retrospective covariate only; not a substitute for weather known at forecast issue time"
+  },
+  "weather_forecasts": {
+    "directory": "forecasts_as_issued/",
+    "source_status": "not_collected",
+    "required_fields": [
+      "issued_at_utc",
+      "valid_date",
+      "latitude",
+      "longitude",
+      "variable",
+      "value",
+      "unit",
+      "provider",
+      "model_run",
+      "source_snapshot"
+    ],
+    "use": "only forecasts with issued_at_utc <= forecast issue time may be used"
+  },
+  "spatial_alignment": "Do not align without verified production geometry/location and documented grid-cell method.",
+  "market_arrivals": {
+    "source": "CEDA AGMARKNET quantities endpoint",
+    "grain": "market \u00d7 date \u00d7 commodity; no variety",
+    "alignment": "exact market label and date only; no fuzzy match or variety broadcast"
+  },
+  "price_data": {
+    "source": "locally preserved Data.gov.in/AGMARKNET price snapshots",
+    "grain": "market \u00d7 date \u00d7 commodity \u00d7 variety",
+    "conflicts": "exclude from price matching"
+  },
+  "production_data": {
+    "source": "official West Bengal horticulture estimates",
+    "grain": "district \u00d7 crop \u00d7 reporting year"
+  }
+}

@@ -1,0 +1,54 @@
+CROPWISE DATA REFRESH MONITORING REPORT
+Report date: 2026-11-26
+Market freshness threshold: 30 days
+Insufficient history threshold: fewer than 30 observations
+Market labels are exact; APMC and non-APMC series remain separate.
+
+LATEST REFRESH RESULT
+2026-11-26T06:23:33.158066+00:00 | success | fetched=37 accepted=37 processed=unknown added=6 duplicates=0 rejected=unknown duration=unknown crops=onion: fetched=16, accepted=16, processed=unknown, added=2, latest=2026-11-25, potato: fetched=9, accepted=9, processed=unknown, added=1, latest=2026-11-25, tomato: fetched=12, accepted=12, processed=unknown, added=3, latest=2026-11-25
+
+LAST SUCCESSFUL REFRESH
+2026-11-26T06:23:33.158066+00:00 | success | fetched=37 accepted=37 processed=unknown added=6 duplicates=0 rejected=unknown duration=unknown crops=onion: fetched=16, accepted=16, processed=unknown, added=2, latest=2026-11-25, potato: fetched=9, accepted=9, processed=unknown, added=1, latest=2026-11-25, tomato: fetched=12, accepted=12, processed=unknown, added=3, latest=2026-11-25
+
+RECENT REFRESH HISTORY
+2026-11-26T06:23:33.158066+00:00 | success | fetched=37 accepted=37 processed=unknown added=6 duplicates=0 rejected=unknown duration=unknown crops=onion: fetched=16, accepted=16, processed=unknown, added=2, latest=2026-11-25, potato: fetched=9, accepted=9, processed=unknown, added=1, latest=2026-11-25, tomato: fetched=12, accepted=12, processed=unknown, added=3, latest=2026-11-25
+2026-11-26T06:15:41.598306+00:00 | success | fetched=0 accepted=0 processed=unknown added=0 duplicates=0 rejected=unknown duration=unknown crops=onion: fetched=0, accepted=0, processed=unknown, added=0, latest=2026-11-23, potato: fetched=0, accepted=0, processed=unknown, added=0, latest=2026-11-23, tomato: fetched=0, accepted=0, processed=unknown, added=0, latest=2026-11-24
+2026-11-26T06:14:26.446107+00:00 | failed | fetched=0 accepted=0 processed=unknown added=0 duplicates=0 rejected=unknown duration=unknown crops=
+Legacy refresh entries without duration, rejected, or processed fields are shown as unknown; the audit does not infer historical values.
+
+REFRESH TOTALS
+Attempts: 3; success: 2; partial success: 0; failed: 1.
+Malformed JSONL entries skipped: 0.
+
+CROP-WISE CURRENT COVERAGE
+Potato: 5057 observations across 4 series; latest=2026-11-25; fresh=1, stale=3, missing=0, insufficient history=0
+Tomato: 5011 observations across 2 series; latest=2026-11-25; fresh=1, stale=1, missing=0, insufficient history=0
+Onion: 5459 observations across 4 series; latest=2026-11-25; fresh=2, stale=2, missing=0, insufficient history=0
+
+MARKET / VARIETY FRESHNESS
+Onion / Bara Bazar (Posta Bazar) / Nasik: observations=1962, latest=2025-11-04, age=387, last30=0, freshness=stale, history=sufficient_history, status=stale
+Onion / Bara Bazar (Posta Bazar) / Other: observations=3094, latest=2025-10-20, age=402, last30=0, freshness=stale, history=sufficient_history, status=stale
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik: observations=206, latest=2026-11-25, age=1, last30=21, freshness=fresh, history=sufficient_history, status=fresh
+Onion / Bara Bazar (Posta Bazar) APMC / Other: observations=197, latest=2026-11-25, age=1, last30=21, freshness=fresh, history=sufficient_history, status=fresh
+Potato / Bara Bazar (Posta Bazar) / Jyoti: observations=2134, latest=2025-11-03, age=388, last30=0, freshness=stale, history=sufficient_history, status=stale
+Potato / Bara Bazar (Posta Bazar) / Other: observations=2649, latest=2025-10-10, age=412, last30=0, freshness=stale, history=sufficient_history, status=stale
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti: observations=158, latest=2026-11-25, age=1, last30=16, freshness=fresh, history=sufficient_history, status=fresh
+Potato / Bara Bazar (Posta Bazar) APMC / Other: observations=116, latest=2026-10-14, age=43, last30=0, freshness=stale, history=sufficient_history, status=stale
+Tomato / Sealdah Koley Market / Other: observations=4721, latest=2025-11-05, age=386, last30=0, freshness=stale, history=sufficient_history, status=stale
+Tomato / Sealdah Koley Market APMC / Other: observations=290, latest=2026-11-25, age=1, last30=25, freshness=fresh, history=sufficient_history, status=fresh
+
+FAILED REFRESH ATTEMPTS
+2026-11-26T06:14:26.446107+00:00: API request failed after retries.
+
+PARTIAL REFRESH ATTEMPTS
+No partial refresh attempts recorded.
+
+DATA QUALITY WARNINGS
+No cleaned-dataset coverage warnings.
+
+RECOMMENDATIONS
+Investigate failed and partial refresh entries first; compare fetch, accepted, rejected, duplicate, and processed counts by crop.
+Rejected counts cover unique fetched rows not accepted by scope and preprocessing filters; exact duplicate source rows are counted separately. Processed counts are cleaned aggregate observation keys.
+For stale series, confirm the upstream API returned that exact market and variety during recent date windows; do not substitute similarly named APMC labels.
+For missing or insufficient-history series, verify market coverage and continue collecting observations before model readiness claims.
+This report reads refresh_history.jsonl and current cleaned CSVs only. It does not fetch data or alter datasets.

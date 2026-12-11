@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+backend/db.sqlite3
+backend/staticfiles/
+staticfiles/
+frontend/node_modules/
+frontend/dist/

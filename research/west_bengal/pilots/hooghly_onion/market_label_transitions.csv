@@ -1,0 +1,5 @@
+market_label_a,market_label_b,shared_normalized_name,overlapping_observation_dates,nonoverlapping_dates_a,nonoverlapping_dates_b,merged,assessment
+Champadanga,Champadanga APMC,Champadanga,5,1373,330,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Kalipur,Kalipur APMC,Kalipur,4,1355,275,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Pandua,Pandua APMC,Pandua,4,1204,342,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Sheoraphuly,Sheoraphuly APMC,Sheoraphuly,5,5256,340,False,possible label family only; overlap does not establish equivalence; exact market series remain separate

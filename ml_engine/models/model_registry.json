@@ -1,0 +1,495 @@
+{
+  "registry_version": 1,
+  "registry_status": "provisional; not production approved",
+  "model_version": "provisional-v1.0.0",
+  "selection_source": "Explicit user-provided selections based on validation and pre-test walk-forward results.",
+  "final_test_used_for_model_selection": false,
+  "models": [
+    {
+      "crop": "potato",
+      "commodity": "Potato",
+      "forecast_horizon_days": 1,
+      "selected_algorithm": "persistence",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": null,
+      "feature_columns": [
+        "Modal_Price"
+      ],
+      "encoded_model_input_columns": [],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Jyoti"
+        },
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/potato_1_day_training.csv",
+        "training_row_count": 2223,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2021-08-03",
+        "validation_row_count": 503,
+        "validation_date_start": "2021-08-05",
+        "validation_date_end": "2024-01-17",
+        "final_test_start_excluded_from_selection": "2024-01-19",
+        "parameters": {},
+        "artifact_training_provenance": "Deterministic latest-observation persistence; no fitted parameters."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "persistence_baseline",
+          "rows": 503,
+          "MAE": 39.52286282306163,
+          "RMSE": 74.4262347127603,
+          "MAPE_percent": 2.5497232702722656,
+          "R2": 0.9749494718151073
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "persistence_baseline",
+            "rows": 402,
+            "MAE": 26.51741293532338,
+            "RMSE": 44.721359549995796,
+            "MAPE_percent": 3.3966041930477724,
+            "R2": 0.9818371706802164
+          },
+          {
+            "fold": 2,
+            "model": "persistence_baseline",
+            "rows": 341,
+            "MAE": 61.81818181818182,
+            "RMSE": 118.08094047897328,
+            "MAPE_percent": 4.310947218546387,
+            "R2": 0.9681074679096118
+          },
+          {
+            "fold": 3,
+            "model": "persistence_baseline",
+            "rows": 294,
+            "MAE": 38.826530612244895,
+            "RMSE": 75.14215552813857,
+            "MAPE_percent": 2.323925130064305,
+            "R2": 0.9738082527973654
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    },
+    {
+      "crop": "potato",
+      "commodity": "Potato",
+      "forecast_horizon_days": 7,
+      "selected_algorithm": "persistence",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": null,
+      "feature_columns": [
+        "Modal_Price"
+      ],
+      "encoded_model_input_columns": [],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Jyoti"
+        },
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/potato_7_day_training.csv",
+        "training_row_count": 2426,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2021-06-03",
+        "validation_row_count": 550,
+        "validation_date_start": "2021-06-12",
+        "validation_date_end": "2024-01-02",
+        "final_test_start_excluded_from_selection": "2024-01-11",
+        "parameters": {},
+        "artifact_training_provenance": "Deterministic latest-observation persistence; no fitted parameters."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "persistence_baseline",
+          "rows": 550,
+          "MAE": 82.5,
+          "RMSE": 135.01161566189913,
+          "MAPE_percent": 5.60364833444778,
+          "R2": 0.919472505122259
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "persistence_baseline",
+            "rows": 409,
+            "MAE": 43.960880195599024,
+            "RMSE": 69.93535261391247,
+            "MAPE_percent": 5.748202984284152,
+            "R2": 0.9519494971563079
+          },
+          {
+            "fold": 2,
+            "model": "persistence_baseline",
+            "rows": 357,
+            "MAE": 144.36974789915968,
+            "RMSE": 259.72620792140424,
+            "MAPE_percent": 10.07590095666874,
+            "R2": 0.864519773457535
+          },
+          {
+            "fold": 3,
+            "model": "persistence_baseline",
+            "rows": 301,
+            "MAE": 92.19269102990033,
+            "RMSE": 151.5375242719059,
+            "MAPE_percent": 5.915782150881103,
+            "R2": 0.8883095591872899
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    },
+    {
+      "crop": "tomato",
+      "commodity": "Tomato",
+      "forecast_horizon_days": 1,
+      "selected_algorithm": "persistence",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": null,
+      "feature_columns": [
+        "Modal_Price"
+      ],
+      "encoded_model_input_columns": [],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Sealdah Koley Market",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/tomato_1_day_training.csv",
+        "training_row_count": 2876,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2022-02-23",
+        "validation_row_count": 617,
+        "validation_date_start": "2022-02-25",
+        "validation_date_end": "2024-05-18",
+        "final_test_start_excluded_from_selection": "2024-05-25",
+        "parameters": {},
+        "artifact_training_provenance": "Deterministic latest-observation persistence; no fitted parameters."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "persistence_baseline",
+          "rows": 617,
+          "MAE": 250.24311183144246,
+          "RMSE": 455.6150668503017,
+          "MAPE_percent": 7.54858979493414,
+          "R2": 0.9257509604319675
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "persistence_baseline",
+            "rows": 428,
+            "MAE": 245.09345794392524,
+            "RMSE": 420.9191100392826,
+            "MAPE_percent": 8.855639659461428,
+            "R2": 0.8279581178253685
+          },
+          {
+            "fold": 2,
+            "model": "persistence_baseline",
+            "rows": 456,
+            "MAE": 275.6578947368421,
+            "RMSE": 482.6598453525935,
+            "MAPE_percent": 8.11427755927183,
+            "R2": 0.9203005699820677
+          },
+          {
+            "fold": 3,
+            "model": "persistence_baseline",
+            "rows": 467,
+            "MAE": 250.96359743040685,
+            "RMSE": 427.8825911126812,
+            "MAPE_percent": 7.737149395011583,
+            "R2": 0.9146106550829912
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    },
+    {
+      "crop": "tomato",
+      "commodity": "Tomato",
+      "forecast_horizon_days": 7,
+      "selected_algorithm": "persistence",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": null,
+      "feature_columns": [
+        "Modal_Price"
+      ],
+      "encoded_model_input_columns": [],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Sealdah Koley Market",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/tomato_7_day_training.csv",
+        "training_row_count": 2806,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2022-03-04",
+        "validation_row_count": 598,
+        "validation_date_start": "2022-03-12",
+        "validation_date_end": "2024-05-21",
+        "final_test_start_excluded_from_selection": "2024-05-29",
+        "parameters": {},
+        "artifact_training_provenance": "Deterministic latest-observation persistence; no fitted parameters."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "persistence_baseline",
+          "rows": 598,
+          "MAE": 532.9431438127091,
+          "RMSE": 859.1334982952164,
+          "MAPE_percent": 15.747036321453114,
+          "R2": 0.7096968864560316
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "persistence_baseline",
+            "rows": 414,
+            "MAE": 443.96135265700485,
+            "RMSE": 634.8950995555199,
+            "MAPE_percent": 16.2336181154022,
+            "R2": 0.6410722832747826
+          },
+          {
+            "fold": 2,
+            "model": "persistence_baseline",
+            "rows": 450,
+            "MAE": 537.7777777777778,
+            "RMSE": 823.2995944504177,
+            "MAPE_percent": 15.94418244938402,
+            "R2": 0.7711133085757261
+          },
+          {
+            "fold": 3,
+            "model": "persistence_baseline",
+            "rows": 453,
+            "MAE": 502.4282560706402,
+            "RMSE": 790.6461995124823,
+            "MAPE_percent": 15.66189191433647,
+            "R2": 0.6856479946739761
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    },
+    {
+      "crop": "onion",
+      "commodity": "Onion",
+      "forecast_horizon_days": 1,
+      "selected_algorithm": "xgboost",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": "ml_engine/saved_models/onion_1_day_xgboost.json",
+      "feature_columns": [
+        "Min_Price",
+        "Modal_Price",
+        "Max_Price",
+        "Source_Record_Count",
+        "year",
+        "month",
+        "day",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "previous_observation_price",
+        "price_30_days_earlier",
+        "price_7_days_earlier",
+        "rolling_mean_previous_30_days",
+        "rolling_mean_previous_7_days",
+        "Market",
+        "Variety"
+      ],
+      "encoded_model_input_columns": [
+        "Min_Price",
+        "Modal_Price",
+        "Max_Price",
+        "Source_Record_Count",
+        "year",
+        "month",
+        "day",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "previous_observation_price",
+        "price_30_days_earlier",
+        "price_7_days_earlier",
+        "rolling_mean_previous_30_days",
+        "rolling_mean_previous_7_days",
+        "Market_Bara Bazar (Posta Bazar)",
+        "Variety_Nasik",
+        "Variety_Other"
+      ],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Nasik"
+        },
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/onion_1_day_training.csv",
+        "training_row_count": 2786,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2021-02-03",
+        "validation_row_count": 564,
+        "validation_date_start": "2021-02-05",
+        "validation_date_end": "2023-10-05",
+        "final_test_start_excluded_from_selection": "2023-10-10",
+        "parameters": {
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "tree_method": "hist",
+          "random_state": 42,
+          "n_jobs": 1,
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "artifact_training_provenance": "Existing model artifact; no retraining performed for registry creation."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "saved_xgboost_parameters_retrained_train_only",
+          "rows": 564,
+          "MAE": 69.49722582228641,
+          "RMSE": 115.41859823943157,
+          "MAPE_percent": 3.0707313294771326,
+          "R2": 0.9735343978336349
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "standard_xgboost",
+            "rows": 624,
+            "MAE": 83.18546510354066,
+            "RMSE": 135.23528262367157,
+            "MAPE_percent": 4.766246285573642,
+            "R2": 0.9807870770336845
+          },
+          {
+            "fold": 2,
+            "model": "standard_xgboost",
+            "rows": 460,
+            "MAE": 110.33646970002548,
+            "RMSE": 201.0565667758827,
+            "MAPE_percent": 4.501724166295983,
+            "R2": 0.9776000304650295
+          },
+          {
+            "fold": 3,
+            "model": "standard_xgboost",
+            "rows": 345,
+            "MAE": 71.32228950832202,
+            "RMSE": 110.67251190059135,
+            "MAPE_percent": 3.0569843690829526,
+            "R2": 0.9688626681248548
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    },
+    {
+      "crop": "onion",
+      "commodity": "Onion",
+      "forecast_horizon_days": 7,
+      "selected_algorithm": "persistence",
+      "selection_status": "provisional",
+      "model_version": "provisional-v1.0.0",
+      "model_artifact_path": null,
+      "feature_columns": [
+        "Modal_Price"
+      ],
+      "encoded_model_input_columns": [],
+      "eligible_market_variety_combinations": [
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Nasik"
+        },
+        {
+          "Market": "Bara Bazar (Posta Bazar)",
+          "Variety": "Other"
+        }
+      ],
+      "training_metadata": {
+        "training_dataset": "datasets/processed/training/onion_7_day_training.csv",
+        "training_row_count": 3061,
+        "training_date_start": "2008-10-16",
+        "training_date_end": "2020-12-25",
+        "validation_row_count": 609,
+        "validation_date_start": "2021-01-04",
+        "validation_date_end": "2023-09-26",
+        "final_test_start_excluded_from_selection": "2023-10-04",
+        "parameters": {},
+        "artifact_training_provenance": "Deterministic latest-observation persistence; no fitted parameters."
+      },
+      "evaluation_metrics": {
+        "validation": {
+          "model": "persistence_baseline",
+          "rows": 609,
+          "MAE": 220.04105090311987,
+          "RMSE": 349.0989457039732,
+          "MAPE_percent": 9.886377409521131,
+          "R2": 0.7737092123923645
+        },
+        "walk_forward": [
+          {
+            "fold": 1,
+            "model": "persistence_baseline",
+            "rows": 666,
+            "MAE": 243.31831831831832,
+            "RMSE": 365.84346576294274,
+            "MAPE_percent": 13.73309652418875,
+            "R2": 0.8573789681188627
+          },
+          {
+            "fold": 2,
+            "model": "persistence_baseline",
+            "rows": 491,
+            "MAE": 324.13441955193485,
+            "RMSE": 530.2541372793172,
+            "MAPE_percent": 13.474159192269566,
+            "R2": 0.8375626020996763
+          },
+          {
+            "fold": 3,
+            "model": "persistence_baseline",
+            "rows": 378,
+            "MAE": 177.1031746031746,
+            "RMSE": 265.7505344507261,
+            "MAPE_percent": 7.512973243223452,
+            "R2": 0.8009411722535315
+          }
+        ],
+        "source": "Validation-only experiments; final test metrics intentionally excluded."
+      }
+    }
+  ]
+}

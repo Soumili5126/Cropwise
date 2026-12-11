@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-12-11T09:45:50.215929+00:00",
+  "input_sha256": {
+    "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/hooghly_onion/conflicting_observations.csv": "6161fffafb274628c1b9164311aedb3eb9325f0f1c3ad76fdb2e03df5d1c5e43",
+    "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/hooghly_onion/experiments/series_selection.csv": "afcddc886f6f8edb661b41e1c038a1c3f65791c5916dbe321e412e516e51fa1e",
+    "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/hooghly_onion/historical_observations.csv": "dfca3781b2e918344ddabeb71d5f7359ed7827d3004742064d2b48ca0b272e75"
+  },
+  "output_sha256": {
+    "aggregate_metrics.csv": "571d8ae44c9ca0cdca0023554c04e4a0ab1cd6eab8211c841943531bed0e3685",
+    "error_distributions.csv": "38966a6fa9f08dec9f43e8e159ce8648404bfa2d5a420f89836b1e475944d4e4",
+    "experiment_config.json": "c17e83bc31b07a1a7ea11fa6016444dd5e51b43021113cf67c54992488418fc5",
+    "experiment_summary.json": "f126e42b458b491d4653fd6c0a253936b1e022205a0e76fe8ac7f3f736a51c09",
+    "forecast_level_results.csv": "d86907cddf1958463aa3cb232531b19d608a97f24ed118e7637cadf903590cbc",
+    "horizon_window_metrics.csv": "8cf87f46a4c8cf41078906b59f6a09e4522cef0509d4717de3ec0057818ea881",
+    "largest_forecast_errors.csv": "68d6a57da31172166ad0b412d944c72f8c432fd3cf1ab474a07acb3a3a9b8aae",
+    "per_series_metrics.csv": "69667a5034b1b5cb18f8a3869c20afc47acede078d4c788614986529e0c65cca",
+    "per_window_metrics.csv": "2c4accd8ac4556a5d0685549e2afd9c1c0bcb0f4f5ad19da97a186b45d60625e",
+    "research_documentation.md": "4b9bbffa56a7e427bd7def10f21946a651322306ae2062be07066fc41efe02e1",
+    "series_forecast_contribution.csv": "a0db3c98e9ac9479720ea92a12f947b6077108ec73a5544c1746ce929269287a",
+    "stability_by_series.csv": "92aada853753a71a0ce8983baea9e1cf9f7287d2e3f6a8de31d6715d66865054",
+    "stability_by_window.csv": "2b6cf49b53f2ad4838a06722eaeece86c33bfe5b7e88895a9510416594548a3a",
+    "stability_report.md": "f8c413e2c7de2fdd15ec9fdd8e6e8ef83a1cfbc8cdeb129c6775062da52cfaf0",
+    "window_definitions.csv": "604efe1a514f28bdc8110bb8f6bf6421ef202c544e40d7d8e5533ffaf26391cf",
+    "window_eligibility.csv": "34cd637d51e5baa1e87974173fbb56659ea25dce488634fd1e77128069a1bb67"
+  },
+  "production_artifacts_read_or_written": false,
+  "secrets_included": false
+}

@@ -1,0 +1,4 @@
+district,retrieval_date_utc,source_records,unique_observations,exact_duplicate_extra_rows,conflicting_keys,exact_market_labels,exact_varieties,exact_series_reviewed,visualization_eligible,one_day_research_eligible,seven_day_research_eligible,first_observation_date,latest_observation_date,days_since_latest_observation
+Nadia,2026-12-09,20141,15791,4350,86,13,6,28,24,9,9,2008-02-05,2026-12-08,3
+Hooghly,2026-12-11,12400,11100,1300,6,11,8,23,15,10,10,2007-01-09,2026-12-10,1
+Purba Bardhaman,2026-12-11,16786,14146,2640,0,6,4,13,11,4,4,2003-01-22,2026-12-10,1

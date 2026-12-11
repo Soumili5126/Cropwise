@@ -1,0 +1,5 @@
+horizon_days,method,aggregation,evaluated_forecasts,mae_inr_per_quintal,rmse_inr_per_quintal,mape_percent,mape_defined_forecasts,mape_limitation
+1,persistence,pooled_test_forecasts,122,97.1311475409836,158.4375555744074,2.3814744557262073,122,percentage errors are unstable near zero; undefined when actual price is zero
+1,training_median,pooled_test_forecasts,122,2614.1393442622953,2636.237655335694,62.04451162970457,122,percentage errors are unstable near zero; undefined when actual price is zero
+7,persistence,pooled_test_forecasts,118,256.56779661016947,380.92077338105406,6.573382500666963,118,percentage errors are unstable near zero; undefined when actual price is zero
+7,training_median,pooled_test_forecasts,118,2599.7881355932204,2624.173598729929,61.885296405925324,118,percentage errors are unstable near zero; undefined when actual price is zero

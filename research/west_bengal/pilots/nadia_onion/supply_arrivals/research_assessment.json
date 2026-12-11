@@ -1,0 +1,66 @@
+{
+  "dataset": "Nadia onion supply and weather research assessment",
+  "scope": "research-only; no production integration",
+  "arrivals": {
+    "source_rows": 4810,
+    "valid_quantity_rows": 4810,
+    "markets": [
+      "Bethuadahari",
+      "Chakdah",
+      "Kalyani",
+      "Karimpur",
+      "Nadia",
+      "Ranaghat"
+    ],
+    "date_min": "2022-01-01",
+    "date_max": "2025-10-30",
+    "unit_returned": false,
+    "variety_returned": false,
+    "exact_market_date_price_matches": 3474,
+    "unmatched_market_date_arrival_rows": 1336,
+    "variety_level_matches": 0,
+    "unit_interpretation": "Raw endpoint qty retained; no conversion or unit assumption. No row is synthesized for missing arrivals."
+  },
+  "events": {
+    "large_movement_rows": 131,
+    "issue_year_counts": {
+      "2011": 1,
+      "2022": 8,
+      "2024": 66,
+      "2025": 56
+    },
+    "strictly_prior_market_arrival_observation": 130,
+    "with_prior_arrival_for_7plus_day_comparison": 130,
+    "event_without_any_prior_arrival": 1,
+    "publication_time_available": false,
+    "predictor_availability_proven": false,
+    "correlation_arrival_change_vs_price_change": 0.01479560386779026,
+    "same_direction_count_descriptive_only": 46,
+    "causality_assessed": false
+  },
+  "production": {
+    "years": [
+      "2021-22",
+      "2022-23"
+    ],
+    "derived_yield_tonnes_per_hectare": [
+      20.3207,
+      20.3365
+    ],
+    "season": "not specified in cited district tables",
+    "blocks": "No district-by-block annual area/production series in the verified records."
+  },
+  "weather": {
+    "status": "unmapped",
+    "coordinates": null,
+    "reason": "NATMO Nadia district planning map metadata identifies block boundaries, but no validated downloadable geometry was obtained; five survey-listed onion blocks have unresolved vintage and ranking basis."
+  },
+  "experiment_readiness": {
+    "A_persistence": "retain as benchmark",
+    "B_price_only": "existing Phase 4.3 baseline experiment only",
+    "C_price_plus_arrivals": "defer: unit and variety absent, source publication time unknown; exact market/date alignment may be retained for descriptive research only",
+    "D_price_plus_historical_weather": "defer: no validated agriculture location and historical observations are not issue-time forecasts",
+    "E_combined": "defer until C and D individually pass data qualification",
+    "evaluation": "chronological walk-forward with identical splits, horizon, target, issue-time cutoffs, and missing-data rules; report per-series and aggregate MAE/RMSE/MAPE; no causal claims"
+  }
+}

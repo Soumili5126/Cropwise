@@ -1,0 +1,13 @@
+market_exact,qualified_variety_series,exact_varieties,observations_across_exact_series,earliest_series_start,latest_series_end,price_statistics_pooled_across_varieties,source_dataset,analysis_date
+Bethuadahari,2,Dry F.A.Q.; Nasik,1310,2016-08-01,2025-11-05,False,historical_observations.csv,2026-12-11
+Bethuadahari APMC,2,Local; Nasik,292,2025-11-01,2026-12-08,False,historical_observations.csv,2026-12-11
+Chakdah,2,Onion; Other,2540,2011-05-13,2025-11-03,False,historical_observations.csv,2026-12-11
+Chakdah APMC,2,Onion; Other,192,2025-11-04,2026-12-08,False,historical_observations.csv,2026-12-11
+Kalyani,3,Big; Onion; Other,3169,2008-02-05,2025-11-04,False,historical_observations.csv,2026-12-11
+Kalyani APMC,2,Onion; Other,232,2025-11-01,2026-12-07,False,historical_observations.csv,2026-12-11
+Karimpur,2,Local; Nasik,1241,2015-03-24,2025-11-05,False,historical_observations.csv,2026-12-11
+Karimpur APMC,2,Local; Nasik,298,2025-11-01,2026-12-08,False,historical_observations.csv,2026-12-11
+Nadia,3,Local; Nasik; Other,3234,2008-11-01,2025-11-05,False,historical_observations.csv,2026-12-11
+Nadia APMC,2,Local; Nasik,199,2025-11-05,2026-12-07,False,historical_observations.csv,2026-12-11
+Ranaghat,1,Other,2658,2014-10-20,2025-11-05,False,historical_observations.csv,2026-12-11
+Ranaghat APMC,1,Other,180,2025-11-12,2026-12-07,False,historical_observations.csv,2026-12-11

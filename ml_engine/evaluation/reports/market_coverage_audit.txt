@@ -1,0 +1,72 @@
+CROPWISE MARKET DATA COVERAGE AUDIT
+Audit date: 2026-11-26
+Freshness threshold: 30 days
+Minimum model training threshold: 30 chronological training rows
+
+OVERALL DATASET SUMMARY
+Crops audited: 3
+Total cleaned observations: 15,527
+Distinct exact crop/market/variety series: 10
+Market labels are matched and reported exactly; APMC and non-APMC series are never combined.
+Input potato: 5,057 rows; invalid dates=0; invalid modal prices=0; missing series keys=0; duplicate-key rows=0
+Input tomato: 5,011 rows; invalid dates=0; invalid modal prices=0; missing series keys=0; duplicate-key rows=0
+Input onion: 5,459 rows; invalid dates=0; invalid modal prices=0; missing series keys=0; duplicate-key rows=0
+
+CROP-WISE COVERAGE
+Potato: 5,057 observations; 4 series; 2 exact markets; 2008-10-15 to 2026-11-25; fresh series=1; stale series=3
+Tomato: 5,011 observations; 2 series; 2 exact markets; 2008-10-15 to 2026-11-25; fresh series=1; stale series=1
+Onion: 5,459 observations; 4 series; 2 exact markets; 2008-10-15 to 2026-11-25; fresh series=2; stale series=2
+
+MARKET-WISE COVERAGE (exact labels)
+Bara Bazar (Posta Bazar): 9,839 observations across 4 crop/variety series; latest=2025-11-04
+Bara Bazar (Posta Bazar) APMC: 677 observations across 4 crop/variety series; latest=2026-11-25
+Sealdah Koley Market: 4,721 observations across 1 crop/variety series; latest=2025-11-05
+Sealdah Koley Market APMC: 290 observations across 1 crop/variety series; latest=2026-11-25
+
+FRESH VERSUS STALE COMBINATIONS
+FRESH: Onion | Bara Bazar (Posta Bazar) APMC | Nasik | latest 2026-11-25 (1 days old), 30d observations=22
+FRESH: Onion | Bara Bazar (Posta Bazar) APMC | Other | latest 2026-11-25 (1 days old), 30d observations=22
+FRESH: Potato | Bara Bazar (Posta Bazar) APMC | Jyoti | latest 2026-11-25 (1 days old), 30d observations=17
+FRESH: Tomato | Sealdah Koley Market APMC | Other | latest 2026-11-25 (1 days old), 30d observations=26
+STALE: Onion | Bara Bazar (Posta Bazar) | Nasik | latest 2025-11-04 (387 days old), 30d observations=0
+STALE: Onion | Bara Bazar (Posta Bazar) | Other | latest 2025-10-20 (402 days old), 30d observations=0
+STALE: Potato | Bara Bazar (Posta Bazar) | Jyoti | latest 2025-11-03 (388 days old), 30d observations=0
+STALE: Potato | Bara Bazar (Posta Bazar) | Other | latest 2025-10-10 (412 days old), 30d observations=0
+STALE: Potato | Bara Bazar (Posta Bazar) APMC | Other | latest 2026-10-14 (43 days old), 30d observations=0
+STALE: Tomato | Sealdah Koley Market | Other | latest 2025-11-05 (386 days old), 30d observations=0
+
+COMBINATIONS WITHOUT RECENT OBSERVATIONS
+No observation in 30d: Onion | Bara Bazar (Posta Bazar) | Nasik | latest 2025-11-04 (387 days old)
+No observation in 30d: Onion | Bara Bazar (Posta Bazar) | Other | latest 2025-10-20 (402 days old)
+No observation in 30d: Potato | Bara Bazar (Posta Bazar) | Jyoti | latest 2025-11-03 (388 days old)
+No observation in 30d: Potato | Bara Bazar (Posta Bazar) | Other | latest 2025-10-10 (412 days old)
+No observation in 30d: Potato | Bara Bazar (Posta Bazar) APMC | Other | latest 2026-10-14 (43 days old)
+No observation in 30d: Tomato | Sealdah Koley Market | Other | latest 2025-11-05 (386 days old)
+No observation in 90d: Onion | Bara Bazar (Posta Bazar) | Nasik
+No observation in 90d: Onion | Bara Bazar (Posta Bazar) | Other
+No observation in 90d: Potato | Bara Bazar (Posta Bazar) | Jyoti
+No observation in 90d: Potato | Bara Bazar (Posta Bazar) | Other
+No observation in 90d: Tomato | Sealdah Koley Market | Other
+
+COMBINATIONS WITH INSUFFICIENT MODEL TRAINING DATA
+Onion | Bara Bazar (Posta Bazar) APMC | Nasik: 0 chronological training rows; required=30; raw series has 206 observations but its APMC label is excluded from the current model training registry
+Onion | Bara Bazar (Posta Bazar) APMC | Other: 0 chronological training rows; required=30; raw series has 197 observations but its APMC label is excluded from the current model training registry
+Potato | Bara Bazar (Posta Bazar) APMC | Jyoti: 0 chronological training rows; required=30; raw series has 158 observations but its APMC label is excluded from the current model training registry
+Potato | Bara Bazar (Posta Bazar) APMC | Other: 0 chronological training rows; required=30; raw series has 116 observations but its APMC label is excluded from the current model training registry
+Tomato | Sealdah Koley Market APMC | Other: 0 chronological training rows; required=30; raw series has 290 observations but its APMC label is excluded from the current model training registry
+
+MODEL COVERAGE
+Onion 1-day: registered exact combinations=[{'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Nasik'}, {'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Other'}]
+Onion 7-day: registered exact combinations=[{'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Nasik'}, {'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Other'}]
+Potato 1-day: registered exact combinations=[{'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Jyoti'}, {'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Other'}]
+Potato 7-day: registered exact combinations=[{'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Jyoti'}, {'Market': 'Bara Bazar (Posta Bazar)', 'Variety': 'Other'}]
+Tomato 1-day: registered exact combinations=[{'Market': 'Sealdah Koley Market', 'Variety': 'Other'}]
+Tomato 7-day: registered exact combinations=[{'Market': 'Sealdah Koley Market', 'Variety': 'Other'}]
+
+RECOMMENDATIONS
+Prioritize refresh and source-coverage investigation for series with no observation in the last 30 days.
+Keep APMC and non-APMC labels separate; assess any label mapping only with independent source evidence.
+Collect more observations where the raw series itself is short; where raw history is ample but supervised training rows are absent, investigate preparation and registry eligibility before requesting more data.
+Review unregistered combinations as separate model-coverage candidates; do not imply they are supported by current models.
+Unregistered exact combinations: Onion / Bara Bazar (Posta Bazar) APMC / Nasik; Onion / Bara Bazar (Posta Bazar) APMC / Other; Potato / Bara Bazar (Posta Bazar) APMC / Jyoti; Potato / Bara Bazar (Posta Bazar) APMC / Other; Tomato / Sealdah Koley Market APMC / Other
+Treat freshness and model registration independently: a fresh series may still have no registered prediction model.

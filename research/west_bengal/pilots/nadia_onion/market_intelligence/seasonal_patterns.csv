@@ -1,0 +1,25 @@
+market_exact,variety_exact,seasonal_pattern_supported,months_with_at_least_three_years_and_periods,months_observed,monthly_median_range_inr_per_quintal,monthly_median_low_month,monthly_median_high_month,interpretation,source_dataset,analysis_date
+Bethuadahari,Dry F.A.Q.,True,12,12,3100.0,5.0,11.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,False,0,8,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,False,0,7,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,False,0,12,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Chakdah,Onion,False,0,10,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Chakdah,Other,True,12,12,2500.0,4.0,10.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,False,0,8,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Chakdah APMC,Other,False,0,8,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Kalyani,Big,False,2,12,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Kalyani,Onion,True,12,12,2000.0,4.0,11.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Kalyani,Other,False,3,12,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,False,0,7,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Kalyani APMC,Other,False,0,11,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Karimpur,Local,False,0,7,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Karimpur,Nasik,True,12,12,2275.0,5.0,11.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Karimpur APMC,Local,False,0,9,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,False,0,12,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Nadia,Local,False,4,7,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Nadia,Nasik,True,12,12,2725.0,4.0,1.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Nadia,Other,True,12,12,2600.0,4.0,11.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Nadia APMC,Local,False,0,4,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,False,0,9,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Ranaghat,Other,True,12,12,2625.0,4.0,11.0,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,False,0,11,,,,descriptive historical month-of-year pattern only; does not imply recurrence,historical_observations.csv,2026-12-11

@@ -1,0 +1,40 @@
+APMC TOMATO 1-DAY WALK-FORWARD EVALUATION
+RESEARCH ONLY — no production promotion
+
+Series: Tomato / Sealdah Koley Market APMC / Other
+Horizon: 1 calendar day
+Out-of-sample dates: 2026-10-08 to 2026-11-24 (34 observations)
+Evaluation protocol: three sequential windows; expanding training data; target-horizon embargo enforced.
+Fixed to the prior train/validation-selected experiment parameters; no walk-forward window used for tuning.
+Fixed parameters: {"eval_metric": "rmse", "learning_rate": 0.05, "max_depth": 3, "n_estimators": 100, "n_jobs": 1, "objective": "reg:squarederror", "random_state": 42, "tree_method": "hist"}
+
+PER-WINDOW RESULTS (paired observations)
+Window 1: train=190 (2025-11-02 to 2026-10-06), evaluation=12 (2026-10-08 to 2026-10-26)
+  Embargo: latest training target 2026-10-07 < evaluation start 2026-10-08 — True
+  Persistence MAE/RMSE/MAPE: 166.667 / 219.848 / 4.414%
+  XGBoost MAE/RMSE/MAPE: 139.285 / 163.315 / 3.627%
+  XGBoost wins MAE/RMSE/MAPE: True / True / True
+Window 2: train=202 (2025-11-02 to 2026-10-22), evaluation=11 (2026-10-27 to 2026-11-09)
+  Embargo: latest training target 2026-10-23 < evaluation start 2026-10-27 — True
+  Persistence MAE/RMSE/MAPE: 181.818 / 248.633 / 5.860%
+  XGBoost MAE/RMSE/MAPE: 138.926 / 186.908 / 4.471%
+  XGBoost wins MAE/RMSE/MAPE: True / True / True
+Window 3: train=214 (2025-11-02 to 2026-11-09), evaluation=11 (2026-11-12 to 2026-11-24)
+  Embargo: latest training target 2026-11-10 < evaluation start 2026-11-12 — True
+  Persistence MAE/RMSE/MAPE: 72.727 / 170.561 / 2.273%
+  XGBoost MAE/RMSE/MAPE: 150.337 / 176.795 / 4.760%
+  XGBoost wins MAE/RMSE/MAPE: False / False / False
+
+AGGREGATE OUT-OF-SAMPLE METRICS (all paired dates)
+Persistence MAE/RMSE/MAPE: 141.176 / 215.570 / 4.189%
+XGBoost MAE/RMSE/MAPE: 142.745 / 175.580 / 4.267%
+XGBoost window wins: MAE 2/3, RMSE 2/3, MAPE 2/3.
+
+INTERPRETATION
+XGBoost does not improve aggregate MAE over persistence in this walk-forward evaluation.
+
+LIMITATIONS
+- Evaluation is restricted to the original post-validation holdout period to keep all scored dates independent of prior parameter selection.
+- The three windows partition one short contiguous holdout; they are not independent seasonal samples.
+- Later windows expand training with earlier window labels only after those target dates are available.
+Three adjacent windows in one short holdout provide limited evidence about other seasons or future years.

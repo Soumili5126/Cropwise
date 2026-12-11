@@ -1,0 +1,7 @@
+market_exact,observations,distinct_dates,first_date,latest_date,valid_quantity_rows,minimum_source_quantity,maximum_source_quantity,arrival_unit_status
+Bethuadahari,715,715,2022-01-01,2025-10-30,715,0.8,15.0,endpoint does not supply unit; raw quantity kept unscaled
+Chakdah,769,769,2022-01-01,2025-10-18,769,2.0,51.0,endpoint does not supply unit; raw quantity kept unscaled
+Kalyani,793,793,2022-01-01,2025-10-29,793,1.0,31.0,endpoint does not supply unit; raw quantity kept unscaled
+Karimpur,871,871,2022-01-01,2025-10-30,871,0.3,6.5,endpoint does not supply unit; raw quantity kept unscaled
+Nadia,796,796,2022-01-02,2025-10-17,796,1.2,40.0,endpoint does not supply unit; raw quantity kept unscaled
+Ranaghat,866,866,2022-01-01,2025-10-18,866,1.2,8.2,endpoint does not supply unit; raw quantity kept unscaled

@@ -1,0 +1,31 @@
+{
+  "conflicting_observation_keys": 6,
+  "exact_duplicate_extra_rows": 1300,
+  "invalid_or_missing_dates": 0,
+  "invalid_or_missing_numeric_price_values_by_field": {
+    "Max_Price": 0,
+    "Min_Price": 0,
+    "Modal_Price": 0
+  },
+  "missing_values_by_source_field": {
+    "Arrival_Date": 0,
+    "Commodity": 0,
+    "Commodity_Code": 0,
+    "District": 0,
+    "Grade": 0,
+    "Market": 0,
+    "Max_Price": 0,
+    "Min_Price": 0,
+    "Modal_Price": 0,
+    "State": 0,
+    "Variety": 0
+  },
+  "quality_policy": "No conflict is averaged or resolved; exact duplicates are counted and represented once.",
+  "retrieved_source_rows": 12400,
+  "rows_with_complete_price_triplets": 11100,
+  "rows_with_invalid_price_ordering": 0,
+  "rows_with_min_modal_max_ordering": 11100,
+  "rows_with_nonpositive_modal_prices": 0,
+  "source_rows_in_conflicting_keys": 12,
+  "unique_source_records": 11100
+}

@@ -1,0 +1,87 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest'
+
+const { client, createClient } = vi.hoisted(() => ({
+  client: { get: vi.fn(), post: vi.fn() },
+  createClient: vi.fn(() => client),
+}))
+
+vi.mock('axios', () => ({ default: { create: createClient } }))
+
+import { getDataMonitoringSummary, getMarketFreshness, getModelReadiness, getMonitoringMetrics, getMonitoringSummary, getPriceHistory } from './api.js'
+
+describe('history API client', () => {
+  beforeEach(() => {
+    client.get.mockReset()
+    client.post.mockReset()
+  })
+
+  it('requests the Django history endpoint with the selected series and date range', async () => {
+    const signal = new AbortController().signal
+    const payload = {
+      commodity: 'potato', market: 'Bara Bazar (Posta Bazar)', variety: 'Jyoti',
+      price_unit: 'INR/quintal', total_records: 1, requested_date_range: { start_date: '2026-11-20', end_date: '2026-11-26' },
+      latest_observation_date: '2026-11-22',
+      records: [{ date: '2026-11-22', modal_price: 1200, min_price: 1100, max_price: 1300, commodity: 'Potato', market: 'Bara Bazar (Posta Bazar)', variety: 'Jyoti', price_unit: 'INR/quintal' }],
+    }
+    client.get.mockResolvedValue({ data: { success: true, data: payload } })
+
+    const result = await getPriceHistory({
+      commodity: 'potato', market: 'Bara Bazar (Posta Bazar)', variety: 'Jyoti',
+      start_date: '2026-11-20', end_date: '2026-11-26',
+    }, signal)
+
+    expect(client.get).toHaveBeenCalledWith('/prices/history/', {
+      params: {
+        commodity: 'potato', market: 'Bara Bazar (Posta Bazar)', variety: 'Jyoti',
+        start_date: '2026-11-20', end_date: '2026-11-26',
+      },
+      signal,
+    })
+    expect(result).toEqual(payload)
+  })
+})
+
+describe('monitoring API client', () => {
+  beforeEach(() => {
+    client.get.mockReset()
+    client.post.mockReset()
+  })
+
+  it('uses the Django monitoring summary and metrics endpoints with filters', async () => {
+    const filters = { commodity: 'potato', horizon_days: 1, start_date: '2026-11-01' }
+    client.get.mockResolvedValueOnce({ data: { success: true, data: { total_forecasts: 2 } } })
+    client.get.mockResolvedValueOnce({ data: { success: true, data: { metrics: [] } } })
+    const signal = new AbortController().signal
+
+    await expect(getMonitoringSummary(filters, signal)).resolves.toEqual({ total_forecasts: 2 })
+    await expect(getMonitoringMetrics(filters, signal)).resolves.toEqual({ metrics: [] })
+    expect(client.get).toHaveBeenNthCalledWith(1, '/monitoring/summary/', { params: filters, signal })
+    expect(client.get).toHaveBeenNthCalledWith(2, '/monitoring/metrics/', { params: filters, signal })
+  })
+})
+
+describe('data monitoring API client', () => {
+  beforeEach(() => {
+    client.get.mockReset()
+  })
+
+  it('calls summary and market freshness endpoints', async () => {
+    const signal = new AbortController().signal
+    const summary = { refresh_counts: { failure: 1 } }
+    const freshness = { series: [{ Market: 'Market A APMC' }] }
+    client.get.mockResolvedValueOnce({ data: { success: true, data: summary } })
+    client.get.mockResolvedValueOnce({ data: { success: true, data: freshness } })
+    await expect(getDataMonitoringSummary(signal)).resolves.toEqual(summary)
+    await expect(getMarketFreshness({}, signal)).resolves.toEqual(freshness)
+    expect(client.get).toHaveBeenNthCalledWith(1, '/data-monitoring/summary/', { signal })
+    expect(client.get).toHaveBeenNthCalledWith(2, '/data-monitoring/market-freshness/', { params: {}, signal })
+  })
+
+  it('calls the exact-series model readiness endpoint', async () => {
+    const signal = new AbortController().signal
+    const readiness = { series: [{ Market: 'Market A APMC', Readiness_Status: 'Eligible for experimental evaluation' }] }
+    client.get.mockResolvedValue({ data: { success: true, data: readiness } })
+    await expect(getModelReadiness(signal)).resolves.toEqual(readiness)
+    expect(client.get).toHaveBeenCalledWith('/data-monitoring/model-readiness/', { signal })
+  })
+})

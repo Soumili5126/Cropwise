@@ -1,0 +1,35 @@
+{
+  "state": {
+    "state_id": "IN-WB",
+    "name": "West Bengal",
+    "official_code_status": "ISO 3166-2:IN-WB"
+  },
+  "districts": [
+    {"district_id": "west-bengal/hooghly", "name": "Hooghly", "candidate_crops": ["potato", "onion"]},
+    {"district_id": "west-bengal/paschim-medinipur", "name": "Paschim Medinipur", "candidate_crops": ["potato"]},
+    {"district_id": "west-bengal/purba-bardhaman", "name": "Purba Bardhaman", "candidate_crops": ["potato", "onion"]},
+    {"district_id": "west-bengal/bankura", "name": "Bankura", "candidate_crops": ["potato"]},
+    {"district_id": "west-bengal/nadia", "name": "Nadia", "candidate_crops": ["tomato", "onion"]},
+    {"district_id": "west-bengal/murshidabad", "name": "Murshidabad", "candidate_crops": ["tomato", "onion"]},
+    {"district_id": "west-bengal/cooch-behar", "name": "Cooch Behar", "candidate_crops": ["tomato"]},
+    {"district_id": "west-bengal/jalpaiguri", "name": "Jalpaiguri", "candidate_crops": ["tomato"]}
+  ],
+  "production_regions": [],
+  "wholesale_markets": [],
+  "weather_observation_locations": [
+    {
+      "location_id": "kolkata_city_reference",
+      "name": "Kolkata city reference point",
+      "district_id": null,
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "ml_engine/weather/locations.json",
+      "mapping_status": "city-point-only; not assigned to production regions or wholesale markets"
+    }
+  ],
+  "notes": [
+    "District candidates are research candidates only, not an official suitability ranking.",
+    "Production regions, wholesale markets and weather locations are separate entity types.",
+    "No market-to-production-region relationship is inferred."
+  ]
+}

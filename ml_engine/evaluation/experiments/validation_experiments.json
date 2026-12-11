@@ -1,0 +1,2255 @@
+{
+  "restriction": "final test dates excluded from every new experiment",
+  "experiments": [
+    {
+      "crop": "potato",
+      "horizon_days": 1,
+      "test_boundary_excluded": "2024-01-19",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 503,
+            "MAE": 39.52286282306163,
+            "RMSE": 74.4262347127603,
+            "MAPE_percent": 2.5497232702722656,
+            "R2": 0.9749494718151073
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 503,
+            "MAE": 42.858882957139976,
+            "RMSE": 63.73792397689346,
+            "MAPE_percent": 2.5699628625932225,
+            "R2": 0.9816278230942308
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 503,
+            "MAE": 38.89476070821167,
+            "RMSE": 60.01113747848665,
+            "MAPE_percent": 2.4017619430941446,
+            "R2": 0.9837134720778015,
+            "half_life_days": 730
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 503,
+            "MAE": 42.858882957139976,
+            "RMSE": 63.73792397689346,
+            "MAPE_percent": 2.5699628625932225,
+            "R2": 0.9816278230942308,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 503,
+            "MAE": 42.858882957139976,
+            "RMSE": 63.73792397689346,
+            "MAPE_percent": 2.5699628625932225,
+            "R2": 0.9816278230942308,
+            "removed_features": [
+              "Source_Record_Count",
+              "is_weekend",
+              "Market"
+            ],
+            "input_feature_count": 14
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 503,
+            "MAE": 42.09916125803771,
+            "RMSE": 62.42325488913197,
+            "MAPE_percent": 2.5300000429604155,
+            "R2": 0.9823779020493132,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 503,
+            "MAE": 44.81651982635437,
+            "RMSE": 64.85470552968918,
+            "MAPE_percent": 2.680360465179729,
+            "R2": 0.9809783680422077,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 503,
+            "MAE": 45.65416558267582,
+            "RMSE": 66.1588605519974,
+            "MAPE_percent": 2.7570570623384123,
+            "R2": 0.9802056691724463,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 503,
+            "MAE": 77.06678750737761,
+            "RMSE": 113.94925821693454,
+            "MAPE_percent": 4.476235805889989,
+            "R2": 0.9412797635612219,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "is_weekend",
+          "Market"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 6716729.0,
+          "Modal_Price": 11871391.0,
+          "Max_Price": 14782739.0,
+          "Source_Record_Count": 0.0,
+          "year": 22221.658203125,
+          "month": 38305.921875,
+          "day": 33031.54296875,
+          "day_of_week": 7775.8740234375,
+          "day_of_year": 20444.240234375,
+          "is_weekend": 0.0,
+          "previous_observation_price": 3408190.75,
+          "price_30_days_earlier": 24326.94140625,
+          "price_7_days_earlier": 26958.048828125,
+          "rolling_mean_previous_30_days": 28462.453125,
+          "rolling_mean_previous_7_days": 1159055.0,
+          "Market_Bara Bazar (Posta Bazar)": 0.0,
+          "Variety_Jyoti": 11826.8076171875,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.9996,
+            "Max_Price": 0.9995
+          },
+          "Modal_Price": {
+            "Min_Price": 0.9996,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9998
+          },
+          "Max_Price": {
+            "Min_Price": 0.9995,
+            "Modal_Price": 0.9998,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 503,
+            "MAE": 42.647838190583066,
+            "RMSE": 63.48974142950172,
+            "MAPE_percent": 2.6005243042964286,
+            "R2": 0.9817706196021311,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 503,
+            "MAE": 38.89476070821167,
+            "RMSE": 60.01113747848665,
+            "MAPE_percent": 2.4017619430941446,
+            "R2": 0.9837134720778015,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 503,
+            "MAE": 42.38386866302187,
+            "RMSE": 63.77457453474866,
+            "MAPE_percent": 2.5504856020324413,
+            "R2": 0.9816066882945551,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 730,
+        "seasonal_naive_validation_comparison": {
+          "rows": 347,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 347,
+            "MAE": 84.71181556195965,
+            "RMSE": 136.7034169561712,
+            "MAPE_percent": 5.580556597720514,
+            "R2": 0.9146266243300362
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 347,
+            "MAE": 38.429394812680115,
+            "RMSE": 73.55573863322265,
+            "MAPE_percent": 2.4032343489014405,
+            "R2": 0.9752829386488634
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 347,
+            "MAE": 43.860188684820784,
+            "RMSE": 65.39746616594296,
+            "MAPE_percent": 2.618145351524648,
+            "R2": 0.980461754720006
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "recency_weighted_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          }
+        ],
+        "best_validation_ablation_by_rmse": "remove_Min_Price",
+        "validation_date_range": {
+          "start": "2021-08-05",
+          "end": "2024-01-17"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2017-11-10",
+          "validation_start": "2017-11-13",
+          "validation_end": "2019-11-07",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 1330,
+          "validation_rows_common_models": 402,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 402,
+              "MAE": 26.51741293532338,
+              "RMSE": 44.721359549995796,
+              "MAPE_percent": 3.3966041930477724,
+              "R2": 0.9818371706802164
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 402,
+              "MAE": 46.71641791044776,
+              "RMSE": 75.21114556972555,
+              "MAPE_percent": 5.878699104321903,
+              "R2": 0.9486290125955373
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 402,
+              "MAE": 20.954754274282884,
+              "RMSE": 30.28975043488728,
+              "MAPE_percent": 2.5002157217726033,
+              "R2": 0.9916680837422476
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 402,
+              "MAE": 22.3292870972287,
+              "RMSE": 32.46490186640085,
+              "MAPE_percent": 2.58102302825385,
+              "R2": 0.9904284627241106,
+              "half_life_days": 730
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2019-11-22",
+          "validation_start": "2019-11-25",
+          "validation_end": "2021-11-25",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 1864,
+          "validation_rows_common_models": 341,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 341,
+              "MAE": 61.81818181818182,
+              "RMSE": 118.08094047897328,
+              "MAPE_percent": 4.310947218546387,
+              "R2": 0.9681074679096118
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 341,
+              "MAE": 128.47507331378299,
+              "RMSE": 208.51591217578223,
+              "MAPE_percent": 9.39210015619473,
+              "R2": 0.9005493104505693
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 341,
+              "MAE": 151.51005415482953,
+              "RMSE": 358.125786905542,
+              "MAPE_percent": 6.64712425058724,
+              "R2": 0.7066402132057875
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 341,
+              "MAE": 154.07627461452986,
+              "RMSE": 363.18123752692105,
+              "MAPE_percent": 6.757710506771733,
+              "R2": 0.6982993801538877,
+              "half_life_days": 730
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2021-11-25",
+          "validation_start": "2021-11-29",
+          "validation_end": "2024-01-17",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 2289,
+          "validation_rows_common_models": 294,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 294,
+              "MAE": 38.826530612244895,
+              "RMSE": 75.14215552813857,
+              "MAPE_percent": 2.323925130064305,
+              "R2": 0.9738082527973654
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 294,
+              "MAE": 84.94897959183673,
+              "RMSE": 138.01896497901132,
+              "MAPE_percent": 5.4267074855010815,
+              "R2": 0.9116361347481665
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 294,
+              "MAE": 42.8024692665152,
+              "RMSE": 65.35440913054045,
+              "MAPE_percent": 2.4398861181495546,
+              "R2": 0.9801871497382381
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 294,
+              "MAE": 42.02478193425808,
+              "RMSE": 66.09298990562814,
+              "MAPE_percent": 2.407490372292827,
+              "R2": 0.979736802847886,
+              "half_life_days": 730
+            }
+          ]
+        }
+      ],
+      "recommendation": "persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 1, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 2, 'recency_weighted_xgboost': 0}."
+    },
+    {
+      "crop": "potato",
+      "horizon_days": 7,
+      "test_boundary_excluded": "2024-01-11",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 550,
+            "MAE": 82.5,
+            "RMSE": 135.01161566189913,
+            "MAPE_percent": 5.60364833444778,
+            "R2": 0.919472505122259
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 550,
+            "MAE": 134.70299971147017,
+            "RMSE": 180.14743005715985,
+            "MAPE_percent": 8.344391479794968,
+            "R2": 0.8566300737189114
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 550,
+            "MAE": 133.09035766601562,
+            "RMSE": 183.5666639794262,
+            "MAPE_percent": 8.069526455448313,
+            "R2": 0.851136045775999,
+            "half_life_days": 1825
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 550,
+            "MAE": 134.70299971147017,
+            "RMSE": 180.14743005715985,
+            "MAPE_percent": 8.344391479794968,
+            "R2": 0.8566300737189114,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 550,
+            "MAE": 134.70299971147017,
+            "RMSE": 180.14743005715985,
+            "MAPE_percent": 8.344391479794968,
+            "R2": 0.8566300737189114,
+            "removed_features": [
+              "Source_Record_Count",
+              "is_weekend",
+              "Market"
+            ],
+            "input_feature_count": 14
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 550,
+            "MAE": 125.95836592240767,
+            "RMSE": 170.00701578664723,
+            "MAPE_percent": 7.925103490458911,
+            "R2": 0.8723162561895604,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 550,
+            "MAE": 128.73714177911933,
+            "RMSE": 174.06425791918508,
+            "MAPE_percent": 8.07315082155137,
+            "R2": 0.8661491523361615,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 550,
+            "MAE": 138.66861993963067,
+            "RMSE": 183.2717781332155,
+            "MAPE_percent": 8.583304196472753,
+            "R2": 0.8516139387971835,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 550,
+            "MAE": 172.8779648659446,
+            "RMSE": 223.80906136157364,
+            "MAPE_percent": 10.574717043566043,
+            "R2": 0.7787123118144674,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "is_weekend",
+          "Market"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 7163059.0,
+          "Modal_Price": 39803020.0,
+          "Max_Price": 17105654.0,
+          "Source_Record_Count": 0.0,
+          "year": 396715.09375,
+          "month": 555629.9375,
+          "day": 40890.48828125,
+          "day_of_week": 40213.78515625,
+          "day_of_year": 401057.0,
+          "is_weekend": 0.0,
+          "previous_observation_price": 1261822.25,
+          "price_30_days_earlier": 203417.703125,
+          "price_7_days_earlier": 105514.0546875,
+          "rolling_mean_previous_30_days": 140418.53125,
+          "rolling_mean_previous_7_days": 1158433.0,
+          "Market_Bara Bazar (Posta Bazar)": 0.0,
+          "Variety_Jyoti": 319801.40625,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.9996,
+            "Max_Price": 0.9995
+          },
+          "Modal_Price": {
+            "Min_Price": 0.9996,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9998
+          },
+          "Max_Price": {
+            "Min_Price": 0.9995,
+            "Modal_Price": 0.9998,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 550,
+            "MAE": 179.03236882990058,
+            "RMSE": 248.1606688720165,
+            "MAPE_percent": 10.180247127054963,
+            "R2": 0.7279380402559003,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 550,
+            "MAE": 159.47750821200285,
+            "RMSE": 214.03185599778595,
+            "MAPE_percent": 9.358081670397693,
+            "R2": 0.7976241177390577,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 550,
+            "MAE": 133.09035766601562,
+            "RMSE": 183.5666639794262,
+            "MAPE_percent": 8.069526455448313,
+            "R2": 0.851136045775999,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 1825,
+        "seasonal_naive_validation_comparison": {
+          "rows": 369,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 369,
+            "MAE": 118.41463414634147,
+            "RMSE": 185.81451105961884,
+            "MAPE_percent": 8.091799596326723,
+            "R2": 0.8468142549566423
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 369,
+            "MAE": 81.16531165311653,
+            "RMSE": 138.290472349137,
+            "MAPE_percent": 5.41444665667805,
+            "R2": 0.9151516073844014
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 369,
+            "MAE": 129.99262086615008,
+            "RMSE": 174.62618394826387,
+            "MAPE_percent": 8.162615540106385,
+            "R2": 0.8647062213208722
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          }
+        ],
+        "best_validation_ablation_by_rmse": "remove_Min_Price",
+        "validation_date_range": {
+          "start": "2021-06-12",
+          "end": "2024-01-02"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2017-11-08",
+          "validation_start": "2017-11-16",
+          "validation_end": "2019-10-18",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 1466,
+          "validation_rows_common_models": 409,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 409,
+              "MAE": 43.960880195599024,
+              "RMSE": 69.93535261391247,
+              "MAPE_percent": 5.748202984284152,
+              "R2": 0.9519494971563079
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 409,
+              "MAE": 57.946210268948654,
+              "RMSE": 92.84421845088417,
+              "MAPE_percent": 7.476226581565952,
+              "R2": 0.9153135108849626
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 409,
+              "MAE": 53.79512050041068,
+              "RMSE": 71.18587534343041,
+              "MAPE_percent": 6.526038540448788,
+              "R2": 0.9502157397245964
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 409,
+              "MAE": 53.1737801474872,
+              "RMSE": 69.6366565026428,
+              "MAPE_percent": 6.39142471440344,
+              "R2": 0.9523590710790989,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2019-10-11",
+          "validation_start": "2019-10-24",
+          "validation_end": "2021-09-27",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 2047,
+          "validation_rows_common_models": 357,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 357,
+              "MAE": 144.36974789915968,
+              "RMSE": 259.72620792140424,
+              "MAPE_percent": 10.07590095666874,
+              "R2": 0.864519773457535
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 357,
+              "MAE": 205.2941176470588,
+              "RMSE": 353.81039091169555,
+              "MAPE_percent": 14.829605647995129,
+              "R2": 0.74858827292296
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 357,
+              "MAE": 244.24234872171525,
+              "RMSE": 463.6138326293781,
+              "MAPE_percent": 12.096647077491744,
+              "R2": 0.5683247637653488
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 357,
+              "MAE": 245.09368315197173,
+              "RMSE": 463.785614934045,
+              "MAPE_percent": 12.194424674310255,
+              "R2": 0.5680048082340101,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2021-09-20",
+          "validation_start": "2021-09-29",
+          "validation_end": "2023-12-14",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 2509,
+          "validation_rows_common_models": 301,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 301,
+              "MAE": 92.19269102990033,
+              "RMSE": 151.5375242719059,
+              "MAPE_percent": 5.915782150881103,
+              "R2": 0.8883095591872899
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 301,
+              "MAE": 136.59468438538207,
+              "RMSE": 204.45596720300668,
+              "MAPE_percent": 9.068118756190149,
+              "R2": 0.7966822897309909
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 301,
+              "MAE": 162.48675902103665,
+              "RMSE": 199.75159176914607,
+              "MAPE_percent": 9.876020382346884,
+              "R2": 0.8059310182965497
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 301,
+              "MAE": 150.2602277483259,
+              "RMSE": 195.79443751155804,
+              "MAPE_percent": 8.873011480372067,
+              "R2": 0.813544014950933,
+              "half_life_days": 1825
+            }
+          ]
+        }
+      ],
+      "recommendation": "persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 2, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 0, 'recency_weighted_xgboost': 1}."
+    },
+    {
+      "crop": "tomato",
+      "horizon_days": 1,
+      "test_boundary_excluded": "2024-05-25",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 617,
+            "MAE": 250.24311183144246,
+            "RMSE": 455.6150668503017,
+            "MAPE_percent": 7.54858979493414,
+            "R2": 0.9257509604319675
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 617,
+            "MAE": 227.90659939411972,
+            "RMSE": 465.4339948196137,
+            "MAPE_percent": 6.615708753411176,
+            "R2": 0.9225162044551912
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 617,
+            "MAE": 230.74809277502027,
+            "RMSE": 487.24898788184197,
+            "MAPE_percent": 6.6885546490565355,
+            "R2": 0.9150826218418507,
+            "half_life_days": 1825
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 617,
+            "MAE": 227.90659939411972,
+            "RMSE": 465.4339948196137,
+            "MAPE_percent": 6.615708753411176,
+            "R2": 0.9225162044551912,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 617,
+            "MAE": 227.90659939411972,
+            "RMSE": 465.4339948196137,
+            "MAPE_percent": 6.615708753411176,
+            "R2": 0.9225162044551912,
+            "removed_features": [
+              "Source_Record_Count",
+              "is_weekend",
+              "Market",
+              "Variety"
+            ],
+            "input_feature_count": 13
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 617,
+            "MAE": 225.36010524558094,
+            "RMSE": 461.00124874979946,
+            "MAPE_percent": 6.4675365118206045,
+            "R2": 0.9239850719052971,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 617,
+            "MAE": 245.82240619381204,
+            "RMSE": 463.7694622893105,
+            "MAPE_percent": 7.505622817830441,
+            "R2": 0.9230694243496025,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 617,
+            "MAE": 223.65059677940133,
+            "RMSE": 470.376281263712,
+            "MAPE_percent": 6.360282218804188,
+            "R2": 0.9208619191658133,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 617,
+            "MAE": 300.4632971963001,
+            "RMSE": 547.467629036364,
+            "MAPE_percent": 8.798308654527217,
+            "R2": 0.8927958554720097,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "is_weekend",
+          "Market",
+          "Variety"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 45761908.0,
+          "Modal_Price": 84541552.0,
+          "Max_Price": 157585504.0,
+          "Source_Record_Count": 0.0,
+          "year": 550160.0625,
+          "month": 64804.98828125,
+          "day": 331682.5,
+          "day_of_week": 764515.6875,
+          "day_of_year": 755575.875,
+          "is_weekend": 0.0,
+          "previous_observation_price": 8688088.0,
+          "price_30_days_earlier": 590455.375,
+          "price_7_days_earlier": 591316.1875,
+          "rolling_mean_previous_30_days": 682277.75,
+          "rolling_mean_previous_7_days": 10284960.0,
+          "Market_Sealdah Koley Market": 0.0,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.9945,
+            "Max_Price": 0.99
+          },
+          "Modal_Price": {
+            "Min_Price": 0.9945,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9962
+          },
+          "Max_Price": {
+            "Min_Price": 0.99,
+            "Modal_Price": 0.9962,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 617,
+            "MAE": 241.78529395006078,
+            "RMSE": 514.6240051852456,
+            "MAPE_percent": 7.064559997165119,
+            "R2": 0.905272785603003,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 617,
+            "MAE": 240.17329770278312,
+            "RMSE": 517.2313929989209,
+            "MAPE_percent": 6.92685441949841,
+            "R2": 0.9043104663885321,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 617,
+            "MAE": 230.74809277502027,
+            "RMSE": 487.24898788184197,
+            "MAPE_percent": 6.6885546490565355,
+            "R2": 0.9150826218418507,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 1825,
+        "seasonal_naive_validation_comparison": {
+          "rows": 559,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 559,
+            "MAE": 500.3577817531306,
+            "RMSE": 814.8773188172064,
+            "MAPE_percent": 15.10528007672553,
+            "R2": 0.7190078323465879
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 559,
+            "MAE": 234.34704830053667,
+            "RMSE": 422.4894278403325,
+            "MAPE_percent": 7.35824296908916,
+            "R2": 0.9244661804238868
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 559,
+            "MAE": 195.92334246422183,
+            "RMSE": 333.7143588242571,
+            "MAPE_percent": 6.322132819975114,
+            "R2": 0.9528741125195509
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          }
+        ],
+        "best_validation_ablation_by_rmse": "remove_Min_Price",
+        "validation_date_range": {
+          "start": "2022-02-25",
+          "end": "2024-05-18"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2018-04-21",
+          "validation_start": "2018-04-23",
+          "validation_end": "2020-07-10",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 1920,
+          "validation_rows_common_models": 428,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 428,
+              "MAE": 245.09345794392524,
+              "RMSE": 420.9191100392826,
+              "MAPE_percent": 8.855639659461428,
+              "R2": 0.8279581178253685
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 428,
+              "MAE": 426.6355140186916,
+              "RMSE": 617.7287309545582,
+              "MAPE_percent": 16.042087848371338,
+              "R2": 0.6294622155247156
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 428,
+              "MAE": 184.52283171181367,
+              "RMSE": 296.71993556518873,
+              "MAPE_percent": 6.958314328202341,
+              "R2": 0.9145070407036742
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 428,
+              "MAE": 187.3307130047094,
+              "RMSE": 301.0679459663973,
+              "MAPE_percent": 7.0759669329449535,
+              "R2": 0.9119831265492129,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2020-07-09",
+          "validation_start": "2020-07-11",
+          "validation_end": "2022-05-27",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 2444,
+          "validation_rows_common_models": 456,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 456,
+              "MAE": 275.6578947368421,
+              "RMSE": 482.6598453525935,
+              "MAPE_percent": 8.11427755927183,
+              "R2": 0.9203005699820677
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 456,
+              "MAE": 554.6052631578947,
+              "RMSE": 855.1315688243535,
+              "MAPE_percent": 16.66703034199756,
+              "R2": 0.7498279681871454
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 456,
+              "MAE": 237.78692827726664,
+              "RMSE": 363.0940728316744,
+              "MAPE_percent": 6.904135902271424,
+              "R2": 0.954896401173225
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 456,
+              "MAE": 231.22535317404228,
+              "RMSE": 357.30909079443325,
+              "MAPE_percent": 6.833906171934198,
+              "R2": 0.95632217455606,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2022-05-27",
+          "validation_start": "2022-05-31",
+          "validation_end": "2024-05-18",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 2969,
+          "validation_rows_common_models": 467,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 467,
+              "MAE": 250.96359743040685,
+              "RMSE": 427.8825911126812,
+              "MAPE_percent": 7.737149395011583,
+              "R2": 0.9146106550829912
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 467,
+              "MAE": 509.85010706638116,
+              "RMSE": 801.3772940705396,
+              "MAPE_percent": 15.534578953843683,
+              "R2": 0.7004781469700572
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 467,
+              "MAE": 195.80846409930408,
+              "RMSE": 330.2474579062188,
+              "MAPE_percent": 6.364311478974597,
+              "R2": 0.9491333174837913
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 467,
+              "MAE": 204.75417979728488,
+              "RMSE": 341.8260472749839,
+              "MAPE_percent": 6.757577781094243,
+              "R2": 0.9455039840084825,
+              "half_life_days": 1825
+            }
+          ]
+        }
+      ],
+      "recommendation": "persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 0, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 2, 'recency_weighted_xgboost': 1}."
+    },
+    {
+      "crop": "tomato",
+      "horizon_days": 7,
+      "test_boundary_excluded": "2024-05-29",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 598,
+            "MAE": 532.9431438127091,
+            "RMSE": 859.1334982952164,
+            "MAPE_percent": 15.747036321453114,
+            "R2": 0.7096968864560316
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 598,
+            "MAE": 497.725959293021,
+            "RMSE": 775.5458803243845,
+            "MAPE_percent": 15.34067106516264,
+            "R2": 0.76343778471581
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 598,
+            "MAE": 511.5664023715118,
+            "RMSE": 800.8263369474122,
+            "MAPE_percent": 15.62936556960111,
+            "R2": 0.7477639928972238,
+            "half_life_days": 1825
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 598,
+            "MAE": 497.725959293021,
+            "RMSE": 775.5458803243845,
+            "MAPE_percent": 15.34067106516264,
+            "R2": 0.76343778471581,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 598,
+            "MAE": 497.725959293021,
+            "RMSE": 775.5458803243845,
+            "MAPE_percent": 15.34067106516264,
+            "R2": 0.76343778471581,
+            "removed_features": [
+              "Source_Record_Count",
+              "is_weekend",
+              "Market",
+              "Variety"
+            ],
+            "input_feature_count": 13
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 598,
+            "MAE": 495.995634251215,
+            "RMSE": 774.6505965876821,
+            "MAPE_percent": 15.279402184094574,
+            "R2": 0.7639836403897202,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 598,
+            "MAE": 489.4421533693039,
+            "RMSE": 771.2314824372462,
+            "MAPE_percent": 15.056336540561388,
+            "R2": 0.7660624769732357,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 598,
+            "MAE": 498.37822384020956,
+            "RMSE": 786.0107197428621,
+            "MAPE_percent": 15.298628552372515,
+            "R2": 0.7570106014028393,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 598,
+            "MAE": 540.8572922518421,
+            "RMSE": 840.8255807248681,
+            "MAPE_percent": 16.523731052812316,
+            "R2": 0.721937630128973,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "is_weekend",
+          "Market",
+          "Variety"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 149651456.0,
+          "Modal_Price": 120538128.0,
+          "Max_Price": 284532640.0,
+          "Source_Record_Count": 0.0,
+          "year": 9389032.0,
+          "month": 10010435.0,
+          "day": 5894686.0,
+          "day_of_week": 1115222.625,
+          "day_of_year": 9602637.0,
+          "is_weekend": 0.0,
+          "previous_observation_price": 43075748.0,
+          "price_30_days_earlier": 4612180.5,
+          "price_7_days_earlier": 3307685.75,
+          "rolling_mean_previous_30_days": 5951277.0,
+          "rolling_mean_previous_7_days": 48617444.0,
+          "Market_Sealdah Koley Market": 0.0,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.9945,
+            "Max_Price": 0.9901
+          },
+          "Modal_Price": {
+            "Min_Price": 0.9945,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9962
+          },
+          "Max_Price": {
+            "Min_Price": 0.9901,
+            "Modal_Price": 0.9962,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 598,
+            "MAE": 541.7396532141644,
+            "RMSE": 834.5468499440835,
+            "MAPE_percent": 16.395983800760092,
+            "R2": 0.7260748977504825,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 598,
+            "MAE": 519.617302425729,
+            "RMSE": 808.1053019502241,
+            "MAPE_percent": 15.919549341728484,
+            "R2": 0.7431578478336079,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 598,
+            "MAE": 511.5664023715118,
+            "RMSE": 800.8263369474122,
+            "MAPE_percent": 15.62936556960111,
+            "R2": 0.7477639928972238,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 1825,
+        "seasonal_naive_validation_comparison": {
+          "rows": 541,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 541,
+            "MAE": 718.1146025878004,
+            "RMSE": 1144.6492089108604,
+            "MAPE_percent": 21.52547892914789,
+            "R2": 0.45659390455409243
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 541,
+            "MAE": 508.68761552680223,
+            "RMSE": 814.8120452786878,
+            "MAPE_percent": 15.286560830684179,
+            "R2": 0.7246439888798991
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 541,
+            "MAE": 485.02549644935596,
+            "RMSE": 748.4266249082596,
+            "MAPE_percent": 15.17625036243252,
+            "R2": 0.7676845257728171
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "standard_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "recency_weighted_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          }
+        ],
+        "best_validation_ablation_by_rmse": "remove_Modal_Price",
+        "validation_date_range": {
+          "start": "2022-03-12",
+          "end": "2024-05-21"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2018-05-09",
+          "validation_start": "2018-05-17",
+          "validation_end": "2020-07-29",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 1871,
+          "validation_rows_common_models": 414,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 414,
+              "MAE": 443.96135265700485,
+              "RMSE": 634.8950995555199,
+              "MAPE_percent": 16.2336181154022,
+              "R2": 0.6410722832747826
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 414,
+              "MAE": 536.231884057971,
+              "RMSE": 725.2186077214975,
+              "MAPE_percent": 19.511475243961222,
+              "R2": 0.5316819209027515
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 414,
+              "MAE": 476.9668287194294,
+              "RMSE": 641.7714984703999,
+              "MAPE_percent": 17.98199260802172,
+              "R2": 0.6332552563956757
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 414,
+              "MAE": 471.5856228888323,
+              "RMSE": 639.0401960253168,
+              "MAPE_percent": 17.62193037483418,
+              "R2": 0.6363702569196583,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2020-07-22",
+          "validation_start": "2020-07-31",
+          "validation_end": "2022-06-13",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 2385,
+          "validation_rows_common_models": 450,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 450,
+              "MAE": 537.7777777777778,
+              "RMSE": 823.2995944504177,
+              "MAPE_percent": 15.94418244938402,
+              "R2": 0.7711133085757261
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 450,
+              "MAE": 741.5555555555555,
+              "RMSE": 1100.2121007636058,
+              "MAPE_percent": 22.372420714134773,
+              "R2": 0.5912501813464158
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 450,
+              "MAE": 540.7281475151909,
+              "RMSE": 816.0542665893629,
+              "MAPE_percent": 15.168796011051553,
+              "R2": 0.7751241499750912
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 450,
+              "MAE": 539.1661735026041,
+              "RMSE": 816.7522782196023,
+              "MAPE_percent": 15.504218259163933,
+              "R2": 0.774739290547267,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2022-06-06",
+          "validation_start": "2022-06-14",
+          "validation_end": "2024-05-21",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 2896,
+          "validation_rows_common_models": 453,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 453,
+              "MAE": 502.4282560706402,
+              "RMSE": 790.6461995124823,
+              "MAPE_percent": 15.66189191433647,
+              "R2": 0.6856479946739761
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 453,
+              "MAE": 693.3774834437086,
+              "RMSE": 1076.0384378110286,
+              "MAPE_percent": 21.98565039989539,
+              "R2": 0.41775277098116814
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 453,
+              "MAE": 528.1055118653421,
+              "RMSE": 765.1024210927479,
+              "MAPE_percent": 17.865548459942307,
+              "R2": 0.7056317186587076
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 453,
+              "MAE": 521.3922377832678,
+              "RMSE": 764.8319368757504,
+              "MAPE_percent": 17.66159980826763,
+              "R2": 0.7058398160261752,
+              "half_life_days": 1825
+            }
+          ]
+        }
+      ],
+      "recommendation": "persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 1, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 1, 'recency_weighted_xgboost': 1}."
+    },
+    {
+      "crop": "onion",
+      "horizon_days": 1,
+      "test_boundary_excluded": "2023-10-10",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 564,
+            "MAE": 100.37234042553192,
+            "RMSE": 176.72578630776917,
+            "MAPE_percent": 4.730785904032899,
+            "R2": 0.9379516790018434
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 564,
+            "MAE": 69.49722582228641,
+            "RMSE": 115.41859823943157,
+            "MAPE_percent": 3.0707313294771326,
+            "R2": 0.9735343978336349
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 564,
+            "MAE": 70.96619864389406,
+            "RMSE": 118.48355465328801,
+            "MAPE_percent": 3.127624381396944,
+            "R2": 0.9721101396913702,
+            "half_life_days": 1825
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 564,
+            "MAE": 69.49722582228641,
+            "RMSE": 115.41859823943157,
+            "MAPE_percent": 3.0707313294771326,
+            "R2": 0.9735343978336349,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 564,
+            "MAE": 69.49722582228641,
+            "RMSE": 115.41859823943157,
+            "MAPE_percent": 3.0707313294771326,
+            "R2": 0.9735343978336349,
+            "removed_features": [
+              "Source_Record_Count",
+              "day_of_week",
+              "is_weekend",
+              "Market",
+              "Variety"
+            ],
+            "input_feature_count": 12
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 564,
+            "MAE": 68.09128911444482,
+            "RMSE": 115.63166210532893,
+            "MAPE_percent": 2.980496897063565,
+            "R2": 0.973436596122374,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 564,
+            "MAE": 75.82691349543578,
+            "RMSE": 120.83963578960872,
+            "MAPE_percent": 3.3646166866290996,
+            "R2": 0.9709899148092513,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 564,
+            "MAE": 67.61810313556211,
+            "RMSE": 113.14592713770008,
+            "MAPE_percent": 3.0449855813630213,
+            "R2": 0.9745663881085114,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 564,
+            "MAE": 113.45588478467143,
+            "RMSE": 188.67116552163208,
+            "MAPE_percent": 5.228982954688681,
+            "R2": 0.9292801625927247,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "day_of_week",
+          "is_weekend",
+          "Market",
+          "Variety"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 97533216.0,
+          "Modal_Price": 67178808.0,
+          "Max_Price": 81297792.0,
+          "Source_Record_Count": 0.0,
+          "year": 243928.3125,
+          "month": 103765.75,
+          "day": 277221.625,
+          "day_of_week": 0.0,
+          "day_of_year": 194295.953125,
+          "is_weekend": 0.0,
+          "previous_observation_price": 1581396.5,
+          "price_30_days_earlier": 270541.4375,
+          "price_7_days_earlier": 310465.71875,
+          "rolling_mean_previous_30_days": 549876.4375,
+          "rolling_mean_previous_7_days": 1173545.375,
+          "Market_Bara Bazar (Posta Bazar)": 0.0,
+          "Variety_Nasik": 0.0,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.998,
+            "Max_Price": 0.9975
+          },
+          "Modal_Price": {
+            "Min_Price": 0.998,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9988
+          },
+          "Max_Price": {
+            "Min_Price": 0.9975,
+            "Modal_Price": 0.9988,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 564,
+            "MAE": 79.68324907451657,
+            "RMSE": 130.67988597653684,
+            "MAPE_percent": 3.502647744696505,
+            "R2": 0.9660728262761294,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 564,
+            "MAE": 74.81649390687333,
+            "RMSE": 124.15835847303975,
+            "MAPE_percent": 3.2910165773415962,
+            "R2": 0.9693745757983783,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 564,
+            "MAE": 70.96619864389406,
+            "RMSE": 118.48355465328801,
+            "MAPE_percent": 3.127624381396944,
+            "R2": 0.9721101396913702,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 1825,
+        "seasonal_naive_validation_comparison": {
+          "rows": 446,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 446,
+            "MAE": 204.1255605381166,
+            "RMSE": 324.14340374029024,
+            "MAPE_percent": 9.50260029112067,
+            "R2": 0.778334016254058
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 446,
+            "MAE": 101.99551569506727,
+            "RMSE": 176.81410775034772,
+            "MAPE_percent": 4.8649168317634865,
+            "R2": 0.9340433629900681
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 446,
+            "MAE": 72.44984812373004,
+            "RMSE": 117.25052637761343,
+            "MAPE_percent": 3.2137249302680644,
+            "R2": 0.9709962416323007
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "standard_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "recency_weighted_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          }
+        ],
+        "best_validation_ablation_by_rmse": "remove_Max_Price",
+        "validation_date_range": {
+          "start": "2021-02-05",
+          "end": "2023-10-05"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2016-11-30",
+          "validation_start": "2016-12-02",
+          "validation_end": "2019-02-26",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 1609,
+          "validation_rows_common_models": 624,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 624,
+              "MAE": 119.55929487179488,
+              "RMSE": 186.33150858012067,
+              "MAPE_percent": 6.838574486201643,
+              "R2": 0.9635257797934891
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 624,
+              "MAE": 230.45673076923077,
+              "RMSE": 344.9369948972101,
+              "MAPE_percent": 12.985420933263136,
+              "R2": 0.8750049063051546
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 624,
+              "MAE": 83.18546510354066,
+              "RMSE": 135.23528262367157,
+              "MAPE_percent": 4.766246285573642,
+              "R2": 0.9807870770336845
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 624,
+              "MAE": 83.48159193381285,
+              "RMSE": 135.55503159478104,
+              "MAPE_percent": 4.796785342272344,
+              "R2": 0.980696115935001,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2019-02-25",
+          "validation_start": "2019-02-27",
+          "validation_end": "2021-06-17",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 2331,
+          "validation_rows_common_models": 460,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 460,
+              "MAE": 160.2826086956522,
+              "RMSE": 281.45082202294475,
+              "MAPE_percent": 6.624137437175581,
+              "R2": 0.9561049097883622
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 460,
+              "MAE": 325.92391304347825,
+              "RMSE": 522.4166773588001,
+              "MAPE_percent": 13.546332863126429,
+              "R2": 0.8487675567789502
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 460,
+              "MAE": 110.33646970002548,
+              "RMSE": 201.0565667758827,
+              "MAPE_percent": 4.501724166295983,
+              "R2": 0.9776000304650295
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 460,
+              "MAE": 110.39364783245584,
+              "RMSE": 201.09801639914664,
+              "MAPE_percent": 4.559771237613278,
+              "R2": 0.9775907936017975,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2021-06-16",
+          "validation_start": "2021-06-18",
+          "validation_end": "2023-10-03",
+          "train_target_embargo_days": 1,
+          "validation_target_embargo_days_before_final_test": 1,
+          "train_rows": 2898,
+          "validation_rows_common_models": 345,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 345,
+              "MAE": 99.44927536231884,
+              "RMSE": 168.96016167098105,
+              "MAPE_percent": 4.593932033726871,
+              "R2": 0.927427765670322
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 345,
+              "MAE": 173.47826086956522,
+              "RMSE": 265.11222671469375,
+              "MAPE_percent": 7.751878045603536,
+              "R2": 0.8213259933737593
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 345,
+              "MAE": 71.32228950832202,
+              "RMSE": 110.67251190059135,
+              "MAPE_percent": 3.0569843690829526,
+              "R2": 0.9688626681248548
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 345,
+              "MAE": 71.15006651947463,
+              "RMSE": 111.352395565522,
+              "MAPE_percent": 3.0762615252841985,
+              "R2": 0.9684789271575727,
+              "half_life_days": 1825
+            }
+          ]
+        }
+      ],
+      "recommendation": "standard_xgboost (validation and at least two walk-forward RMSE wins). Walk-forward RMSE winners: {'persistence_baseline': 0, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 3, 'recency_weighted_xgboost': 0}."
+    },
+    {
+      "crop": "onion",
+      "horizon_days": 7,
+      "test_boundary_excluded": "2023-10-04",
+      "validation_experiments": {
+        "validation_model_comparisons": [
+          {
+            "model": "persistence_baseline",
+            "rows": 609,
+            "MAE": 220.04105090311987,
+            "RMSE": 349.0989457039732,
+            "MAPE_percent": 9.886377409521131,
+            "R2": 0.7737092123923645
+          },
+          {
+            "model": "saved_xgboost_parameters_retrained_train_only",
+            "rows": 609,
+            "MAE": 219.42008944606937,
+            "RMSE": 317.2299195781685,
+            "MAPE_percent": 9.693166283735763,
+            "R2": 0.813139252518809
+          },
+          {
+            "model": "validation_selected_recency_weighted_xgboost",
+            "rows": 609,
+            "MAE": 223.42352365077227,
+            "RMSE": 318.9039297275316,
+            "MAPE_percent": 10.02268674900482,
+            "R2": 0.8111619351021907,
+            "half_life_days": 1825
+          }
+        ],
+        "feature_ablations": [
+          {
+            "model": "full_feature_set",
+            "rows": 609,
+            "MAE": 219.42008944606937,
+            "RMSE": 317.2299195781685,
+            "MAPE_percent": 9.693166283735763,
+            "R2": 0.813139252518809,
+            "removed_features": [],
+            "input_feature_count": 17
+          },
+          {
+            "model": "remove_zero_gain_features",
+            "rows": 609,
+            "MAE": 219.42008944606937,
+            "RMSE": 317.2299195781685,
+            "MAPE_percent": 9.693166283735763,
+            "R2": 0.813139252518809,
+            "removed_features": [
+              "Source_Record_Count",
+              "is_weekend",
+              "Market"
+            ],
+            "input_feature_count": 14
+          },
+          {
+            "model": "remove_Min_Price",
+            "rows": 609,
+            "MAE": 218.44486049908917,
+            "RMSE": 317.8589087665897,
+            "MAPE_percent": 9.694180763340912,
+            "R2": 0.8123975197716784,
+            "removed_features": [
+              "Min_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Modal_Price",
+            "rows": 609,
+            "MAE": 220.03997331691298,
+            "RMSE": 319.0708043788074,
+            "MAPE_percent": 9.770946372958566,
+            "R2": 0.8109642546843928,
+            "removed_features": [
+              "Modal_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_Max_Price",
+            "rows": 609,
+            "MAE": 220.84060784200534,
+            "RMSE": 319.5255997487953,
+            "MAPE_percent": 9.78058313442072,
+            "R2": 0.8104249771816477,
+            "removed_features": [
+              "Max_Price"
+            ],
+            "input_feature_count": 16
+          },
+          {
+            "model": "remove_all_same_day_price_features",
+            "rows": 609,
+            "MAE": 247.7327475962772,
+            "RMSE": 347.0278113838308,
+            "MAPE_percent": 10.751773137045191,
+            "R2": 0.7763863234749658,
+            "removed_features": [
+              "Min_Price",
+              "Modal_Price",
+              "Max_Price"
+            ],
+            "input_feature_count": 14
+          }
+        ],
+        "zero_gain_raw_features_removed": [
+          "Source_Record_Count",
+          "is_weekend",
+          "Market"
+        ],
+        "saved_xgboost_gain_by_encoded_feature": {
+          "Min_Price": 119135240.0,
+          "Modal_Price": 184508144.0,
+          "Max_Price": 45164860.0,
+          "Source_Record_Count": 0.0,
+          "year": 1964967.5,
+          "month": 3174983.5,
+          "day": 2110132.25,
+          "day_of_week": 1410163.75,
+          "day_of_year": 3385433.25,
+          "is_weekend": 0.0,
+          "previous_observation_price": 11868048.0,
+          "price_30_days_earlier": 2873631.0,
+          "price_7_days_earlier": 2341347.5,
+          "rolling_mean_previous_30_days": 2479742.0,
+          "rolling_mean_previous_7_days": 15831475.0,
+          "Market_Bara Bazar (Posta Bazar)": 0.0,
+          "Variety_Nasik": 2290123.5,
+          "Variety_Other": 0.0
+        },
+        "same_day_price_correlations_training_only": {
+          "Min_Price": {
+            "Min_Price": 1.0,
+            "Modal_Price": 0.9981,
+            "Max_Price": 0.9976
+          },
+          "Modal_Price": {
+            "Min_Price": 0.9981,
+            "Modal_Price": 1.0,
+            "Max_Price": 0.9988
+          },
+          "Max_Price": {
+            "Min_Price": 0.9976,
+            "Modal_Price": 0.9988,
+            "Max_Price": 1.0
+          }
+        },
+        "recency_half_life_candidates": [
+          {
+            "model": "recency_weighted_half_life_365_days",
+            "rows": 609,
+            "MAE": 253.17499510916974,
+            "RMSE": 346.24764078475033,
+            "MAPE_percent": 11.275556695121884,
+            "R2": 0.777390627497347,
+            "half_life_days": 365
+          },
+          {
+            "model": "recency_weighted_half_life_730_days",
+            "rows": 609,
+            "MAE": 234.78409690418462,
+            "RMSE": 330.003415138375,
+            "MAPE_percent": 10.551595206904137,
+            "R2": 0.7977881193992045,
+            "half_life_days": 730
+          },
+          {
+            "model": "recency_weighted_half_life_1825_days",
+            "rows": 609,
+            "MAE": 223.42352365077227,
+            "RMSE": 318.9039297275316,
+            "MAPE_percent": 10.02268674900482,
+            "R2": 0.8111619351021907,
+            "half_life_days": 1825
+          }
+        ],
+        "selected_recency_half_life_days": 1825,
+        "seasonal_naive_validation_comparison": {
+          "rows": 484,
+          "seasonal_naive": {
+            "model": "seasonal_naive_exact_7_days_earlier",
+            "rows": 484,
+            "MAE": 278.31611570247935,
+            "RMSE": 444.4210529599713,
+            "MAPE_percent": 12.618831357303067,
+            "R2": 0.6308664907360573
+          },
+          "persistence_same_rows": {
+            "model": "persistence_baseline_on_seasonal_comparable_rows",
+            "rows": 484,
+            "MAE": 208.1404958677686,
+            "RMSE": 324.31475757891604,
+            "MAPE_percent": 9.043245006980323,
+            "R2": 0.803425289000839
+          },
+          "xgboost_same_rows": {
+            "model": "xgboost_on_seasonal_comparable_rows",
+            "rows": 484,
+            "MAE": 212.24469221130875,
+            "RMSE": 306.7133919592614,
+            "MAPE_percent": 8.9964332659373,
+            "R2": 0.8241834712631522
+          },
+          "recommended_over_persistence": false
+        },
+        "validation_recommendations": [
+          {
+            "candidate": "standard_xgboost",
+            "validation_selection": "standard_xgboost",
+            "beats_persistence_on_both_mae_rmse": true
+          },
+          {
+            "candidate": "recency_weighted_xgboost",
+            "validation_selection": "persistence_baseline",
+            "beats_persistence_on_both_mae_rmse": false
+          }
+        ],
+        "best_validation_ablation_by_rmse": "full_feature_set",
+        "validation_date_range": {
+          "start": "2021-01-04",
+          "end": "2023-09-26"
+        }
+      },
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2016-11-08",
+          "validation_start": "2016-11-22",
+          "validation_end": "2019-01-28",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 1777,
+          "validation_rows_common_models": 666,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 666,
+              "MAE": 243.31831831831832,
+              "RMSE": 365.84346576294274,
+              "MAPE_percent": 13.73309652418875,
+              "R2": 0.8573789681188627
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 666,
+              "MAE": 290.36786786786786,
+              "RMSE": 456.38073017040375,
+              "MAPE_percent": 16.394299293403638,
+              "R2": 0.7780538751124997
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 666,
+              "MAE": 270.714876650332,
+              "RMSE": 426.3562530834383,
+              "MAPE_percent": 14.2098717555416,
+              "R2": 0.8062961544140863
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 666,
+              "MAE": 274.4459840700075,
+              "RMSE": 439.4950623651718,
+              "MAPE_percent": 14.201291326399199,
+              "R2": 0.7941736514556763,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 2,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2019-01-21",
+          "validation_start": "2019-01-29",
+          "validation_end": "2021-05-04",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 2577,
+          "validation_rows_common_models": 491,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 491,
+              "MAE": 324.13441955193485,
+              "RMSE": 530.2541372793172,
+              "MAPE_percent": 13.474159192269566,
+              "R2": 0.8375626020996763
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 491,
+              "MAE": 414.6537678207739,
+              "RMSE": 647.8018212329046,
+              "MAPE_percent": 18.184175183210286,
+              "R2": 0.7575611464428211
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 491,
+              "MAE": 278.5826171129153,
+              "RMSE": 443.7106903039946,
+              "MAPE_percent": 11.418683790565758,
+              "R2": 0.8862588337719237
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 491,
+              "MAE": 280.1101679597998,
+              "RMSE": 443.1549692390987,
+              "MAPE_percent": 11.62247062490497,
+              "R2": 0.8865435633538575,
+              "half_life_days": 1825
+            }
+          ]
+        },
+        {
+          "fold": 3,
+          "status": "evaluated",
+          "train_start": "2008-10-16",
+          "train_end": "2021-04-27",
+          "validation_start": "2021-05-10",
+          "validation_end": "2023-09-26",
+          "train_target_embargo_days": 7,
+          "validation_target_embargo_days_before_final_test": 7,
+          "train_rows": 3184,
+          "validation_rows_common_models": 378,
+          "all_validation_dates_before_final_test": true,
+          "metrics": [
+            {
+              "model": "persistence_baseline",
+              "rows": 378,
+              "MAE": 177.1031746031746,
+              "RMSE": 265.7505344507261,
+              "MAPE_percent": 7.512973243223452,
+              "R2": 0.8009411722535315
+            },
+            {
+              "model": "seasonal_naive_exact_7_days_earlier",
+              "rows": 378,
+              "MAE": 224.36507936507937,
+              "RMSE": 332.9376619916809,
+              "MAPE_percent": 9.562497663474673,
+              "R2": 0.6875654886084613
+            },
+            {
+              "model": "standard_xgboost",
+              "rows": 378,
+              "MAE": 184.64740248584243,
+              "RMSE": 266.9946430954373,
+              "MAPE_percent": 7.754676627510139,
+              "R2": 0.7990730255241811
+            },
+            {
+              "model": "recency_weighted_xgboost",
+              "rows": 378,
+              "MAE": 184.4306724588707,
+              "RMSE": 269.69215734642324,
+              "MAPE_percent": 7.7210494142709,
+              "R2": 0.7949924839134389,
+              "half_life_days": 1825
+            }
+          ]
+        }
+      ],
+      "recommendation": "persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 2, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 0, 'recency_weighted_xgboost': 1}."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿state,district,crop,district_level_source_identified,local_production_values_available,estimate_year,available_estimate_years,estimate_type,area_thousand_hectares,production_thousand_tonnes,yield_kg_per_hectare,season,data_status,production_data_quality_status,source_id
+West Bengal,Hooghly,potato,True,False,,,,,,,,district_dataset_identified_values_not_ingested,not_assessed,des_district_apy_upag
+West Bengal,Hooghly,onion,True,True,2022-23,2021-22;2022-23,Final Estimate,3.786,74.343,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Paschim Medinipur,potato,True,False,,,,,,,,district_dataset_identified_values_not_ingested,not_assessed,des_district_apy_upag
+West Bengal,Purba Bardhaman,potato,True,False,,,,,,,,district_dataset_identified_values_not_ingested,not_assessed,des_district_apy_upag
+West Bengal,Purba Bardhaman,onion,True,True,2022-23,2021-22;2022-23,Final Estimate,3.186,53.213,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Bankura,potato,True,False,,,,,,,,district_dataset_identified_values_not_ingested,not_assessed,des_district_apy_upag
+West Bengal,Nadia,tomato,True,True,2022-23,2021-22;2022-23,Final Estimate,4.905,122.625,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Nadia,onion,True,True,2022-23,2021-22;2022-23,Final Estimate,3.655,74.33,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Murshidabad,tomato,True,True,2022-23,2021-22;2022-23,Final Estimate,4.992,105.38,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Murshidabad,onion,True,True,2022-23,2021-22;2022-23,Final Estimate,12.834,282.348,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23
+West Bengal,Cooch Behar,tomato,True,True,2022-23,2021-22;2022-23,Final Estimate,3.44,155.905,,not specified,local_district_values_obtained,review_required,wb_fpi_horticulture_2022_23
+West Bengal,Jalpaiguri,tomato,True,True,2022-23,2021-22;2022-23,Final Estimate,1.802,44.597,,not specified,local_district_values_obtained,transcribed_source_values,wb_fpi_horticulture_2022_23

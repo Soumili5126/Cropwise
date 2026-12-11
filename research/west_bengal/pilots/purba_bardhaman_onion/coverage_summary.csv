@@ -1,0 +1,14 @@
+market_exact,variety_exact,unique_source_observations,distinct_observation_dates,first_observation_date,latest_observation_date,days_since_latest_as_of_run,history_span_days,missing_calendar_days_between_observations,largest_gap_days_between_observations,exact_duplicate_extra_rows,conflicting_observation_keys,market_and_variety_labels_are_exact
+Burdwan,Nasik,4160,4160,2008-10-24,2025-11-05,401,6221,2062,97,742,0,True
+Burdwan,Other,147,147,2013-01-23,2014-06-18,4559,511,365,326,34,0,True
+Burdwan APMC,Nasik,243,243,2025-11-02,2026-12-10,1,403,161,10,61,0,True
+Kalna,Local,1881,1881,2010-08-07,2025-11-05,401,5569,3689,1250,308,0,True
+Kalna,Nasik,5,5,2003-01-22,2003-01-26,8720,4,0,1,1,0,True
+Kalna,Other,3446,3446,2005-09-21,2025-11-05,401,7350,3905,542,766,0,True
+Kalna APMC,Local,235,235,2025-11-02,2026-12-10,1,403,169,47,57,0,True
+Kalna APMC,Nasik,84,84,2026-08-21,2026-12-09,2,110,27,5,30,0,True
+Kalna APMC,Other,62,62,2025-11-01,2026-03-12,274,131,70,42,11,0,True
+Katwa,Onion,51,51,2010-05-03,2012-07-18,5259,807,757,627,31,0,True
+Katwa,Other,3638,3638,2005-09-07,2025-11-05,401,7364,3727,833,559,0,True
+Katwa APMC,Onion,188,188,2025-11-07,2026-08-25,108,291,104,5,40,0,True
+Katwa APMC,Other,6,6,2025-11-01,2025-11-06,400,5,0,1,0,0,True

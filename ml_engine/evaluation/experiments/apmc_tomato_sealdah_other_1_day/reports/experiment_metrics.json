@@ -1,0 +1,170 @@
+{
+  "experiment_type": "isolated APMC research experiment; not production promotion",
+  "crop": "tomato",
+  "commodity": "Tomato",
+  "market": "Sealdah Koley Market APMC",
+  "variety": "Other",
+  "horizon_days": 1,
+  "target": "target_price_1_day",
+  "status": "trained",
+  "source_features": "/home/web64/Documents/crop-price-prediction-ai/datasets/processed/features/mandi_prices_tomato_features.csv",
+  "input_features": [
+    "Min_Price",
+    "Modal_Price",
+    "Max_Price",
+    "Source_Record_Count",
+    "year",
+    "month",
+    "day",
+    "day_of_week",
+    "day_of_year",
+    "is_weekend",
+    "previous_observation_price",
+    "price_30_days_earlier",
+    "price_7_days_earlier",
+    "rolling_mean_previous_30_days",
+    "rolling_mean_previous_7_days",
+    "Market",
+    "Variety"
+  ],
+  "encoded_input_features": [
+    "Min_Price",
+    "Modal_Price",
+    "Max_Price",
+    "Source_Record_Count",
+    "year",
+    "month",
+    "day",
+    "day_of_week",
+    "day_of_year",
+    "is_weekend",
+    "previous_observation_price",
+    "price_30_days_earlier",
+    "price_7_days_earlier",
+    "rolling_mean_previous_30_days",
+    "rolling_mean_previous_7_days",
+    "Market_Sealdah Koley Market APMC",
+    "Variety_Other"
+  ],
+  "split_strategy": "per exact Commodity/Market/Variety series, chronological 70/15/15 on target-eligible dates",
+  "horizon_embargo_days": 1,
+  "target_rows_without_previous_observation": 65,
+  "split_counts": {
+    "train": 156,
+    "validation": 33,
+    "test": 34
+  },
+  "split_dates": {
+    "train": {
+      "rows": 156,
+      "unique_dates": 156,
+      "start": "2025-11-02",
+      "end": "2026-08-12"
+    },
+    "validation": {
+      "rows": 33,
+      "unique_dates": 33,
+      "start": "2026-08-14",
+      "end": "2026-10-06"
+    },
+    "test": {
+      "rows": 34,
+      "unique_dates": 34,
+      "start": "2026-10-08",
+      "end": "2026-11-24"
+    }
+  },
+  "validation_boundary": "2026-08-14",
+  "test_boundary": "2026-10-08",
+  "purged_rows": {
+    "train": 1,
+    "validation": 1
+  },
+  "embargo_verified": true,
+  "parameters_tried_validation_only": [
+    {
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.05
+      },
+      "validation_metrics": {
+        "MAE": 85.87576201467803,
+        "RMSE": 120.6690323048752,
+        "MAPE_percent": 2.799384525901972
+      }
+    },
+    {
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05
+      },
+      "validation_metrics": {
+        "MAE": 91.47244910037878,
+        "RMSE": 125.75835607695231,
+        "MAPE_percent": 2.9844669307564753
+      }
+    },
+    {
+      "parameters": {
+        "n_estimators": 150,
+        "max_depth": 5,
+        "learning_rate": 0.08
+      },
+      "validation_metrics": {
+        "MAE": 122.7935458096591,
+        "RMSE": 145.64390644717955,
+        "MAPE_percent": 3.9504682836259533
+      }
+    }
+  ],
+  "software_versions": {
+    "xgboost": "2.1.4",
+    "pandas": "2.3.3"
+  },
+  "selected_parameters": {
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "validation_metrics": {
+    "persistence_baseline": {
+      "MAE": 78.78787878787878,
+      "RMSE": 155.6997888323046,
+      "MAPE_percent": 2.4698108908635223
+    },
+    "selected_xgboost": {
+      "MAE": 85.87576201467803,
+      "RMSE": 120.6690323048752,
+      "MAPE_percent": 2.799384525901972
+    }
+  },
+  "test_metrics_same_observations": {
+    "persistence_baseline": {
+      "MAE": 141.1764705882353,
+      "RMSE": 215.57037884480818,
+      "MAPE_percent": 4.189241486068111
+    },
+    "xgboost": {
+      "MAE": 126.07810345818015,
+      "RMSE": 153.07294637067383,
+      "MAPE_percent": 3.754097381686278
+    },
+    "test_observations": 34,
+    "better_by_mae": "XGBoost"
+  },
+  "artifacts": {
+    "xgboost_model": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/artifacts/tomato_sealdah_apmc_other_1_day_xgboost.json",
+    "test_predictions": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/reports/test_predictions.csv"
+  },
+  "warnings": [
+    "Only one approximately one-year series was evaluated; row-count thresholds do not ensure seasonal generalization.",
+    "This isolated experiment does not change production APMC exclusions or model registry."
+  ]
+}

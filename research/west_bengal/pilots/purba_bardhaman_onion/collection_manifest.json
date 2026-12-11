@@ -1,0 +1,157 @@
+{
+  "acquisition_completed_at_utc": "2026-12-11T10:54:34.819529+00:00",
+  "acquisition_id": "20261211T105407Z",
+  "acquisition_started_at_utc": "2026-12-11T10:54:07.787893+00:00",
+  "credential_source": "DATA_GOV_IN_API_KEY environment variable",
+  "credential_stored": false,
+  "filters": {
+    "commodity": "Onion",
+    "district": "Purba Bardhaman",
+    "state": "West Bengal"
+  },
+  "page_count": 17,
+  "page_size": 1000,
+  "pages": [
+    {
+      "offset": 0,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:08.462296+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00000000.json",
+      "snapshot_sha256": "2e62158601ea7362dd8f0e018d0026a25f13a47b5cf1bd5b6e5fcdfbd5bcc795"
+    },
+    {
+      "offset": 1000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:10.159619+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00001000.json",
+      "snapshot_sha256": "d4f73b44701cef78e9e8857a05cea41de06901b5ed79478009703f33d73ce70f"
+    },
+    {
+      "offset": 2000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:11.813646+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00002000.json",
+      "snapshot_sha256": "26f0103bb24eb8fefbaebb764a32025674b9a2791b3fc3a4c7ea6bdaeb3e0295"
+    },
+    {
+      "offset": 3000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:13.464406+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00003000.json",
+      "snapshot_sha256": "c00ea45594dfae14079e82073a336217eacabfbfcc5bf82d83dc783c211e784e"
+    },
+    {
+      "offset": 4000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:15.115209+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00004000.json",
+      "snapshot_sha256": "4e4cdd06b1c084e0fbf770647cbd03e017114e281eb471f7659eb5413f476ecb"
+    },
+    {
+      "offset": 5000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:16.788556+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00005000.json",
+      "snapshot_sha256": "50a02922273305cf13411a9920001846a77c9aa80e4512cd6dbdde5ba6fceac0"
+    },
+    {
+      "offset": 6000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:18.541647+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00006000.json",
+      "snapshot_sha256": "4b56aa5c57eb34d79ee5259bc477d7c04b8855c7805d90eeaba1dde3928b248d"
+    },
+    {
+      "offset": 7000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:20.198000+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00007000.json",
+      "snapshot_sha256": "67570b82383b4d264bc2c16f2fec3c8636cfb95a60c08564a1505ebf43c593d6"
+    },
+    {
+      "offset": 8000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:21.728284+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00008000.json",
+      "snapshot_sha256": "1b7f43d36f93caed7cad4d6fe2d8c312a15441c7a3b43330ce6fa2ea568cdad8"
+    },
+    {
+      "offset": 9000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:23.237655+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00009000.json",
+      "snapshot_sha256": "03a21d21a7c19b23a7ed18f27f57c31ecda7ddf19cf7ef6f70f65c2ff3ad214e"
+    },
+    {
+      "offset": 10000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:24.788465+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00010000.json",
+      "snapshot_sha256": "928f1dba8e0a4e2d8c980e28e63d986e6cd174979572780d9abcc7d14211ca04"
+    },
+    {
+      "offset": 11000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:26.459353+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00011000.json",
+      "snapshot_sha256": "9487b95f5dea3d2e411aeb013cf4cccc591f76dc85ca928fcde830f0cc479f43"
+    },
+    {
+      "offset": 12000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:28.170908+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00012000.json",
+      "snapshot_sha256": "6294704d3deca6f6390141a3b073bd9ebcd89b6c46f1bc18a15685c0bc60f135"
+    },
+    {
+      "offset": 13000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:29.940139+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00013000.json",
+      "snapshot_sha256": "a2786a10a0b762752953bffae917e5e3a3caf67a7e451fca451e07c98526a631"
+    },
+    {
+      "offset": 14000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:31.593558+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00014000.json",
+      "snapshot_sha256": "347db4fa40e69af00247a03a5fc52460e7154e94cc975091c717aa5de77c5cd9"
+    },
+    {
+      "offset": 15000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:33.143673+00:00",
+      "returned_records": 1000,
+      "snapshot_path": "raw/20261211T105407Z/page_00015000.json",
+      "snapshot_sha256": "8f36537bde9278f092a31e4939418b08133f07ada7056ceaa29b0550fd64fa97"
+    },
+    {
+      "offset": 16000,
+      "requested_limit": 1000,
+      "retrieved_at_utc": "2026-12-11T10:54:34.819503+00:00",
+      "returned_records": 786,
+      "snapshot_path": "raw/20261211T105407Z/page_00016000.json",
+      "snapshot_sha256": "9bb9fb5fb2dc93564eb16cb880e260fb693f8265abaaa7083c48160d0ef7382e"
+    }
+  ],
+  "records_retrieved": 16786,
+  "reported_total_records": 16786,
+  "resource_id": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+  "retrieval_date_utc": "2026-12-11",
+  "source": "Data.gov.in / AGMARKNET"
+}

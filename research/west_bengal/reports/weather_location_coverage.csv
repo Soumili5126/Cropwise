@@ -1,0 +1,14 @@
+﻿state,district,crop,weather_location_count,weather_observation_count,weather_locations,weather_location_mapping_status
+West Bengal,Hooghly,potato,0,0,,no_district_weather_location_mapped
+West Bengal,Hooghly,onion,0,0,,no_district_weather_location_mapped
+West Bengal,Paschim Medinipur,potato,0,0,,no_district_weather_location_mapped
+West Bengal,Purba Bardhaman,potato,0,0,,no_district_weather_location_mapped
+West Bengal,Purba Bardhaman,onion,0,0,,no_district_weather_location_mapped
+West Bengal,Bankura,potato,0,0,,no_district_weather_location_mapped
+West Bengal,Nadia,tomato,0,0,,no_district_weather_location_mapped
+West Bengal,Nadia,onion,0,0,,no_district_weather_location_mapped
+West Bengal,Murshidabad,tomato,0,0,,no_district_weather_location_mapped
+West Bengal,Murshidabad,onion,0,0,,no_district_weather_location_mapped
+West Bengal,Cooch Behar,tomato,0,0,,no_district_weather_location_mapped
+West Bengal,Jalpaiguri,tomato,0,0,,no_district_weather_location_mapped
+West Bengal,Kolkata,,1,696,kolkata_city_reference,existing_observation_location; not linked to production region or wholesale market

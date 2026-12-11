@@ -1,0 +1,15 @@
+MODEL RECOMMENDATIONS — VALIDATION AND PRE-TEST WALK-FORWARD ONLY
+The existing final test period is excluded from every new experiment and remains unchanged.
+Persistence remains the primary benchmark. Candidates are recommended only when validation MAE and RMSE both improve.
+
+Potato 1-day: persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 1, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 2, 'recency_weighted_xgboost': 0}.
+
+Potato 7-day: persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 2, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 0, 'recency_weighted_xgboost': 1}.
+
+Tomato 1-day: persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 0, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 2, 'recency_weighted_xgboost': 1}.
+
+Tomato 7-day: persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 1, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 1, 'recency_weighted_xgboost': 1}.
+
+Onion 1-day: standard_xgboost (validation and at least two walk-forward RMSE wins). Walk-forward RMSE winners: {'persistence_baseline': 0, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 3, 'recency_weighted_xgboost': 0}.
+
+Onion 7-day: persistence baseline (primary recommendation). Walk-forward RMSE winners: {'persistence_baseline': 2, 'seasonal_naive_exact_7_days_earlier': 0, 'standard_xgboost': 0, 'recency_weighted_xgboost': 1}.

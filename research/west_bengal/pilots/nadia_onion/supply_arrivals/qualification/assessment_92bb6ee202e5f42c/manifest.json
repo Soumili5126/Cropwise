@@ -1,0 +1,45 @@
+{
+  "files": {
+    "duplicate_conflict_audit.csv": {
+      "bytes": 109,
+      "sha256": "7e884136f7450a1b4bbc31074b26b1b86a1d43c527844400b8153124b4fe2d61"
+    },
+    "large_event_availability.csv": {
+      "bytes": 16714,
+      "sha256": "d4f2c2f788faa31e0c5df893d5f192bc8be306ae9a3f6c62ccd98a3d2916f4ee"
+    },
+    "market_reporting_gaps.csv": {
+      "bytes": 52061,
+      "sha256": "28fb713cccc9ca9a9665856e2e68c87a78d80271c838099e25aa0de84dab09ad"
+    },
+    "market_year_completeness.csv": {
+      "bytes": 3352,
+      "sha256": "bc1da693cb64c3483da94c3f319695d77becea666157a5b5b373a33727c62982"
+    },
+    "normalized_market_arrivals.csv": {
+      "bytes": 2501078,
+      "sha256": "901f4214172c6a3281d7e9bcc04f3b6cb95c960b2b2263ef44bb4ed6629fdfb4"
+    },
+    "price_arrival_alignment.csv": {
+      "bytes": 1937175,
+      "sha256": "d0a59f77b81b94f31aa006bed09a8a1882083866621079a3f8d3b5763617cd90"
+    },
+    "qualification_summary.json": {
+      "bytes": 17092,
+      "sha256": "d4e879d5aee0d16baee35cda0fdca3221d4a046bb7b4b4031176b25d3465830c"
+    },
+    "unmatched_arrivals.csv": {
+      "bytes": 541382,
+      "sha256": "4058200e2f024b6c66390a2936f5c938e64c3b1bc207b591c092dbb2eae3d98e"
+    }
+  },
+  "input_fingerprint": "92bb6ee202e5f42c1db855bd0d7d3ff8f031d183cf7a19763a081366112af587",
+  "inputs": {
+    "experiments/error_analysis.csv": "10f9b489bc50a00fb83bd0c1906f4151aefb4de418224a6ec7d96504a6fdb13e",
+    "historical_observations.csv": "beafbc6c41cd7846e1340f49ae3983a1d9e718c3daeed6023ec075f33f0ce3e6",
+    "supply_arrivals/collection_manifest.json": "f49f6e509daf7e44e3f32e02a6b6153652bc6b8dfd07c1dfeaff592e1dade2c2",
+    "supply_arrivals/historical_market_arrivals.csv": "55947342110cfe6dd788cf11eb1819b3148ba550a55fc302bafb36c51a769187"
+  },
+  "publication_policy": "immutable_content_addressed_atomic_directory_publish",
+  "schema_version": "nadia-arrivals-v1.2"
+}

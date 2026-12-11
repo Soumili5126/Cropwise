@@ -1,0 +1,5 @@
+horizon_days,method,forecast_count,median_absolute_error,p90_absolute_error,p95_absolute_error,max_absolute_error
+1,persistence,637,50.0,200.0,254.9999999999983,2025.0
+1,training_median,637,375.0,2800.0,2900.0,3400.0
+7,persistence,626,100.0,500.0,700.0,2425.0
+7,training_median,626,480.0,2800.0,2950.0,3600.0

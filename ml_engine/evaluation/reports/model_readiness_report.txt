@@ -1,0 +1,187 @@
+CROPWISE AUTOMATED DATA COVERAGE & MODEL READINESS
+As of: 2026-11-27
+Freshness threshold: 30 days
+Minimum chronological rows per train/validation/test partition: {'train': 30, 'validation': 30, 'test': 30}
+Exact commodity/market/variety labels are preserved. Horizon target labels use exact +1/+7 calendar-day Modal_Price observations.
+Per-series split dates are chronological; each exact observation date stays in one partition and the existing horizon embargo purges boundary crossings.
+Readiness is data suitability for an experiment, not evidence of forecast quality or approval for production.
+
+SUMMARY
+Exact series: 10; series-horizon records: 20
+Fresh series: 4; stale series: 6
+Eligible for experimental evaluation: 1
+Already represented in production registry: 10
+Not yet eligible and not registered: 9
+Persisted horizon datasets current for exact series: 20/20; stale or missing: 0/20.
+Exact series/horizon rows requiring prepared-training refresh before use: 0.
+Readiness statuses: {'Already represented in the production model registry': 10, 'Not eligible – insufficient validation or test rows': 7, 'Not eligible – stale data': 2, 'Eligible for experimental evaluation': 1}
+
+HISTORICAL PROGRESS
+No prior compatible per-series snapshot is available.
+
+SERIES / HORIZON DETAILS
+Onion / Bara Bazar (Posta Bazar) / Nasik / 1-day — Already represented in the production model registry
+  Observations=1962 (2017-04-01 to 2025-11-04); age=388d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1424; train=995 (2017-04-10..2023-03-30), validation=213 (2023-04-04..2024-06-12), test=214 (2024-06-14..2025-11-03); purged train/validation=1/1.
+  Exact target availability: 1-day=1424, 7-day=1544; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=837.
+  Saved training target file current=True (saved rows=1424; current rows=1424).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (xgboost)
+Onion / Bara Bazar (Posta Bazar) / Nasik / 7-day — Already represented in the production model registry
+  Observations=1962 (2017-04-01 to 2025-11-04); age=388d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1544; train=1075 (2017-04-01..2023-03-06), validation=229 (2023-03-15..2024-05-28), test=232 (2024-06-05..2025-10-25); purged train/validation=5/3.
+  Exact target availability: 1-day=1424, 7-day=1544; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=903.
+  Saved training target file current=True (saved rows=1544; current rows=1544).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Onion / Bara Bazar (Posta Bazar) / Other / 1-day — Already represented in the production model registry
+  Observations=3094 (2008-10-15 to 2025-10-20); age=403d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=2335; train=1633 (2008-10-15..2017-01-11), validation=349 (2017-01-13..2019-04-18), test=351 (2019-04-23..2025-10-15); purged train/validation=1/1.
+  Exact target availability: 1-day=2335, 7-day=2553; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1264.
+  Saved training target file current=True (saved rows=2335; current rows=2335).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (xgboost)
+Onion / Bara Bazar (Posta Bazar) / Other / 7-day — Already represented in the production model registry
+  Observations=3094 (2008-10-15 to 2025-10-20); age=403d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=2553; train=1783 (2008-10-15..2016-11-18), validation=378 (2016-11-29..2018-12-18), test=383 (2018-12-26..2025-10-13); purged train/validation=4/5.
+  Exact target availability: 1-day=2335, 7-day=2553; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1289.
+  Saved training target file current=True (saved rows=2553; current rows=2553).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 1-day — Not eligible – insufficient validation or test rows
+  Observations=206 (2025-11-01 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/20/39/61.
+  Exact targets=125; train=86 (2025-11-03..2026-09-03), validation=19 (2026-09-08..2026-10-13), test=19 (2026-10-16..2026-11-19); purged train/validation=1/0.
+  Exact target availability: 1-day=125, 7-day=138; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=101.
+  Saved training target file current=True (saved rows=125; current rows=125).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 7-day — Not eligible – insufficient validation or test rows
+  Observations=206 (2025-11-01 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/20/39/61.
+  Exact targets=138; train=91 (2025-11-03..2026-08-26), validation=20 (2026-09-03..2026-10-06), test=21 (2026-10-14..2026-11-18); purged train/validation=5/1.
+  Exact target availability: 1-day=125, 7-day=138; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=127.
+  Saved training target file current=True (saved rows=138; current rows=138).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 1-day — Not eligible – insufficient validation or test rows
+  Observations=197 (2025-11-18 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/20/32/48.
+  Exact targets=128; train=88 (2025-11-18..2026-08-06), validation=19 (2026-08-11..2026-09-28), test=20 (2026-10-05..2026-11-19); purged train/validation=1/0.
+  Exact target availability: 1-day=128, 7-day=143; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=103.
+  Saved training target file current=True (saved rows=128; current rows=128).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 7-day — Not eligible – insufficient validation or test rows
+  Observations=197 (2025-11-18 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/20/32/48.
+  Exact targets=143; train=96 (2025-11-18..2026-07-31), validation=19 (2026-08-10..2026-09-14), test=22 (2026-09-24..2026-11-18); purged train/validation=4/2.
+  Exact target availability: 1-day=128, 7-day=143; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=114.
+  Saved training target file current=True (saved rows=143; current rows=143).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Potato / Bara Bazar (Posta Bazar) / Jyoti / 1-day — Already represented in the production model registry
+  Observations=2134 (2009-11-06 to 2025-11-03); age=389d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1427; train=997 (2009-11-06..2022-05-09), validation=214 (2022-05-11..2023-11-29), test=215 (2023-12-07..2025-10-31); purged train/validation=1/0.
+  Exact target availability: 1-day=1427, 7-day=1553; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=997.
+  Saved training target file current=True (saved rows=1427; current rows=1427).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Potato / Bara Bazar (Posta Bazar) / Jyoti / 7-day — Already represented in the production model registry
+  Observations=2134 (2009-11-06 to 2025-11-03); age=389d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1553; train=1083 (2009-11-06..2021-12-28), validation=229 (2022-01-07..2023-11-10), test=233 (2023-11-22..2025-10-25); purged train/validation=4/4.
+  Exact target availability: 1-day=1427, 7-day=1553; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1075.
+  Saved training target file current=True (saved rows=1553; current rows=1553).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Potato / Bara Bazar (Posta Bazar) / Other / 1-day — Already represented in the production model registry
+  Observations=2649 (2008-10-15 to 2025-10-10); age=413d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1723; train=1206 (2008-10-15..2020-01-21), validation=258 (2020-01-27..2023-06-05), test=259 (2023-06-12..2025-07-11); purged train/validation=0/0.
+  Exact target availability: 1-day=1723, 7-day=1891; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1228.
+  Saved training target file current=True (saved rows=1723; current rows=1723).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Potato / Bara Bazar (Posta Bazar) / Other / 7-day — Already represented in the production model registry
+  Observations=2649 (2008-10-15 to 2025-10-10); age=413d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=1891; train=1321 (2008-10-15..2019-11-22), validation=282 (2019-12-02..2023-06-01), test=284 (2023-06-12..2025-07-10); purged train/validation=2/2.
+  Exact target availability: 1-day=1723, 7-day=1891; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1345.
+  Saved training target file current=True (saved rows=1891; current rows=1891).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 1-day — Not eligible – insufficient validation or test rows
+  Observations=158 (2025-11-01 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/15/30/49.
+  Exact targets=96; train=66 (2025-11-03..2026-08-26), validation=14 (2026-09-01..2026-09-23), test=15 (2026-10-06..2026-11-19); purged train/validation=1/0.
+  Exact target availability: 1-day=96, 7-day=102; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=92.
+  Saved training target file current=True (saved rows=96; current rows=96).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 7-day — Not eligible – insufficient validation or test rows
+  Observations=158 (2025-11-01 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=2/15/30/49.
+  Exact targets=102; train=69 (2025-11-03..2026-08-13), validation=12 (2026-08-26..2026-09-14), test=16 (2026-09-22..2026-11-18); purged train/validation=2/3.
+  Exact target availability: 1-day=96, 7-day=102; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=103.
+  Saved training target file current=True (saved rows=102; current rows=102).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 1-day — Not eligible – stale data
+  Observations=116 (2025-12-04 to 2026-10-14); age=44d (stale); added in 7/30/60/90d=0/0/10/15.
+  Exact targets=61; train=41 (2025-12-04..2026-05-04), validation=9 (2026-05-06..2026-06-08), test=10 (2026-06-18..2026-10-13); purged train/validation=1/0.
+  Exact target availability: 1-day=61, 7-day=67; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=69.
+  Saved training target file current=True (saved rows=61; current rows=61).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 7-day — Not eligible – stale data
+  Observations=116 (2025-12-04 to 2026-10-14); age=44d (stale); added in 7/30/60/90d=0/0/10/15.
+  Exact targets=67; train=43 (2025-12-04..2026-04-28), validation=9 (2026-05-06..2026-06-01), test=11 (2026-06-12..2026-10-06); purged train/validation=3/1.
+  Exact target availability: 1-day=61, 7-day=67; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=80.
+  Saved training target file current=True (saved rows=67; current rows=67).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+Tomato / Sealdah Koley Market / Other / 1-day — Already represented in the production model registry
+  Observations=4721 (2008-10-15 to 2025-11-05); age=387d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=3894; train=2725 (2008-10-15..2021-07-24), validation=583 (2021-07-27..2023-08-09), test=585 (2023-08-14..2025-11-04); purged train/validation=0/1.
+  Exact target availability: 1-day=3894, 7-day=3802; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1552.
+  Saved training target file current=True (saved rows=3894; current rows=3894).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Tomato / Sealdah Koley Market / Other / 7-day — Already represented in the production model registry
+  Observations=4721 (2008-10-15 to 2025-11-05); age=387d (stale); added in 7/30/60/90d=0/0/0/0.
+  Exact targets=3802; train=2655 (2008-10-15..2021-08-05), validation=566 (2021-08-13..2023-08-23), test=571 (2023-08-31..2025-10-29); purged train/validation=6/4.
+  Exact target availability: 1-day=3894, 7-day=3802; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=1459.
+  Saved training target file current=True (saved rows=3802; current rows=3802).
+  Next step: Already represented in the production registry; freshness and this experiment-readiness result do not assess model quality.
+  Production registry: True (persistence)
+Tomato / Sealdah Koley Market APMC / Other / 1-day — Eligible for experimental evaluation
+  Observations=290 (2025-11-02 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=4/24/48/72.
+  Exact targets=225; train=156 (2025-11-02..2026-08-12), validation=33 (2026-08-14..2026-10-06), test=34 (2026-10-08..2026-11-24); purged train/validation=1/1.
+  Exact target availability: 1-day=225, 7-day=221; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=118.
+  Saved training target file current=True (saved rows=225; current rows=225).
+  Next step: Candidate for isolated experimental evaluation; perform normal model validation before any promotion.
+  Production registry: False
+Tomato / Sealdah Koley Market APMC / Other / 7-day — Not eligible – insufficient validation or test rows
+  Observations=290 (2025-11-02 to 2026-11-25); age=2d (fresh); added in 7/30/60/90d=4/24/48/72.
+  Exact targets=221; train=151 (2025-11-02..2026-07-21), validation=29 (2026-08-05..2026-09-22), test=34 (2026-09-30..2026-11-18); purged train/validation=3/4.
+  Exact target availability: 1-day=225, 7-day=221; historical observation screen (>=90)=True.
+  Integrity: targets match=True; embargo=True; same-date grouping=True; historical feature mismatches=0; missing feature values in target rows=117.
+  Saved training target file current=True (saved rows=221; current rows=221).
+  Next step: Continue monitoring; this series does not currently meet the readiness criteria.
+  Production registry: False
+
+LIMITATIONS
+No prior compatible per-series snapshot is available.
+The prior training-directory readiness text uses a crop-wide split and lacks a compatible dated per-series CSV, so it is not used to claim series-level progress.
+Eligible rows remain experimental candidates only. No models were trained or promoted by this report.

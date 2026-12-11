@@ -1,0 +1,68 @@
+﻿state,district,crop,market,variety,source_market_label_exact,source_total_rows_across_district_crop,sampled_market_variety_observations,sample_first_observation_date,sample_latest_observation_date,sample_min_price_low,sample_max_price_high,sample_modal_price_low,sample_modal_price_high,price_value_order_checks_passed_in_sample,full_series_continuity_verified,source_snapshot_file
+West Bengal,Bankura,potato,Bankura Sadar,Jyoti,True,23679,10,2025-09-14,2025-11-03,1160.0,1300.0,1180.0,1280.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Bankura Sadar APMC,Jyoti,True,23679,16,2026-10-06,2026-12-07,580.0,1000.0,600.0,975.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Bishnupur(Bankura),Jyoti,True,23679,6,2025-09-02,2025-11-05,1100.0,1320.0,1120.0,1260.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Bishnupur(Bankura) APMC,Jyoti,True,23679,16,2026-10-04,2026-12-05,560.0,1100.0,620.0,1040.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Indus(Bankura Sadar),Jyoti,True,23679,13,2025-09-02,2025-11-04,1160.0,1300.0,1180.0,1260.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Indus(Bankura Sadar) APMC,Jyoti,True,23679,14,2026-10-02,2026-12-05,570.0,980.0,590.0,960.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Khatra,Jyoti,True,23679,16,2025-09-03,2025-11-05,1100.0,1320.0,1120.0,1280.0,True,False,potato_bankura.json
+West Bengal,Bankura,potato,Khatra APMC,Jyoti,True,23679,9,2026-10-03,2026-12-06,560.0,1100.0,640.0,1050.0,True,False,potato_bankura.json
+West Bengal,Hooghly,onion,Champadanga APMC,Nasik,True,12391,25,2026-07-01,2026-12-07,2000.0,5200.0,2200.0,5200.0,True,False,onion_hooghly.json
+West Bengal,Hooghly,onion,Kalipur APMC,Nasik,True,12391,6,2026-07-03,2026-07-24,2200.0,2600.0,2400.0,2400.0,True,False,onion_hooghly.json
+West Bengal,Hooghly,onion,Kalipur(Arambagh Krishak Bazar)APMC,Nasik,True,12391,18,2026-09-08,2026-12-07,3200.0,5200.0,3600.0,5000.0,True,False,onion_hooghly.json
+West Bengal,Hooghly,onion,Pandua APMC,Dry F.A.Q.,True,12391,28,2026-07-01,2026-12-03,1900.0,4900.0,2000.0,4725.0,True,False,onion_hooghly.json
+West Bengal,Hooghly,onion,Sheoraphuly APMC,Nasik,True,12391,23,2026-07-08,2026-12-04,2050.0,5125.0,2150.0,5025.0,True,False,onion_hooghly.json
+West Bengal,Hooghly,potato,Champadanga,Jyoti,True,28756,11,2025-09-17,2025-11-04,1320.0,1460.0,1320.0,1460.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Champadanga APMC,Jyoti,True,28756,17,2026-10-05,2026-12-07,680.0,1200.0,680.0,1180.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Kalipur,Jyoti,True,28756,9,2025-09-26,2025-11-05,1300.0,1380.0,1300.0,1360.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Kalipur(Arambagh Krishak Bazar)APMC,Jyoti,True,28756,15,2026-10-01,2026-12-03,620.0,1100.0,640.0,1100.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Pandua,Jyoti,True,28756,11,2025-09-14,2025-11-04,1220.0,1420.0,1240.0,1400.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Pandua APMC,Jyoti,True,28756,16,2026-10-06,2026-12-07,580.0,1140.0,620.0,1100.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Sheoraphuly,Jyoti,True,28756,10,2025-10-01,2025-11-04,1360.0,1460.0,1380.0,1440.0,True,False,potato_hooghly.json
+West Bengal,Hooghly,potato,Sheoraphuly APMC,Jyoti,True,28756,11,2026-10-05,2026-11-24,660.0,1050.0,670.0,1040.0,True,False,potato_hooghly.json
+West Bengal,Jalpaiguri,tomato,Belacoba,Hybrid,True,9312,1,2023-07-18,2023-07-18,9000.0,11000.0,10000.0,10000.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Belacoba,Other,True,9312,4,2024-11-06,2024-11-29,4200.0,5400.0,4300.0,5300.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Belacoba APMC,Other,True,9312,3,2026-11-03,2026-11-13,2300.0,3000.0,2400.0,2800.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Dhupguri,Other,True,9312,2,2024-11-06,2024-11-24,5100.0,5400.0,5200.0,5300.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Dhupguri APMC,Deshi,True,9312,1,2026-04-18,2026-04-18,1200.0,1400.0,1300.0,1300.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Dhupguri APMC,Other,True,9312,9,2026-04-21,2026-10-05,1800.0,4800.0,1900.0,4700.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Dhupguri APMC,Tomato,True,9312,22,2026-05-04,2026-12-03,2200.0,4100.0,2300.0,4000.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Jalpaiguri Sadar,Other,True,9312,4,2024-11-06,2024-11-26,4200.0,5400.0,4300.0,5300.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Jalpaiguri Sadar APMC,Local,True,9312,3,2026-04-06,2026-04-08,700.0,1100.0,800.0,1000.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Jalpaiguri Sadar APMC,Other,True,9312,5,2026-08-08,2026-09-28,2700.0,3500.0,2800.0,3400.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Jalpaiguri Sadar APMC,Tomato,True,9312,6,2026-07-17,2026-11-13,2300.0,3900008.0,2400.0,3800.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Moynaguri,Local,True,9312,14,2025-02-16,2025-07-09,450.0,4500.0,550.0,4300.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Moynaguri,Other,True,9312,14,2024-11-09,2025-07-30,2800.0,6000.0,2900.0,5800.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Moynaguri APMC,Local,True,9312,5,2026-04-03,2026-04-18,900.0,1500.0,950.0,1400.0,True,False,tomato_jalpaiguri.json
+West Bengal,Jalpaiguri,tomato,Moynaguri APMC,Other,True,9312,7,2026-11-06,2026-12-01,2100.0,3000.0,2300.0,2800.0,True,False,tomato_jalpaiguri.json
+West Bengal,Murshidabad,onion,Jangipur,Red,True,4099,42,2024-08-04,2025-11-05,1275.0,4090.0,1315.0,4065.0,True,False,onion_murshidabad.json
+West Bengal,Murshidabad,onion,Jangipur APMC,Bellary,True,4099,56,2025-11-15,2026-12-06,750.0,4800.0,800.0,4750.0,True,False,onion_murshidabad.json
+West Bengal,Murshidabad,onion,Jangipur APMC,Red,True,4099,2,2025-11-03,2025-11-06,1425.0,1575.0,1465.0,1535.0,True,False,onion_murshidabad.json
+West Bengal,Nadia,onion,Bethuadahari APMC,Nasik,True,20141,12,2026-07-29,2026-11-22,2900.0,5000.0,3000.0,4900.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Chakdah APMC,Onion,True,20141,19,2026-07-01,2026-12-03,2200.0,5200.0,2200.0,5100.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Kalyani APMC,Other,True,20141,22,2026-07-08,2026-11-25,2600.0,5200.0,2750.0,5000.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Karimpur APMC,Local,True,20141,1,2026-09-07,2026-09-07,3800.0,4200.0,4000.0,4000.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Karimpur APMC,Nasik,True,20141,16,2026-09-03,2026-11-29,3600.0,5800.0,3800.0,5200.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Nadia APMC,Nasik,True,20141,16,2026-07-24,2026-11-23,2700.0,4900.0,2750.0,4800.0,True,False,onion_nadia.json
+West Bengal,Nadia,onion,Ranaghat APMC,Other,True,20141,14,2026-07-02,2026-11-22,2300.0,5400.0,2400.0,5300.0,True,False,onion_nadia.json
+West Bengal,Nadia,tomato,Chakdah,Hybrid,True,7426,25,2025-01-07,2025-10-17,1100.0,6300.0,1200.0,6000.0,True,False,tomato_nadia.json
+West Bengal,Nadia,tomato,Chakdah APMC,Other,True,7426,17,2026-04-10,2026-12-06,1500.0,5200.0,1600.0,5100.0,True,False,tomato_nadia.json
+West Bengal,Nadia,tomato,Ranaghat,Other,True,7426,34,2025-01-04,2025-10-18,1200.0,6600.0,1300.0,6250.0,True,False,tomato_nadia.json
+West Bengal,Nadia,tomato,Ranaghat APMC,Other,True,7426,24,2026-04-06,2026-12-06,1500.0,5200.0,1600.0,5100.0,True,False,tomato_nadia.json
+West Bengal,Purba Bardhaman,onion,Burdwan,Nasik,True,16781,21,2025-08-06,2025-11-04,1700.0,2100.0,1800.0,2000.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Burdwan APMC,Nasik,True,16781,6,2026-10-03,2026-12-04,4000.0,4800.0,4200.0,4700.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Kalna,Local,True,16781,23,2025-08-06,2025-11-02,1800.0,2200.0,1850.0,2150.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Kalna,Other,True,16781,18,2025-08-01,2025-11-04,1700.0,2200.0,1800.0,2100.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Local,True,16781,13,2026-10-01,2026-12-07,4000.0,4500.0,4000.0,4500.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Nasik,True,16781,6,2026-10-06,2026-11-23,4700.0,4900.0,4700.0,4900.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,onion,Katwa,Other,True,16781,13,2025-06-30,2025-11-01,1600.0,2300.0,1700.0,2200.0,True,False,onion_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Burdwan,Jyoti,True,26026,1,2025-10-28,2025-10-28,1320.0,1400.0,1380.0,1380.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Burdwan APMC,Jyoti,True,26026,11,2026-10-04,2026-12-08,700.0,1120.0,720.0,1100.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Guskara,Jyoti,True,26026,8,2025-10-05,2025-11-03,1320.0,1400.0,1340.0,1380.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Guskara APMC,Jyoti,True,26026,15,2026-10-01,2026-12-07,700.0,1100.0,700.0,1080.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Kalna,Jyoti,True,26026,3,2025-10-05,2025-10-16,1320.0,1380.0,1340.0,1360.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Kalna APMC,Jyoti,True,26026,15,2026-10-09,2026-12-05,700.0,1100.0,700.0,1100.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Katwa,Jyoti,True,26026,29,2019-04-15,2025-10-23,680.0,1380.0,700.0,1360.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Katwa APMC,Jyoti,True,26026,7,2026-10-10,2026-12-06,700.0,1060.0,720.0,1020.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Memari,Jyoti,True,26026,2,2025-10-16,2025-10-17,1320.0,1400.0,1360.0,1380.0,True,False,potato_purba_bardhaman.json
+West Bengal,Purba Bardhaman,potato,Memari APMC,Jyoti,True,26026,9,2026-10-11,2026-11-23,700.0,800.0,720.0,780.0,True,False,potato_purba_bardhaman.json

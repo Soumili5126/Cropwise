@@ -1,0 +1,2638 @@
+[
+  {
+    "crop": "potato",
+    "horizon_days": 1,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 2223,
+        "baseline": {
+          "MAE": 36.38101664417454,
+          "RMSE": 88.73207180496587,
+          "MAPE_percent": 3.8059786824189006,
+          "R2": 0.9726565844647851
+        },
+        "xgboost": {
+          "MAE": 18.62083200994398,
+          "RMSE": 36.02771831741869,
+          "MAPE_percent": 2.0165238561767382,
+          "R2": 0.9954921958858058
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 48.81717519863311,
+          "RMSE": 59.39718572489997,
+          "MAPE_percent": 47.016942961563544,
+          "R2": 2.347756832755756
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 1.5856950067476383,
+          "error_std": 88.73786329484027,
+          "median_error": 0.0,
+          "median_absolute_error": 20.0,
+          "p90_absolute_error": 80.0,
+          "minimum_error": -1080.0,
+          "maximum_error": 1360.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": 0.011355861263987292,
+          "error_std": 36.03582266274145,
+          "median_error": 0.31103515625,
+          "median_absolute_error": 9.65765380859375,
+          "p90_absolute_error": 43.09718627929687,
+          "minimum_error": -504.5142822265625,
+          "maximum_error": 594.1651611328125
+        }
+      },
+      "validation": {
+        "row_count": 503,
+        "baseline": {
+          "MAE": 39.52286282306163,
+          "RMSE": 74.4262347127603,
+          "MAPE_percent": 2.5497232702722656,
+          "R2": 0.9749494718151073
+        },
+        "xgboost": {
+          "MAE": 42.858882957139976,
+          "RMSE": 63.73792397689346,
+          "MAPE_percent": 2.5699628625932225,
+          "R2": 0.9816278230942308
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": -8.440735047491993,
+          "RMSE": 14.360945138655984,
+          "MAPE_percent": -0.7937956466466108,
+          "R2": 0.6849946045603924
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -2.8031809145129225,
+          "error_std": 74.44746690456999,
+          "median_error": 0.0,
+          "median_absolute_error": 20.0,
+          "p90_absolute_error": 108.00000000000011,
+          "minimum_error": -400.0,
+          "maximum_error": 420.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -25.391287407391587,
+          "error_std": 58.52020039373646,
+          "median_error": -19.9375,
+          "median_absolute_error": 28.5067138671875,
+          "p90_absolute_error": 93.574072265625,
+          "minimum_error": -353.70526123046875,
+          "maximum_error": 346.8349609375
+        }
+      },
+      "test": {
+        "row_count": 420,
+        "baseline": {
+          "MAE": 53.92857142857143,
+          "RMSE": 106.40555839401839,
+          "MAPE_percent": 2.9216990378355003,
+          "R2": 0.9711635161420606
+        },
+        "xgboost": {
+          "MAE": 58.72043733142671,
+          "RMSE": 89.42408501759657,
+          "MAPE_percent": 2.967355270023997,
+          "R2": 0.9796332053718786
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": -8.885579157612437,
+          "RMSE": 15.959197651629855,
+          "MAPE_percent": -1.5626603423985912,
+          "R2": 0.8721177318793563
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 1.8333333333333333,
+          "error_std": 106.51664445028435,
+          "median_error": 0.0,
+          "median_absolute_error": 20.0,
+          "p90_absolute_error": 130.0,
+          "minimum_error": -1000.0,
+          "maximum_error": 980.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -29.107697259812127,
+          "error_std": 84.65501739392286,
+          "median_error": -27.580322265625,
+          "median_absolute_error": 43.0704345703125,
+          "p90_absolute_error": 116.398681640625,
+          "minimum_error": -307.87255859375,
+          "maximum_error": 908.601806640625
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Bara Bazar (Posta Bazar)": {
+          "rows": 420,
+          "baseline": {
+            "MAE": 53.92857142857143,
+            "RMSE": 106.40555839401839,
+            "MAPE_percent": 2.9216990378355003,
+            "R2": 0.9711635161420606
+          },
+          "xgboost": {
+            "MAE": 58.72043733142671,
+            "RMSE": 89.42408501759657,
+            "MAPE_percent": 2.967355270023997,
+            "R2": 0.9796332053718786
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 1.8333333333333333,
+            "error_std": 106.51664445028435,
+            "median_error": 0.0,
+            "median_absolute_error": 20.0,
+            "p90_absolute_error": 130.0,
+            "minimum_error": -1000.0,
+            "maximum_error": 980.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -29.107697259812127,
+            "error_std": 84.65501739392286,
+            "median_error": -27.580322265625,
+            "median_absolute_error": 43.0704345703125,
+            "p90_absolute_error": 116.398681640625,
+            "minimum_error": -307.87255859375,
+            "maximum_error": 908.601806640625
+          }
+        }
+      },
+      "variety": {
+        "Jyoti": {
+          "rows": 212,
+          "baseline": {
+            "MAE": 44.62264150943396,
+            "RMSE": 75.77274862351413,
+            "MAPE_percent": 2.110553769163588,
+            "R2": 0.9826403685042715
+          },
+          "xgboost": {
+            "MAE": 54.847964304798055,
+            "RMSE": 75.2848291496362,
+            "MAPE_percent": 2.5030132901269044,
+            "R2": 0.9828632146297591
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 2.452830188679245,
+            "error_std": 75.9122881329657,
+            "median_error": 0.0,
+            "median_absolute_error": 20.0,
+            "p90_absolute_error": 129.00000000000006,
+            "minimum_error": -300.0,
+            "maximum_error": 300.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -33.560874507112324,
+            "error_std": 67.54995760241029,
+            "median_error": -31.7987060546875,
+            "median_absolute_error": 40.34173583984375,
+            "p90_absolute_error": 108.00917968750001,
+            "minimum_error": -276.1728515625,
+            "maximum_error": 253.705322265625
+          }
+        },
+        "Other": {
+          "rows": 208,
+          "baseline": {
+            "MAE": 63.41346153846154,
+            "RMSE": 130.4227593399486,
+            "MAPE_percent": 3.7484432539818724,
+            "R2": 0.9605133336167793
+          },
+          "xgboost": {
+            "MAE": 62.667380993182846,
+            "RMSE": 101.83473994709803,
+            "MAPE_percent": 3.4406269033806494,
+            "R2": 0.9759267004857664
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 1.2019230769230769,
+            "error_std": 130.73185890777344,
+            "median_error": 0.0,
+            "median_absolute_error": 30.0,
+            "p90_absolute_error": 140.0,
+            "minimum_error": -1000.0,
+            "maximum_error": 980.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -24.56888198852539,
+            "error_std": 99.0649602416285,
+            "median_error": -23.73541259765625,
+            "median_absolute_error": 44.99755859375,
+            "p90_absolute_error": 128.370703125,
+            "minimum_error": -307.87255859375,
+            "maximum_error": 908.601806640625
+          }
+        }
+      },
+      "market_variety": {
+        "Bara Bazar (Posta Bazar) / Jyoti": {
+          "rows": 212,
+          "baseline": {
+            "MAE": 44.62264150943396,
+            "RMSE": 75.77274862351413,
+            "MAPE_percent": 2.110553769163588,
+            "R2": 0.9826403685042715
+          },
+          "xgboost": {
+            "MAE": 54.847964304798055,
+            "RMSE": 75.2848291496362,
+            "MAPE_percent": 2.5030132901269044,
+            "R2": 0.9828632146297591
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 2.452830188679245,
+            "error_std": 75.9122881329657,
+            "median_error": 0.0,
+            "median_absolute_error": 20.0,
+            "p90_absolute_error": 129.00000000000006,
+            "minimum_error": -300.0,
+            "maximum_error": 300.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -33.560874507112324,
+            "error_std": 67.54995760241029,
+            "median_error": -31.7987060546875,
+            "median_absolute_error": 40.34173583984375,
+            "p90_absolute_error": 108.00917968750001,
+            "minimum_error": -276.1728515625,
+            "maximum_error": 253.705322265625
+          }
+        },
+        "Bara Bazar (Posta Bazar) / Other": {
+          "rows": 208,
+          "baseline": {
+            "MAE": 63.41346153846154,
+            "RMSE": 130.4227593399486,
+            "MAPE_percent": 3.7484432539818724,
+            "R2": 0.9605133336167793
+          },
+          "xgboost": {
+            "MAE": 62.667380993182846,
+            "RMSE": 101.83473994709803,
+            "MAPE_percent": 3.4406269033806494,
+            "R2": 0.9759267004857664
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 1.2019230769230769,
+            "error_std": 130.73185890777344,
+            "median_error": 0.0,
+            "median_absolute_error": 30.0,
+            "p90_absolute_error": 140.0,
+            "minimum_error": -1000.0,
+            "maximum_error": 980.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -24.56888198852539,
+            "error_std": 99.0649602416285,
+            "median_error": -23.73541259765625,
+            "median_absolute_error": 44.99755859375,
+            "p90_absolute_error": 128.370703125,
+            "minimum_error": -307.87255859375,
+            "maximum_error": 908.601806640625
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Max_Price",
+        "gain": 14782739.0,
+        "gain_share_percent": 38.747507127177045
+      },
+      {
+        "feature": "Modal_Price",
+        "gain": 11871391.0,
+        "gain_share_percent": 31.116480334395767
+      },
+      {
+        "feature": "Min_Price",
+        "gain": 6716729.0,
+        "gain_share_percent": 17.605431902627565
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 3408190.75,
+        "gain_share_percent": 8.93331711913495
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 1159055.0,
+        "gain_share_percent": 3.038035906153128
+      },
+      {
+        "feature": "month",
+        "gain": 38305.921875,
+        "gain_share_percent": 0.10040486954850854
+      },
+      {
+        "feature": "day",
+        "gain": 33031.54296875,
+        "gain_share_percent": 0.08658002732804085
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 28462.453125,
+        "gain_share_percent": 0.07460384069000203
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 26958.048828125,
+        "gain_share_percent": 0.07066059876336585
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 24326.94140625,
+        "gain_share_percent": 0.06376411945858546
+      },
+      {
+        "feature": "year",
+        "gain": 22221.658203125,
+        "gain_share_percent": 0.05824589472920263
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 20444.240234375,
+        "gain_share_percent": 0.05358704798827639
+      },
+      {
+        "feature": "Variety_Jyoti",
+        "gain": 11826.8076171875,
+        "gain_share_percent": 0.030999621412427316
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 7775.8740234375,
+        "gain_share_percent": 0.02038159059313537
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Bara Bazar (Posta Bazar)",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "is_weekend",
+      "Market_Bara Bazar (Posta Bazar)",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 3.1534808595055557,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 420,
+    "baseline_previous_observation_check": {
+      "checked_rows": 3148,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 43.44978529700702,
+          "RMSE": 64.45618273301109,
+          "MAPE_percent": 2.544960591002219,
+          "R2": 0.9812114201607536
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 42.858882957139976,
+          "RMSE": 63.73792397689346,
+          "MAPE_percent": 2.5699628625932225,
+          "R2": 0.9816278230942308
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 55.49562015116333,
+          "RMSE": 81.06274816866312,
+          "MAPE_percent": 3.1810574371924445,
+          "R2": 0.9702828308098165
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Jyoti"
+      },
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/potato_1_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/potato_1_day_diagnostics.png"
+  },
+  {
+    "crop": "potato",
+    "horizon_days": 7,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 2426,
+        "baseline": {
+          "MAE": 76.7230008244023,
+          "RMSE": 154.4341184768167,
+          "MAPE_percent": 7.966760354446707,
+          "R2": 0.9202422446004683
+        },
+        "xgboost": {
+          "MAE": 46.75357312283433,
+          "RMSE": 74.59465751060637,
+          "MAPE_percent": 5.133347054158043,
+          "R2": 0.9813919071268475
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 39.06185547950567,
+          "RMSE": 51.69807148424631,
+          "MAPE_percent": 35.56543907721755,
+          "R2": 6.644952770335805
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 5.7708161582852435,
+          "error_std": 154.358076907932,
+          "median_error": 0.0,
+          "median_absolute_error": 40.0,
+          "p90_absolute_error": 180.0,
+          "minimum_error": -1120.0,
+          "maximum_error": 1720.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -0.0075890398772413435,
+          "error_std": 74.6100358809629,
+          "median_error": 6.19927978515625,
+          "median_absolute_error": 28.018402099609375,
+          "p90_absolute_error": 108.53262329101562,
+          "minimum_error": -534.7791748046875,
+          "maximum_error": 826.0941162109375
+        }
+      },
+      "validation": {
+        "row_count": 550,
+        "baseline": {
+          "MAE": 82.5,
+          "RMSE": 135.01161566189913,
+          "MAPE_percent": 5.60364833444778,
+          "R2": 0.919472505122259
+        },
+        "xgboost": {
+          "MAE": 134.70299971147017,
+          "RMSE": 180.14743005715985,
+          "MAPE_percent": 8.344391479794968,
+          "R2": 0.8566300737189114
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": -63.27636328663051,
+          "RMSE": -33.43106011581361,
+          "MAPE_percent": -48.90997760331936,
+          "R2": -6.834617789358652
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -2.3181818181818183,
+          "error_std": 135.11459966349133,
+          "median_error": 0.0,
+          "median_absolute_error": 40.0,
+          "p90_absolute_error": 200.0,
+          "minimum_error": -720.0,
+          "maximum_error": 700.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -103.75517123135653,
+          "error_std": 147.40239306620865,
+          "median_error": -96.27020263671875,
+          "median_absolute_error": 111.31585693359375,
+          "p90_absolute_error": 304.6163452148438,
+          "minimum_error": -797.8876953125,
+          "maximum_error": 665.457763671875
+        }
+      },
+      "test": {
+        "row_count": 456,
+        "baseline": {
+          "MAE": 110.87719298245614,
+          "RMSE": 167.7534740927157,
+          "MAPE_percent": 5.965256848387777,
+          "R2": 0.9283174447597935
+        },
+        "xgboost": {
+          "MAE": 247.9765416195518,
+          "RMSE": 315.4306679106183,
+          "MAPE_percent": 11.256824900992022,
+          "R2": 0.7465581889923257
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": -123.64972899231729,
+          "RMSE": -88.03227153214299,
+          "MAPE_percent": -88.70645786248737,
+          "R2": -19.57942908360392
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 3.991228070175439,
+          "error_std": 167.89017842267074,
+          "median_error": 0.0,
+          "median_absolute_error": 80.0,
+          "p90_absolute_error": 260.0,
+          "minimum_error": -940.0,
+          "maximum_error": 1050.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -227.73463306092378,
+          "error_std": 218.49057656845983,
+          "median_error": -186.13623046875,
+          "median_absolute_error": 189.249755859375,
+          "p90_absolute_error": 513.449951171875,
+          "minimum_error": -1000.558837890625,
+          "maximum_error": 754.9500732421875
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Bara Bazar (Posta Bazar)": {
+          "rows": 456,
+          "baseline": {
+            "MAE": 110.87719298245614,
+            "RMSE": 167.7534740927157,
+            "MAPE_percent": 5.965256848387777,
+            "R2": 0.9283174447597935
+          },
+          "xgboost": {
+            "MAE": 247.9765416195518,
+            "RMSE": 315.4306679106183,
+            "MAPE_percent": 11.256824900992022,
+            "R2": 0.7465581889923257
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 3.991228070175439,
+            "error_std": 167.89017842267074,
+            "median_error": 0.0,
+            "median_absolute_error": 80.0,
+            "p90_absolute_error": 260.0,
+            "minimum_error": -940.0,
+            "maximum_error": 1050.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -227.73463306092378,
+            "error_std": 218.49057656845983,
+            "median_error": -186.13623046875,
+            "median_absolute_error": 189.249755859375,
+            "p90_absolute_error": 513.449951171875,
+            "minimum_error": -1000.558837890625,
+            "maximum_error": 754.9500732421875
+          }
+        }
+      },
+      "variety": {
+        "Jyoti": {
+          "rows": 227,
+          "baseline": {
+            "MAE": 89.16299559471365,
+            "RMSE": 132.1159549436055,
+            "MAPE_percent": 3.9595766634226397,
+            "R2": 0.946549572383814
+          },
+          "xgboost": {
+            "MAE": 218.5311671857792,
+            "RMSE": 281.81854609821295,
+            "MAPE_percent": 9.68285943416278,
+            "R2": 0.756790918457877
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 9.07488986784141,
+            "error_std": 132.09519440309126,
+            "median_error": 0.0,
+            "median_absolute_error": 60.0,
+            "p90_absolute_error": 214.00000000000006,
+            "minimum_error": -570.0,
+            "maximum_error": 430.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -198.1481632451129,
+            "error_std": 200.83996865754514,
+            "median_error": -154.8126220703125,
+            "median_absolute_error": 164.2388916015625,
+            "p90_absolute_error": 430.98134765625,
+            "minimum_error": -1000.558837890625,
+            "maximum_error": 344.572998046875
+          }
+        },
+        "Other": {
+          "rows": 229,
+          "baseline": {
+            "MAE": 132.40174672489084,
+            "RMSE": 196.81081732616704,
+            "MAPE_percent": 7.953420175842302,
+            "R2": 0.9109175322814317
+          },
+          "xgboost": {
+            "MAE": 277.16475121110807,
+            "RMSE": 345.53725372457876,
+            "MAPE_percent": 12.817043944530178,
+            "R2": 0.725410413066548
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -1.0480349344978166,
+            "error_std": 197.23915121051496,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 282.00000000000017,
+            "minimum_error": -940.0,
+            "maximum_error": 1050.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -257.0627057604394,
+            "error_std": 231.40569500556407,
+            "median_error": -241.72314453125,
+            "median_absolute_error": 258.2459716796875,
+            "p90_absolute_error": 568.3804687500001,
+            "minimum_error": -964.7149658203125,
+            "maximum_error": 754.9500732421875
+          }
+        }
+      },
+      "market_variety": {
+        "Bara Bazar (Posta Bazar) / Jyoti": {
+          "rows": 227,
+          "baseline": {
+            "MAE": 89.16299559471365,
+            "RMSE": 132.1159549436055,
+            "MAPE_percent": 3.9595766634226397,
+            "R2": 0.946549572383814
+          },
+          "xgboost": {
+            "MAE": 218.5311671857792,
+            "RMSE": 281.81854609821295,
+            "MAPE_percent": 9.68285943416278,
+            "R2": 0.756790918457877
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 9.07488986784141,
+            "error_std": 132.09519440309126,
+            "median_error": 0.0,
+            "median_absolute_error": 60.0,
+            "p90_absolute_error": 214.00000000000006,
+            "minimum_error": -570.0,
+            "maximum_error": 430.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -198.1481632451129,
+            "error_std": 200.83996865754514,
+            "median_error": -154.8126220703125,
+            "median_absolute_error": 164.2388916015625,
+            "p90_absolute_error": 430.98134765625,
+            "minimum_error": -1000.558837890625,
+            "maximum_error": 344.572998046875
+          }
+        },
+        "Bara Bazar (Posta Bazar) / Other": {
+          "rows": 229,
+          "baseline": {
+            "MAE": 132.40174672489084,
+            "RMSE": 196.81081732616704,
+            "MAPE_percent": 7.953420175842302,
+            "R2": 0.9109175322814317
+          },
+          "xgboost": {
+            "MAE": 277.16475121110807,
+            "RMSE": 345.53725372457876,
+            "MAPE_percent": 12.817043944530178,
+            "R2": 0.725410413066548
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -1.0480349344978166,
+            "error_std": 197.23915121051496,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 282.00000000000017,
+            "minimum_error": -940.0,
+            "maximum_error": 1050.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -257.0627057604394,
+            "error_std": 231.40569500556407,
+            "median_error": -241.72314453125,
+            "median_absolute_error": 258.2459716796875,
+            "p90_absolute_error": 568.3804687500001,
+            "minimum_error": -964.7149658203125,
+            "maximum_error": 754.9500732421875
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Modal_Price",
+        "gain": 39803020.0,
+        "gain_share_percent": 57.941110059795086
+      },
+      {
+        "feature": "Max_Price",
+        "gain": 17105654.0,
+        "gain_share_percent": 24.90063771690626
+      },
+      {
+        "feature": "Min_Price",
+        "gain": 7163059.0,
+        "gain_share_percent": 10.427238683994474
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 1261822.25,
+        "gain_share_percent": 1.836830015992462
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 1158433.0,
+        "gain_share_percent": 1.6863266644063342
+      },
+      {
+        "feature": "month",
+        "gain": 555629.9375,
+        "gain_share_percent": 0.8088284597803024
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 401057.0,
+        "gain_share_percent": 0.5838172022437302
+      },
+      {
+        "feature": "year",
+        "gain": 396715.09375,
+        "gain_share_percent": 0.577496705258814
+      },
+      {
+        "feature": "Variety_Jyoti",
+        "gain": 319801.40625,
+        "gain_share_percent": 0.46553373278732346
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 203417.703125,
+        "gain_share_percent": 0.29611440350195406
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 140418.53125,
+        "gain_share_percent": 0.20440674033254327
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 105514.0546875,
+        "gain_share_percent": 0.1535964219675712
+      },
+      {
+        "feature": "day",
+        "gain": 40890.48828125,
+        "gain_share_percent": 0.05952413364369507
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 40213.78515625,
+        "gain_share_percent": 0.058539059389444204
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Bara Bazar (Posta Bazar)",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "is_weekend",
+      "Market_Bara Bazar (Posta Bazar)",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 5.303905670868194,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 456,
+    "baseline_previous_observation_check": {
+      "checked_rows": 3442,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 139.6076054243608,
+          "RMSE": 185.491383679896,
+          "MAPE_percent": 8.558326087434565,
+          "R2": 0.8479979651939143
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 134.70299971147017,
+          "RMSE": 180.14743005715985,
+          "MAPE_percent": 8.344391479794968,
+          "R2": 0.8566300737189114
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 160.2814386541193,
+          "RMSE": 240.4860057561986,
+          "MAPE_percent": 9.00705178664054,
+          "R2": 0.7445055100930729
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Jyoti"
+      },
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/potato_7_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/potato_7_day_diagnostics.png"
+  },
+  {
+    "crop": "tomato",
+    "horizon_days": 1,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 2876,
+        "baseline": {
+          "MAE": 238.64742698191932,
+          "RMSE": 400.83037072032624,
+          "MAPE_percent": 10.345458646701548,
+          "R2": 0.9114447581764836
+        },
+        "xgboost": {
+          "MAE": 146.81889615967475,
+          "RMSE": 238.87035872222813,
+          "MAPE_percent": 6.761895984386966,
+          "R2": 0.9685502240331221
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 38.47874330076133,
+          "RMSE": 40.406122846191074,
+          "MAPE_percent": 34.6389926700556,
+          "R2": 6.265378712681244
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -1.9297635605006953,
+          "error_std": 400.89542811376384,
+          "median_error": 0.0,
+          "median_absolute_error": 200.0,
+          "p90_absolute_error": 600.0,
+          "minimum_error": -3000.0,
+          "maximum_error": 3000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": 0.0027959767900023903,
+          "error_std": 238.9118977651659,
+          "median_error": 13.790191650390625,
+          "median_absolute_error": 82.30810546875,
+          "p90_absolute_error": 352.7305908203125,
+          "minimum_error": -2072.3154296875,
+          "maximum_error": 1753.736083984375
+        }
+      },
+      "validation": {
+        "row_count": 617,
+        "baseline": {
+          "MAE": 250.24311183144246,
+          "RMSE": 455.6150668503017,
+          "MAPE_percent": 7.54858979493414,
+          "R2": 0.9257509604319675
+        },
+        "xgboost": {
+          "MAE": 227.90659939411972,
+          "RMSE": 465.4339948196137,
+          "MAPE_percent": 6.615708753411176,
+          "R2": 0.9225162044551912
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 8.925924983049308,
+          "RMSE": -2.155092902697655,
+          "MAPE_percent": 12.358348603722254,
+          "R2": -0.34941967278833497
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -9.724473257698541,
+          "error_std": 455.88086056195726,
+          "median_error": 0.0,
+          "median_absolute_error": 200.0,
+          "p90_absolute_error": 800.0,
+          "minimum_error": -2600.0,
+          "maximum_error": 2000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -51.10811512358185,
+          "error_std": 462.9948098133641,
+          "median_error": 11.37939453125,
+          "median_absolute_error": 112.0548095703125,
+          "p90_absolute_error": 494.08901367187485,
+          "minimum_error": -4964.71923828125,
+          "maximum_error": 1180.13623046875
+        }
+      },
+      "test": {
+        "row_count": 399,
+        "baseline": {
+          "MAE": 257.89473684210526,
+          "RMSE": 462.8288304716869,
+          "MAPE_percent": 6.66458637357384,
+          "R2": 0.9280740767706078
+        },
+        "xgboost": {
+          "MAE": 265.5946705753642,
+          "RMSE": 401.21327052561554,
+          "MAPE_percent": 7.024819901421925,
+          "R2": 0.9459500600891877
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": -2.9856885904473462,
+          "RMSE": 13.312818020276856,
+          "MAPE_percent": -5.405189574501853,
+          "R2": 1.9261375536726986
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -10.776942355889725,
+          "error_std": 463.28426415836526,
+          "median_error": 0.0,
+          "median_absolute_error": 0.0,
+          "p90_absolute_error": 800.0,
+          "minimum_error": -2400.0,
+          "maximum_error": 2200.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": 9.804113249432174,
+          "error_std": 401.5970353272646,
+          "median_error": 13.96258544921875,
+          "median_absolute_error": 164.4033203125,
+          "p90_absolute_error": 630.8716308593748,
+          "minimum_error": -2425.381591796875,
+          "maximum_error": 1667.46826171875
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Sealdah Koley Market": {
+          "rows": 399,
+          "baseline": {
+            "MAE": 257.89473684210526,
+            "RMSE": 462.8288304716869,
+            "MAPE_percent": 6.66458637357384,
+            "R2": 0.9280740767706078
+          },
+          "xgboost": {
+            "MAE": 265.5946705753642,
+            "RMSE": 401.21327052561554,
+            "MAPE_percent": 7.024819901421925,
+            "R2": 0.9459500600891877
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -10.776942355889725,
+            "error_std": 463.28426415836526,
+            "median_error": 0.0,
+            "median_absolute_error": 0.0,
+            "p90_absolute_error": 800.0,
+            "minimum_error": -2400.0,
+            "maximum_error": 2200.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": 9.804113249432174,
+            "error_std": 401.5970353272646,
+            "median_error": 13.96258544921875,
+            "median_absolute_error": 164.4033203125,
+            "p90_absolute_error": 630.8716308593748,
+            "minimum_error": -2425.381591796875,
+            "maximum_error": 1667.46826171875
+          }
+        }
+      },
+      "variety": {
+        "Other": {
+          "rows": 399,
+          "baseline": {
+            "MAE": 257.89473684210526,
+            "RMSE": 462.8288304716869,
+            "MAPE_percent": 6.66458637357384,
+            "R2": 0.9280740767706078
+          },
+          "xgboost": {
+            "MAE": 265.5946705753642,
+            "RMSE": 401.21327052561554,
+            "MAPE_percent": 7.024819901421925,
+            "R2": 0.9459500600891877
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -10.776942355889725,
+            "error_std": 463.28426415836526,
+            "median_error": 0.0,
+            "median_absolute_error": 0.0,
+            "p90_absolute_error": 800.0,
+            "minimum_error": -2400.0,
+            "maximum_error": 2200.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": 9.804113249432174,
+            "error_std": 401.5970353272646,
+            "median_error": 13.96258544921875,
+            "median_absolute_error": 164.4033203125,
+            "p90_absolute_error": 630.8716308593748,
+            "minimum_error": -2425.381591796875,
+            "maximum_error": 1667.46826171875
+          }
+        }
+      },
+      "market_variety": {
+        "Sealdah Koley Market / Other": {
+          "rows": 399,
+          "baseline": {
+            "MAE": 257.89473684210526,
+            "RMSE": 462.8288304716869,
+            "MAPE_percent": 6.66458637357384,
+            "R2": 0.9280740767706078
+          },
+          "xgboost": {
+            "MAE": 265.5946705753642,
+            "RMSE": 401.21327052561554,
+            "MAPE_percent": 7.024819901421925,
+            "R2": 0.9459500600891877
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -10.776942355889725,
+            "error_std": 463.28426415836526,
+            "median_error": 0.0,
+            "median_absolute_error": 0.0,
+            "p90_absolute_error": 800.0,
+            "minimum_error": -2400.0,
+            "maximum_error": 2200.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": 9.804113249432174,
+            "error_std": 401.5970353272646,
+            "median_error": 13.96258544921875,
+            "median_absolute_error": 164.4033203125,
+            "p90_absolute_error": 630.8716308593748,
+            "minimum_error": -2425.381591796875,
+            "maximum_error": 1667.46826171875
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Max_Price",
+        "gain": 157585504.0,
+        "gain_share_percent": 50.63918695560689
+      },
+      {
+        "feature": "Modal_Price",
+        "gain": 84541552.0,
+        "gain_share_percent": 27.16693698707948
+      },
+      {
+        "feature": "Min_Price",
+        "gain": 45761908.0,
+        "gain_share_percent": 14.705323496362219
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 10284960.0,
+        "gain_share_percent": 3.3050121937036714
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 8688088.0,
+        "gain_share_percent": 2.79186664605118
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 764515.6875,
+        "gain_share_percent": 0.24567267830553013
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 755575.875,
+        "gain_share_percent": 0.24279992145261825
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 682277.75,
+        "gain_share_percent": 0.21924599446596824
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 591316.1875,
+        "gain_share_percent": 0.1900160243716909
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 590455.375,
+        "gain_share_percent": 0.18973940727167377
+      },
+      {
+        "feature": "year",
+        "gain": 550160.0625,
+        "gain_share_percent": 0.17679074250665766
+      },
+      {
+        "feature": "day",
+        "gain": 331682.5,
+        "gain_share_percent": 0.1065842460192473
+      },
+      {
+        "feature": "month",
+        "gain": 64804.98828125,
+        "gain_share_percent": 0.020824706803172277
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Sealdah Koley Market",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "is_weekend",
+      "Market_Sealdah Koley Market",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 1.8089951465546599,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 399,
+    "baseline_previous_observation_check": {
+      "checked_rows": 3893,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 225.77439605861275,
+          "RMSE": 468.6431428755526,
+          "MAPE_percent": 6.524132121389757,
+          "R2": 0.9214440257387192
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 227.90659939411972,
+          "RMSE": 465.4339948196137,
+          "MAPE_percent": 6.615708753411176,
+          "R2": 0.9225162044551912
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 247.1769968091572,
+          "RMSE": 552.1704951126987,
+          "MAPE_percent": 7.010094671391238,
+          "R2": 0.8909461308173519
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Sealdah Koley Market",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/tomato_1_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/tomato_1_day_diagnostics.png"
+  },
+  {
+    "crop": "tomato",
+    "horizon_days": 7,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 2806,
+        "baseline": {
+          "MAE": 440.9301496792587,
+          "RMSE": 646.7508848515848,
+          "MAPE_percent": 19.722680990391662,
+          "R2": 0.7714771467598195
+        },
+        "xgboost": {
+          "MAE": 332.26716186349427,
+          "RMSE": 472.7929781445354,
+          "MAPE_percent": 15.837397121383948,
+          "R2": 0.8778769589424207
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 24.64403667900869,
+          "RMSE": 26.897204283990884,
+          "MAPE_percent": 19.69957264380292,
+          "R2": 13.791699809835867
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 13.239486813970064,
+          "error_std": 646.730610359572,
+          "median_error": 0.0,
+          "median_absolute_error": 300.0,
+          "p90_absolute_error": 1000.0,
+          "minimum_error": -3800.0,
+          "maximum_error": 3500.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -0.0216862086474853,
+          "error_std": 472.87724696032603,
+          "median_error": 62.7261962890625,
+          "median_absolute_error": 234.120849609375,
+          "p90_absolute_error": 718.969482421875,
+          "minimum_error": -3525.264892578125,
+          "maximum_error": 1763.36865234375
+        }
+      },
+      "validation": {
+        "row_count": 598,
+        "baseline": {
+          "MAE": 532.9431438127091,
+          "RMSE": 859.1334982952164,
+          "MAPE_percent": 15.747036321453114,
+          "R2": 0.7096968864560316
+        },
+        "xgboost": {
+          "MAE": 497.725959293021,
+          "RMSE": 775.5458803243845,
+          "MAPE_percent": 15.34067106516264,
+          "R2": 0.76343778471581
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 6.608056587001404,
+          "RMSE": 9.729293309677175,
+          "MAPE_percent": 2.580582453708187,
+          "R2": 7.572373401289807
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -26.588628762541806,
+          "error_std": 859.4408614380279,
+          "median_error": 0.0,
+          "median_absolute_error": 200.0,
+          "p90_absolute_error": 1400.0,
+          "minimum_error": -4400.0,
+          "maximum_error": 3000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -26.293977361060307,
+          "error_std": 775.748909742505,
+          "median_error": 39.9427490234375,
+          "median_absolute_error": 283.0960693359375,
+          "p90_absolute_error": 1217.5511718750001,
+          "minimum_error": -5186.73046875,
+          "maximum_error": 2123.1552734375
+        }
+      },
+      "test": {
+        "row_count": 385,
+        "baseline": {
+          "MAE": 565.974025974026,
+          "RMSE": 879.2411131566444,
+          "MAPE_percent": 14.55216708401966,
+          "R2": 0.749469696969697
+        },
+        "xgboost": {
+          "MAE": 531.5653678596793,
+          "RMSE": 749.513328010994,
+          "MAPE_percent": 14.813352639068395,
+          "R2": 0.8179448332378328
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 6.0795472115757,
+          "RMSE": 14.754517640775774,
+          "MAPE_percent": -1.7948224037061387,
+          "R2": 9.136478305260216
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -34.02597402597402,
+          "error_std": 879.7257203660656,
+          "median_error": 0.0,
+          "median_absolute_error": 400.0,
+          "p90_absolute_error": 1500.0,
+          "minimum_error": -3300.0,
+          "maximum_error": 4000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -16.835342367593345,
+          "error_std": 750.2992771701906,
+          "median_error": 71.809814453125,
+          "median_absolute_error": 351.144775390625,
+          "p90_absolute_error": 1202.9450195312502,
+          "minimum_error": -3188.36572265625,
+          "maximum_error": 1792.4921875
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Sealdah Koley Market": {
+          "rows": 385,
+          "baseline": {
+            "MAE": 565.974025974026,
+            "RMSE": 879.2411131566444,
+            "MAPE_percent": 14.55216708401966,
+            "R2": 0.749469696969697
+          },
+          "xgboost": {
+            "MAE": 531.5653678596793,
+            "RMSE": 749.513328010994,
+            "MAPE_percent": 14.813352639068395,
+            "R2": 0.8179448332378328
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -34.02597402597402,
+            "error_std": 879.7257203660656,
+            "median_error": 0.0,
+            "median_absolute_error": 400.0,
+            "p90_absolute_error": 1500.0,
+            "minimum_error": -3300.0,
+            "maximum_error": 4000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -16.835342367593345,
+            "error_std": 750.2992771701906,
+            "median_error": 71.809814453125,
+            "median_absolute_error": 351.144775390625,
+            "p90_absolute_error": 1202.9450195312502,
+            "minimum_error": -3188.36572265625,
+            "maximum_error": 1792.4921875
+          }
+        }
+      },
+      "variety": {
+        "Other": {
+          "rows": 385,
+          "baseline": {
+            "MAE": 565.974025974026,
+            "RMSE": 879.2411131566444,
+            "MAPE_percent": 14.55216708401966,
+            "R2": 0.749469696969697
+          },
+          "xgboost": {
+            "MAE": 531.5653678596793,
+            "RMSE": 749.513328010994,
+            "MAPE_percent": 14.813352639068395,
+            "R2": 0.8179448332378328
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -34.02597402597402,
+            "error_std": 879.7257203660656,
+            "median_error": 0.0,
+            "median_absolute_error": 400.0,
+            "p90_absolute_error": 1500.0,
+            "minimum_error": -3300.0,
+            "maximum_error": 4000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -16.835342367593345,
+            "error_std": 750.2992771701906,
+            "median_error": 71.809814453125,
+            "median_absolute_error": 351.144775390625,
+            "p90_absolute_error": 1202.9450195312502,
+            "minimum_error": -3188.36572265625,
+            "maximum_error": 1792.4921875
+          }
+        }
+      },
+      "market_variety": {
+        "Sealdah Koley Market / Other": {
+          "rows": 385,
+          "baseline": {
+            "MAE": 565.974025974026,
+            "RMSE": 879.2411131566444,
+            "MAPE_percent": 14.55216708401966,
+            "R2": 0.749469696969697
+          },
+          "xgboost": {
+            "MAE": 531.5653678596793,
+            "RMSE": 749.513328010994,
+            "MAPE_percent": 14.813352639068395,
+            "R2": 0.8179448332378328
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -34.02597402597402,
+            "error_std": 879.7257203660656,
+            "median_error": 0.0,
+            "median_absolute_error": 400.0,
+            "p90_absolute_error": 1500.0,
+            "minimum_error": -3300.0,
+            "maximum_error": 4000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -16.835342367593345,
+            "error_std": 750.2992771701906,
+            "median_error": 71.809814453125,
+            "median_absolute_error": 351.144775390625,
+            "p90_absolute_error": 1202.9450195312502,
+            "minimum_error": -3188.36572265625,
+            "maximum_error": 1792.4921875
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Max_Price",
+        "gain": 284532640.0,
+        "gain_share_percent": 40.86359666569581
+      },
+      {
+        "feature": "Min_Price",
+        "gain": 149651456.0,
+        "gain_share_percent": 21.492426100633384
+      },
+      {
+        "feature": "Modal_Price",
+        "gain": 120538128.0,
+        "gain_share_percent": 17.311270318336813
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 48617444.0,
+        "gain_share_percent": 6.98226967047806
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 43075748.0,
+        "gain_share_percent": 6.186390399165286
+      },
+      {
+        "feature": "month",
+        "gain": 10010435.0,
+        "gain_share_percent": 1.4376641579263616
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 9602637.0,
+        "gain_share_percent": 1.3790976152862011
+      },
+      {
+        "feature": "year",
+        "gain": 9389032.0,
+        "gain_share_percent": 1.3484204017131785
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 5951277.0,
+        "gain_share_percent": 0.8547018822650087
+      },
+      {
+        "feature": "day",
+        "gain": 5894686.0,
+        "gain_share_percent": 0.846574477975264
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 4612180.5,
+        "gain_share_percent": 0.6623854602459219
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 3307685.75,
+        "gain_share_percent": 0.47503842225225734
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 1115222.625,
+        "gain_share_percent": 0.16016442802645953
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Sealdah Koley Market",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "is_weekend",
+      "Market_Sealdah Koley Market",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 1.5998131289244375,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 385,
+    "baseline_previous_observation_check": {
+      "checked_rows": 3801,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 497.725959293021,
+          "RMSE": 775.5458803243845,
+          "MAPE_percent": 15.34067106516264,
+          "R2": 0.76343778471581
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 524.0702096179975,
+          "RMSE": 788.9118728259244,
+          "MAPE_percent": 16.058660771694278,
+          "R2": 0.7552135510477971
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 537.1476989541962,
+          "RMSE": 835.0923467933851,
+          "MAPE_percent": 17.06687911086342,
+          "R2": 0.725716681514382
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Sealdah Koley Market",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/tomato_7_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/tomato_7_day_diagnostics.png"
+  },
+  {
+    "crop": "onion",
+    "horizon_days": 1,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 2786,
+        "baseline": {
+          "MAE": 115.37688442211055,
+          "RMSE": 208.8644820434927,
+          "MAPE_percent": 6.1544858140428165,
+          "R2": 0.9654318254785631
+        },
+        "xgboost": {
+          "MAE": 66.58154093132374,
+          "RMSE": 111.39132124314004,
+          "MAPE_percent": 3.9327083611075992,
+          "R2": 0.9901678166251975
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 42.29213133565581,
+          "RMSE": 46.66813612668497,
+          "MAPE_percent": 36.1001311899321,
+          "R2": 2.5621686061957605
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": -3.7903804737975593,
+          "error_std": 208.86757470657076,
+          "median_error": 0.0,
+          "median_absolute_error": 50.0,
+          "p90_absolute_error": 275.0,
+          "minimum_error": -2000.0,
+          "maximum_error": 1000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -0.07586317206147927,
+          "error_std": 111.41129205215933,
+          "median_error": 2.32080078125,
+          "median_absolute_error": 34.9305419921875,
+          "p90_absolute_error": 170.500244140625,
+          "minimum_error": -769.6513671875,
+          "maximum_error": 930.277587890625
+        }
+      },
+      "validation": {
+        "row_count": 564,
+        "baseline": {
+          "MAE": 100.37234042553192,
+          "RMSE": 176.72578630776917,
+          "MAPE_percent": 4.730785904032899,
+          "R2": 0.9379516790018434
+        },
+        "xgboost": {
+          "MAE": 69.49722582228641,
+          "RMSE": 115.41859823943157,
+          "MAPE_percent": 3.0707313294771326,
+          "R2": 0.9735343978336349
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 30.760580526815872,
+          "RMSE": 34.69057309020581,
+          "MAPE_percent": 35.090460828941836,
+          "R2": 3.793662256637594
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 10.035460992907801,
+          "error_std": 176.59724923772347,
+          "median_error": 0.0,
+          "median_absolute_error": 50.0,
+          "p90_absolute_error": 250.0,
+          "minimum_error": -850.0,
+          "maximum_error": 1200.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": 6.2787831624348955,
+          "error_std": 115.34999448875334,
+          "median_error": -7.4365234375,
+          "median_absolute_error": 39.098388671875,
+          "p90_absolute_error": 164.81724853515624,
+          "minimum_error": -677.559814453125,
+          "maximum_error": 610.1435546875
+        }
+      },
+      "test": {
+        "row_count": 406,
+        "baseline": {
+          "MAE": 192.94334975369458,
+          "RMSE": 352.3608798592324,
+          "MAPE_percent": 6.039312944718186,
+          "R2": 0.9307255897180183
+        },
+        "xgboost": {
+          "MAE": 122.04920155191657,
+          "RMSE": 186.39456713326263,
+          "MAPE_percent": 3.9316810692551973,
+          "R2": 0.9806150821262822
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 36.74350439767903,
+          "RMSE": 47.10123121280462,
+          "MAPE_percent": 34.89853721367866,
+          "R2": 5.3602794378285985
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 10.233990147783251,
+          "error_std": 352.6467920288471,
+          "median_error": 0.0,
+          "median_absolute_error": 100.0,
+          "p90_absolute_error": 450.0,
+          "minimum_error": -3050.0,
+          "maximum_error": 2000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -22.782210927878694,
+          "error_std": 185.2252925290139,
+          "median_error": -23.6187744140625,
+          "median_absolute_error": 70.6883544921875,
+          "p90_absolute_error": 280.1968994140625,
+          "minimum_error": -944.131591796875,
+          "maximum_error": 790.4228515625
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Bara Bazar (Posta Bazar)": {
+          "rows": 406,
+          "baseline": {
+            "MAE": 192.94334975369458,
+            "RMSE": 352.3608798592324,
+            "MAPE_percent": 6.039312944718186,
+            "R2": 0.9307255897180183
+          },
+          "xgboost": {
+            "MAE": 122.04920155191657,
+            "RMSE": 186.39456713326263,
+            "MAPE_percent": 3.9316810692551973,
+            "R2": 0.9806150821262822
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 10.233990147783251,
+            "error_std": 352.6467920288471,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 450.0,
+            "minimum_error": -3050.0,
+            "maximum_error": 2000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -22.782210927878694,
+            "error_std": 185.2252925290139,
+            "median_error": -23.6187744140625,
+            "median_absolute_error": 70.6883544921875,
+            "p90_absolute_error": 280.1968994140625,
+            "minimum_error": -944.131591796875,
+            "maximum_error": 790.4228515625
+          }
+        }
+      },
+      "variety": {
+        "Nasik": {
+          "rows": 325,
+          "baseline": {
+            "MAE": 176.93846153846152,
+            "RMSE": 314.2467183599536,
+            "MAPE_percent": 5.443320168400124,
+            "R2": 0.9396895014426454
+          },
+          "xgboost": {
+            "MAE": 122.37713003305288,
+            "RMSE": 177.652875427131,
+            "MAPE_percent": 3.9788317079354547,
+            "R2": 0.9807249328889955
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 6.876923076923077,
+            "error_std": 314.6559216077921,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 450.0,
+            "minimum_error": -3050.0,
+            "maximum_error": 1600.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -23.09399151141827,
+            "error_std": 176.41704765323402,
+            "median_error": -27.205810546875,
+            "median_absolute_error": 77.16650390625,
+            "p90_absolute_error": 272.17919921875006,
+            "minimum_error": -710.5771484375,
+            "maximum_error": 790.4228515625
+          }
+        },
+        "Other": {
+          "rows": 81,
+          "baseline": {
+            "MAE": 257.1604938271605,
+            "RMSE": 475.50038620799313,
+            "MAPE_percent": 8.43064198550054,
+            "R2": 0.9061286388009503
+          },
+          "xgboost": {
+            "MAE": 120.73343912760417,
+            "RMSE": 217.97198321249957,
+            "MAPE_percent": 3.7424964078837974,
+            "R2": 0.9802742866064313
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 23.703703703703702,
+            "error_std": 477.8681681291516,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 900.0,
+            "minimum_error": -1750.0,
+            "maximum_error": 2000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -21.531239450713734,
+            "error_std": 218.25740212698983,
+            "median_error": -4.9365234375,
+            "median_absolute_error": 56.663330078125,
+            "p90_absolute_error": 283.529296875,
+            "minimum_error": -944.131591796875,
+            "maximum_error": 744.5625
+          }
+        }
+      },
+      "market_variety": {
+        "Bara Bazar (Posta Bazar) / Nasik": {
+          "rows": 325,
+          "baseline": {
+            "MAE": 176.93846153846152,
+            "RMSE": 314.2467183599536,
+            "MAPE_percent": 5.443320168400124,
+            "R2": 0.9396895014426454
+          },
+          "xgboost": {
+            "MAE": 122.37713003305288,
+            "RMSE": 177.652875427131,
+            "MAPE_percent": 3.9788317079354547,
+            "R2": 0.9807249328889955
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 6.876923076923077,
+            "error_std": 314.6559216077921,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 450.0,
+            "minimum_error": -3050.0,
+            "maximum_error": 1600.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -23.09399151141827,
+            "error_std": 176.41704765323402,
+            "median_error": -27.205810546875,
+            "median_absolute_error": 77.16650390625,
+            "p90_absolute_error": 272.17919921875006,
+            "minimum_error": -710.5771484375,
+            "maximum_error": 790.4228515625
+          }
+        },
+        "Bara Bazar (Posta Bazar) / Other": {
+          "rows": 81,
+          "baseline": {
+            "MAE": 257.1604938271605,
+            "RMSE": 475.50038620799313,
+            "MAPE_percent": 8.43064198550054,
+            "R2": 0.9061286388009503
+          },
+          "xgboost": {
+            "MAE": 120.73343912760417,
+            "RMSE": 217.97198321249957,
+            "MAPE_percent": 3.7424964078837974,
+            "R2": 0.9802742866064313
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 23.703703703703702,
+            "error_std": 477.8681681291516,
+            "median_error": 0.0,
+            "median_absolute_error": 100.0,
+            "p90_absolute_error": 900.0,
+            "minimum_error": -1750.0,
+            "maximum_error": 2000.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -21.531239450713734,
+            "error_std": 218.25740212698983,
+            "median_error": -4.9365234375,
+            "median_absolute_error": 56.663330078125,
+            "p90_absolute_error": 283.529296875,
+            "minimum_error": -944.131591796875,
+            "maximum_error": 744.5625
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Min_Price",
+        "gain": 97533216.0,
+        "gain_share_percent": 38.90204939611252
+      },
+      {
+        "feature": "Max_Price",
+        "gain": 81297792.0,
+        "gain_share_percent": 32.42639635894792
+      },
+      {
+        "feature": "Modal_Price",
+        "gain": 67178808.0,
+        "gain_share_percent": 26.794905513911882
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 1581396.5,
+        "gain_share_percent": 0.6307550112757427
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 1173545.375,
+        "gain_share_percent": 0.4680797170353676
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 549876.4375,
+        "gain_share_percent": 0.2193234388311709
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 310465.71875,
+        "gain_share_percent": 0.12383220016668041
+      },
+      {
+        "feature": "day",
+        "gain": 277221.625,
+        "gain_share_percent": 0.1105724776820707
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 270541.4375,
+        "gain_share_percent": 0.10790802146132747
+      },
+      {
+        "feature": "year",
+        "gain": 243928.3125,
+        "gain_share_percent": 0.0972931238316326
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 194295.953125,
+        "gain_share_percent": 0.07749678597631306
+      },
+      {
+        "feature": "month",
+        "gain": 103765.75,
+        "gain_share_percent": 0.04138795476737548
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Bara Bazar (Posta Bazar)",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Nasik",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "day_of_week",
+      "is_weekend",
+      "Market_Bara Bazar (Posta Bazar)",
+      "Variety_Nasik",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 1.8330786558065026,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 406,
+    "baseline_previous_observation_check": {
+      "checked_rows": 3758,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 69.49722582228641,
+          "RMSE": 115.41859823943157,
+          "MAPE_percent": 3.0707313294771326,
+          "R2": 0.9735343978336349
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 71.28665269351174,
+          "RMSE": 117.4857367752078,
+          "MAPE_percent": 3.1391775498370253,
+          "R2": 0.9725779146384442
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 77.00762712194565,
+          "RMSE": 127.50530409454284,
+          "MAPE_percent": 3.351292230471466,
+          "R2": 0.9677011773652636
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Nasik"
+      },
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/onion_1_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/onion_1_day_diagnostics.png"
+  },
+  {
+    "crop": "onion",
+    "horizon_days": 7,
+    "metrics_by_split": {
+      "train": {
+        "row_count": 3061,
+        "baseline": {
+          "MAE": 241.5142110421431,
+          "RMSE": 392.5693454036748,
+          "MAPE_percent": 12.903036205015358,
+          "R2": 0.8695349741401334
+        },
+        "xgboost": {
+          "MAE": 182.18590532942792,
+          "RMSE": 268.9131459271559,
+          "MAPE_percent": 10.558916900438186,
+          "R2": 0.9387811166189687
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 24.565140683320976,
+          "RMSE": 31.499199039437116,
+          "MAPE_percent": 18.167191561208064,
+          "R2": 7.963583356415481
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 1.778830447566155,
+          "error_std": 392.62945463852145,
+          "median_error": 0.0,
+          "median_absolute_error": 125.0,
+          "p90_absolute_error": 550.0,
+          "minimum_error": -3250.0,
+          "maximum_error": 3000.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -0.1363030290027258,
+          "error_std": 268.95704784503585,
+          "median_error": 22.4241943359375,
+          "median_absolute_error": 116.8671875,
+          "p90_absolute_error": 411.34912109375,
+          "minimum_error": -1747.12109375,
+          "maximum_error": 1217.51416015625
+        }
+      },
+      "validation": {
+        "row_count": 609,
+        "baseline": {
+          "MAE": 220.04105090311987,
+          "RMSE": 349.0989457039732,
+          "MAPE_percent": 9.886377409521131,
+          "R2": 0.7737092123923645
+        },
+        "xgboost": {
+          "MAE": 219.42008944606937,
+          "RMSE": 317.2299195781685,
+          "MAPE_percent": 9.693166283735763,
+          "R2": 0.813139252518809
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 0.28220255016137713,
+          "RMSE": 9.1289379466728,
+          "MAPE_percent": 1.9543167105809116,
+          "R2": 5.096235057680658
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 33.58784893267652,
+          "error_std": 347.7650341780288,
+          "median_error": 0.0,
+          "median_absolute_error": 125.0,
+          "p90_absolute_error": 560.0,
+          "minimum_error": -1100.0,
+          "maximum_error": 1650.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": 6.50739357232656,
+          "error_std": 317.4238867119106,
+          "median_error": -8.576904296875,
+          "median_absolute_error": 141.844482421875,
+          "p90_absolute_error": 531.2887695312503,
+          "minimum_error": -1154.175048828125,
+          "maximum_error": 1188.080810546875
+        }
+      },
+      "test": {
+        "row_count": 419,
+        "baseline": {
+          "MAE": 349.3914081145585,
+          "RMSE": 535.6695117100247,
+          "MAPE_percent": 10.779784963691561,
+          "R2": 0.8315539629791877
+        },
+        "xgboost": {
+          "MAE": 300.8346774663447,
+          "RMSE": 443.40336282421396,
+          "MAPE_percent": 9.294649727147632,
+          "R2": 0.8845842958225485
+        },
+        "xgboost_percent_improvement_over_baseline": {
+          "MAE": 13.897517088426223,
+          "RMSE": 17.224454046538572,
+          "MAPE_percent": 13.777039537858657,
+          "R2": 6.377256943538616
+        },
+        "baseline_residual_distribution": {
+          "mean_error_prediction_minus_actual": 35.26252983293556,
+          "error_std": 535.1465861913397,
+          "median_error": 0.0,
+          "median_absolute_error": 225.0,
+          "p90_absolute_error": 850.0,
+          "minimum_error": -2400.0,
+          "maximum_error": 2150.0
+        },
+        "xgboost_residual_distribution": {
+          "mean_error_prediction_minus_actual": -141.0571303629363,
+          "error_std": 420.87073783487904,
+          "median_error": -83.633056640625,
+          "median_absolute_error": 205.052734375,
+          "p90_absolute_error": 641.4497558593749,
+          "minimum_error": -2307.01806640625,
+          "maximum_error": 1286.03759765625
+        }
+      }
+    },
+    "test_subgroup_metrics": {
+      "market": {
+        "Bara Bazar (Posta Bazar)": {
+          "rows": 419,
+          "baseline": {
+            "MAE": 349.3914081145585,
+            "RMSE": 535.6695117100247,
+            "MAPE_percent": 10.779784963691561,
+            "R2": 0.8315539629791877
+          },
+          "xgboost": {
+            "MAE": 300.8346774663447,
+            "RMSE": 443.40336282421396,
+            "MAPE_percent": 9.294649727147632,
+            "R2": 0.8845842958225485
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 35.26252983293556,
+            "error_std": 535.1465861913397,
+            "median_error": 0.0,
+            "median_absolute_error": 225.0,
+            "p90_absolute_error": 850.0,
+            "minimum_error": -2400.0,
+            "maximum_error": 2150.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -141.0571303629363,
+            "error_std": 420.87073783487904,
+            "median_error": -83.633056640625,
+            "median_absolute_error": 205.052734375,
+            "p90_absolute_error": 641.4497558593749,
+            "minimum_error": -2307.01806640625,
+            "maximum_error": 1286.03759765625
+          }
+        }
+      },
+      "variety": {
+        "Nasik": {
+          "rows": 345,
+          "baseline": {
+            "MAE": 340.5217391304348,
+            "RMSE": 495.2411211883985,
+            "MAPE_percent": 10.751708422139467,
+            "R2": 0.8374199947502832
+          },
+          "xgboost": {
+            "MAE": 309.09475805310234,
+            "RMSE": 434.48337284558846,
+            "MAPE_percent": 9.753209706206988,
+            "R2": 0.8748646365553017
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 43.91304347826087,
+            "error_std": 494.0068654525531,
+            "median_error": 0.0,
+            "median_absolute_error": 250.0,
+            "p90_absolute_error": 800.0,
+            "minimum_error": -1350.0,
+            "maximum_error": 1850.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -144.013379260077,
+            "error_std": 410.51726451639894,
+            "median_error": -121.0438232421875,
+            "median_absolute_error": 219.021728515625,
+            "p90_absolute_error": 665.2002929687502,
+            "minimum_error": -2038.673828125,
+            "maximum_error": 1286.03759765625
+          }
+        },
+        "Other": {
+          "rows": 74,
+          "baseline": {
+            "MAE": 390.7432432432432,
+            "RMSE": 693.7230637575698,
+            "MAPE_percent": 10.910682353360125,
+            "R2": 0.8147087695795845
+          },
+          "xgboost": {
+            "MAE": 262.324842298353,
+            "RMSE": 482.8195584454234,
+            "MAPE_percent": 7.156768743695227,
+            "R2": 0.9102463110609303
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -5.0675675675675675,
+            "error_std": 698.43979415338,
+            "median_error": 10.0,
+            "median_absolute_error": 165.0,
+            "p90_absolute_error": 1210.000000000001,
+            "minimum_error": -2400.0,
+            "maximum_error": 2150.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -127.27461861275337,
+            "error_std": 468.92147330309604,
+            "median_error": -20.810546875,
+            "median_absolute_error": 123.63665771484375,
+            "p90_absolute_error": 532.8597778320312,
+            "minimum_error": -2307.01806640625,
+            "maximum_error": 599.7919921875
+          }
+        }
+      },
+      "market_variety": {
+        "Bara Bazar (Posta Bazar) / Nasik": {
+          "rows": 345,
+          "baseline": {
+            "MAE": 340.5217391304348,
+            "RMSE": 495.2411211883985,
+            "MAPE_percent": 10.751708422139467,
+            "R2": 0.8374199947502832
+          },
+          "xgboost": {
+            "MAE": 309.09475805310234,
+            "RMSE": 434.48337284558846,
+            "MAPE_percent": 9.753209706206988,
+            "R2": 0.8748646365553017
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": 43.91304347826087,
+            "error_std": 494.0068654525531,
+            "median_error": 0.0,
+            "median_absolute_error": 250.0,
+            "p90_absolute_error": 800.0,
+            "minimum_error": -1350.0,
+            "maximum_error": 1850.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -144.013379260077,
+            "error_std": 410.51726451639894,
+            "median_error": -121.0438232421875,
+            "median_absolute_error": 219.021728515625,
+            "p90_absolute_error": 665.2002929687502,
+            "minimum_error": -2038.673828125,
+            "maximum_error": 1286.03759765625
+          }
+        },
+        "Bara Bazar (Posta Bazar) / Other": {
+          "rows": 74,
+          "baseline": {
+            "MAE": 390.7432432432432,
+            "RMSE": 693.7230637575698,
+            "MAPE_percent": 10.910682353360125,
+            "R2": 0.8147087695795845
+          },
+          "xgboost": {
+            "MAE": 262.324842298353,
+            "RMSE": 482.8195584454234,
+            "MAPE_percent": 7.156768743695227,
+            "R2": 0.9102463110609303
+          },
+          "baseline_residuals": {
+            "mean_error_prediction_minus_actual": -5.0675675675675675,
+            "error_std": 698.43979415338,
+            "median_error": 10.0,
+            "median_absolute_error": 165.0,
+            "p90_absolute_error": 1210.000000000001,
+            "minimum_error": -2400.0,
+            "maximum_error": 2150.0
+          },
+          "xgboost_residuals": {
+            "mean_error_prediction_minus_actual": -127.27461861275337,
+            "error_std": 468.92147330309604,
+            "median_error": -20.810546875,
+            "median_absolute_error": 123.63665771484375,
+            "p90_absolute_error": 532.8597778320312,
+            "minimum_error": -2307.01806640625,
+            "maximum_error": 599.7919921875
+          }
+        }
+      }
+    },
+    "feature_importance_gain": [
+      {
+        "feature": "Modal_Price",
+        "gain": 184508144.0,
+        "gain_share_percent": 46.29621495623352
+      },
+      {
+        "feature": "Min_Price",
+        "gain": 119135240.0,
+        "gain_share_percent": 29.893047322087146
+      },
+      {
+        "feature": "Max_Price",
+        "gain": 45164860.0,
+        "gain_share_percent": 11.332627501950228
+      },
+      {
+        "feature": "rolling_mean_previous_7_days",
+        "gain": 15831475.0,
+        "gain_share_percent": 3.9723849245062977
+      },
+      {
+        "feature": "previous_observation_price",
+        "gain": 11868048.0,
+        "gain_share_percent": 2.9778940344166993
+      },
+      {
+        "feature": "day_of_year",
+        "gain": 3385433.25,
+        "gain_share_percent": 0.8494624793471459
+      },
+      {
+        "feature": "month",
+        "gain": 3174983.5,
+        "gain_share_percent": 0.7966570765488522
+      },
+      {
+        "feature": "price_30_days_earlier",
+        "gain": 2873631.0,
+        "gain_share_percent": 0.7210426358247704
+      },
+      {
+        "feature": "rolling_mean_previous_30_days",
+        "gain": 2479742.0,
+        "gain_share_percent": 0.6222092216590744
+      },
+      {
+        "feature": "price_7_days_earlier",
+        "gain": 2341347.5,
+        "gain_share_percent": 0.5874837001625248
+      },
+      {
+        "feature": "Variety_Nasik",
+        "gain": 2290123.5,
+        "gain_share_percent": 0.5746307319221738
+      },
+      {
+        "feature": "day",
+        "gain": 2110132.25,
+        "gain_share_percent": 0.5294678820902381
+      },
+      {
+        "feature": "year",
+        "gain": 1964967.5,
+        "gain_share_percent": 0.4930435903252746
+      },
+      {
+        "feature": "day_of_week",
+        "gain": 1410163.75,
+        "gain_share_percent": 0.353833942926055
+      },
+      {
+        "feature": "Source_Record_Count",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "is_weekend",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Market_Bara Bazar (Posta Bazar)",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      },
+      {
+        "feature": "Variety_Other",
+        "gain": 0.0,
+        "gain_share_percent": 0.0
+      }
+    ],
+    "zero_gain_features": [
+      "Source_Record_Count",
+      "is_weekend",
+      "Market_Bara Bazar (Posta Bazar)",
+      "Variety_Other"
+    ],
+    "xgboost_train_to_test_mae_ratio": 1.6512511048666279,
+    "potential_overfitting_flag": true,
+    "same_test_observation_count": 419,
+    "baseline_previous_observation_check": {
+      "checked_rows": 4095,
+      "mismatches": 0
+    },
+    "xgboost_parameters": {
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1,
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "validation_tuning_results": [
+      {
+        "parameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 219.42008944606937,
+          "RMSE": 317.2299195781685,
+          "MAPE_percent": 9.693166283735763,
+          "R2": 0.813139252518809
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.05
+        },
+        "validation_metrics": {
+          "MAE": 229.67117945979578,
+          "RMSE": 324.6102499589715,
+          "MAPE_percent": 10.1753614387129,
+          "R2": 0.8043435102161033
+        }
+      },
+      {
+        "parameters": {
+          "n_estimators": 150,
+          "max_depth": 5,
+          "learning_rate": 0.08
+        },
+        "validation_metrics": {
+          "MAE": 261.5529737049723,
+          "RMSE": 372.41205014933007,
+          "MAPE_percent": 11.442865531806442,
+          "R2": 0.7424762726675508
+        }
+      }
+    ],
+    "eligible_market_variety_combinations": [
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Nasik"
+      },
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Other"
+      }
+    ],
+    "prediction_comparison_csv": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/onion_7_day_predictions.csv",
+    "diagnostic_chart": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/onion_7_day_diagnostics.png"
+  }
+]

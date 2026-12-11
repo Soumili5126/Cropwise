@@ -1,0 +1,41 @@
+{
+  "analysis_date": "2026-12-11",
+  "baselines": {
+    "persistence": "origin-day observed modal price",
+    "training_median": "median of conflict-free source prices from training-pair origins only; frozen for validation/test"
+  },
+  "conflict_policy": "exclude all variants at conflicted date/market/variety keys",
+  "horizons_days": [
+    1,
+    7
+  ],
+  "mape_note": "computed only for nonzero actual prices",
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "MAPE"
+  ],
+  "phase_4_8_qualification_minimums": {
+    "target_months": 10,
+    "target_years": 2,
+    "test_rows": 30,
+    "train_rows": 30,
+    "validation_rows": 30
+  },
+  "scoring_partition": "test only",
+  "selection_thresholds": {
+    "eligibility_source": "Phase 4.8 one-day/seven-day qualification report; exact target matches and 70/15/15 chronological splits with horizon embargo",
+    "max_days_since_latest_observation": 30,
+    "max_largest_historical_gap_days": 60,
+    "min_post_embargo_test_rows": 30,
+    "selection_uses_test_performance": false
+  },
+  "series_key": [
+    "Market",
+    "Variety"
+  ],
+  "split": "chronological 70/15/15 of unique paired source/origin dates; purge train/validation pairs whose targets reach next partition",
+  "target_policy": "exact observation at source date plus horizon calendar days; no interpolation or filling",
+  "weather_and_arrivals_used": false,
+  "xgboost_evaluated": false
+}

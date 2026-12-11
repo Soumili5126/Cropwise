@@ -1,0 +1,5 @@
+district,horizon_days,series_windows,persistence_mae_wins,mae_win_rate,persistence_rmse_wins,rmse_win_rate,persistence_mape_wins,mape_win_rate
+Hooghly,1,12,12,1.0,12,1.0,12,1.0
+Hooghly,7,12,12,1.0,12,1.0,12,1.0
+Nadia,1,6,6,1.0,6,1.0,6,1.0
+Nadia,7,6,6,1.0,6,1.0,6,1.0

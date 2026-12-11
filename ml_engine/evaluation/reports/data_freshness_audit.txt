@@ -1,0 +1,62 @@
+Crop Price Prediction: Data Freshness Audit
+Audit date: 2026-11-26
+Configured stale threshold: 30 days by default (CROP_PRICE_MAX_STALENESS_DAYS or CLI override).
+
+Prediction data source and comparison
+PredictionService loads datasets/processed/mandi_prices_<crop>_cleaned.csv through FeatureBuilder.load_crop_history.
+For persistence, it filters the exact Commodity + Market + Variety and selects the latest valid date on or before the audit date.
+For the registered Onion 1-day XGBoost path, historical model features are rebuilt from that same cleaned frame using engineer_features; it does not read training CSVs or raw CSVs at prediction time.
+The three engineered feature CSVs under datasets/processed/features/ have the same base observations as the matching cleaned CSVs (checked on Arrival_Date, Market, Commodity, Variety, Min_Price, Modal_Price, Max_Price, Source_Record_Count).
+Raw CSVs are collection inputs to preprocessing, not prediction-service inputs.
+
+Crop-wide latest observations (cleaned service input)
+Potato: 5056 cleaned observations; latest 2026-11-23, Bara Bazar (Posta Bazar) APMC / Jyoti, modal price 1120 INR/quintal.
+  Service input: datasets/processed/mandi_prices_potato_cleaned.csv
+  Feature comparison: datasets/processed/features/mandi_prices_potato_features.csv (5056 rows; base rows/prices match cleaned: True)
+  Raw collection file (not read by service): datasets/raw/mandi_prices_potato_20261125T055418455200Z.csv
+Tomato: 5008 cleaned observations; latest 2026-11-24, Sealdah Koley Market APMC / Other, modal price 3200 INR/quintal.
+  Service input: datasets/processed/mandi_prices_tomato_cleaned.csv
+  Feature comparison: datasets/processed/features/mandi_prices_tomato_features.csv (5008 rows; base rows/prices match cleaned: True)
+  Raw collection file (not read by service): datasets/raw/mandi_prices_tomato_20261125T062941167126Z.csv
+Onion: 5457 cleaned observations; latest 2026-11-23, Bara Bazar (Posta Bazar) APMC / Nasik, modal price 5000 INR/quintal.
+  Service input: datasets/processed/mandi_prices_onion_cleaned.csv
+  Feature comparison: datasets/processed/features/mandi_prices_onion_features.csv (5457 rows; base rows/prices match cleaned: True)
+  Raw collection file (not read by service): datasets/raw/mandi_prices_onion_20261125T063704642633Z.csv
+
+Latest observation and record count by exact market and variety (cleaned datasets)
+Counts include all valid cleaned records for each exact key; APMC and non-APMC labels are separate.
+
+Potato
+  Bara Bazar (Posta Bazar) | Jyoti: 2134 records; latest 2025-11-03; Modal_Price 1540 INR/quintal.
+  Bara Bazar (Posta Bazar) | Other: 2649 records; latest 2025-10-10; Modal_Price 1440 INR/quintal.
+  Bara Bazar (Posta Bazar) APMC | Jyoti: 157 records; latest 2026-11-23; Modal_Price 1120 INR/quintal.
+  Bara Bazar (Posta Bazar) APMC | Other: 116 records; latest 2026-10-14; Modal_Price 800 INR/quintal.
+
+Tomato
+  Sealdah Koley Market | Other: 4721 records; latest 2025-11-05; Modal_Price 3500 INR/quintal.
+  Sealdah Koley Market APMC | Other: 287 records; latest 2026-11-24; Modal_Price 3200 INR/quintal.
+
+Onion
+  Bara Bazar (Posta Bazar) | Nasik: 1962 records; latest 2025-11-04; Modal_Price 1875 INR/quintal.
+  Bara Bazar (Posta Bazar) | Other: 3094 records; latest 2025-10-20; Modal_Price 1650 INR/quintal.
+  Bara Bazar (Posta Bazar) APMC | Nasik: 205 records; latest 2026-11-23; Modal_Price 5000 INR/quintal.
+  Bara Bazar (Posta Bazar) APMC | Other: 196 records; latest 2026-11-23; Modal_Price 4900 INR/quintal.
+
+Requested series: Potato / Bara Bazar (Posta Bazar) / Jyoti
+Cleaned service input: 2,134 observations; latest date 2025-11-03; Modal_Price 1,540 INR/quintal.
+Feature CSV: same exact series count, latest date, and price.
+Separate label Bara Bazar (Posta Bazar) APMC / Jyoti: 157 observations; latest date 2026-11-23; Modal_Price 1,120 INR/quintal.
+The 2026 observation is labeled APMC and is not a valid replacement for the requested non-APMC market. Combining these labels would silently change the market series.
+
+Root cause
+The prediction service did not select an old crop-wide row or read a stale training snapshot. It read the cleaned crop CSV and correctly selected the newest observation for the exact requested market and variety. The apparent contradiction came from comparing that exact non-APMC series (last observed 2025-11-03) with crop-wide data whose newer records belong to a separately labeled APMC market. The same distinction applies to the other crop snapshots: the non-APMC series stop in 2025 while APMC-labeled series extend into November 2026.
+
+Changes made
+Added freshness fields to prediction output: data_freshness_status, days_since_last_observation, stale_data_warning. If the latest exact-series observation exceeds the configured age, status is stale_data and the warning states its age and threshold. Fresh output retains status success.
+Added configurable threshold: default 30 days; set CROP_PRICE_MAX_STALENESS_DAYS, provide PredictionService(max_staleness_days=...), or pass --max-staleness-days on the CLI.
+Rows dated after the current/as-of date are ignored when selecting the latest observation. No prices are filled, and market or variety labels are never merged.
+
+Coverage limitations
+The service does not fetch live data. Several model-registry eligible non-APMC series have not been updated since October or November 2025, so they will return stale_data with the default 30-day threshold as of this audit date.
+The snapshots contain distinct APMC-labeled series through November 2026, but registry eligibility and exact-label filtering do not authorize substituting those rows for non-APMC requests. APMC series are also kept separate from training eligibility as configured by the existing registry.
+Refresh/collection cadence and source-market semantics need investigation before mapping, consolidating, or relabeling any markets. This audit does not modify raw or processed datasets, registry entries, or model artifacts.

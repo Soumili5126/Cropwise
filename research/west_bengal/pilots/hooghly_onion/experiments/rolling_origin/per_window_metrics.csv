@@ -1,0 +1,73 @@
+window_id,horizon_days,market_exact,variety_exact,method,evaluated_forecasts,mae_inr_per_quintal,rmse_inr_per_quintal,mape_percent,mape_defined_forecasts,mape_limitation
+W01,1,Champadanga APMC,Nasik,persistence,25,24.0,63.245553203367585,1.2489304812834225,25,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,Champadanga APMC,Nasik,training_median,25,273.0,333.35416601566567,14.195781342840167,25,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,Pandua APMC,Dry F.A.Q.,persistence,36,50.0,85.34244742994738,2.694802933459879,36,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,Pandua APMC,Dry F.A.Q.,training_median,36,281.18055555555554,321.4714973541373,14.831245617774503,36,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,Sheoraphuly APMC,Nasik,persistence,35,42.857142857142854,84.51542547285166,2.222844321141535,35,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,Sheoraphuly APMC,Nasik,training_median,35,302.85714285714283,385.6349124681085,15.5688798645455,35,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Champadanga APMC,Nasik,persistence,29,124.13793103448276,183.82900600361157,6.65212766072166,29,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Champadanga APMC,Nasik,training_median,29,334.48275862068965,391.2292739910783,17.41556700775234,29,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Pandua APMC,Dry F.A.Q.,persistence,36,87.08333333333333,109.69971639789128,4.838174397635574,36,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Pandua APMC,Dry F.A.Q.,training_median,36,308.9583333333333,354.10121944312914,16.178692050645882,36,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Sheoraphuly APMC,Nasik,persistence,36,102.77777777777777,187.82379449307743,5.27937940637889,36,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,Sheoraphuly APMC,Nasik,training_median,36,411.1111111111111,453.38235029118147,21.431082844266538,36,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Champadanga APMC,Nasik,persistence,31,33.064516129032256,53.31736992279224,2.2564271790993162,31,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Champadanga APMC,Nasik,training_median,31,151.61290322580646,172.7388481998747,10.750380980062973,31,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Pandua APMC,Dry F.A.Q.,persistence,56,44.642857142857146,63.56239903770602,3.1424656259650043,56,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Pandua APMC,Dry F.A.Q.,training_median,56,185.71428571428572,197.30324738475903,13.500897529779811,56,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Sheoraphuly APMC,Nasik,persistence,34,47.05882352941177,59.71747207131457,3.205133575862425,34,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,Sheoraphuly APMC,Nasik,training_median,34,209.55882352941177,218.2188930732572,14.395683733720348,34,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Champadanga APMC,Nasik,persistence,29,66.37931034482759,92.49883503460258,4.634222657433774,29,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Champadanga APMC,Nasik,training_median,29,171.55172413793105,191.57919043282482,12.194292454807089,29,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Pandua APMC,Dry F.A.Q.,persistence,56,74.10714285714286,90.63269671749657,5.365747127434046,56,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Pandua APMC,Dry F.A.Q.,training_median,56,246.42857142857142,259.73243443975184,17.932975588327736,56,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Sheoraphuly APMC,Nasik,persistence,31,81.45161290322581,101.69927204992113,5.513808194301626,31,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,Sheoraphuly APMC,Nasik,training_median,31,291.1290322580645,304.48594967319445,20.22739804292901,31,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Champadanga APMC,Nasik,persistence,39,58.97435897435897,96.74179220468453,3.74333813175642,39,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Champadanga APMC,Nasik,training_median,39,128.2051282051282,153.27618779050366,7.937248111866351,39,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Pandua APMC,Dry F.A.Q.,persistence,58,53.87931034482759,92.67341619345603,3.2619049847355313,58,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Pandua APMC,Dry F.A.Q.,training_median,58,150.86206896551724,191.35406792212396,8.993447322427983,58,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Sheoraphuly APMC,Nasik,persistence,39,68.2051282051282,80.3517906235465,4.462450244214842,39,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,Sheoraphuly APMC,Nasik,training_median,39,134.48717948717947,155.82904834366508,8.781676827622906,39,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Champadanga APMC,Nasik,persistence,35,141.42857142857142,179.88091298729518,8.920742728971463,35,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Champadanga APMC,Nasik,training_median,35,127.85714285714286,159.8548448704994,8.13130520640167,35,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Pandua APMC,Dry F.A.Q.,persistence,57,169.73684210526315,243.89475009275418,10.09208874848247,57,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Pandua APMC,Dry F.A.Q.,training_median,57,156.57894736842104,199.67078166980662,9.34165830229482,57,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Sheoraphuly APMC,Nasik,persistence,33,116.06060606060606,144.16951302147234,7.302349328372499,33,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,Sheoraphuly APMC,Nasik,training_median,33,131.8181818181818,162.8347368197324,8.557490798911005,33,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Champadanga APMC,Nasik,persistence,34,69.11764705882354,145.268514057488,2.20945890085347,34,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Champadanga APMC,Nasik,training_median,34,1132.3529411764705,1254.9314487956983,39.55895009376811,34,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Pandua APMC,Dry F.A.Q.,persistence,35,162.85714285714286,382.65986388511067,6.125980656989369,35,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Pandua APMC,Dry F.A.Q.,training_median,35,959.2857142857143,1046.0725869378555,36.37469705967855,35,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Sheoraphuly APMC,Nasik,persistence,31,96.12903225806451,135.25960701673867,3.598429502132813,31,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,Sheoraphuly APMC,Nasik,training_median,31,1101.6129032258063,1271.9523981760506,38.23554346236568,31,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Champadanga APMC,Nasik,persistence,34,297.05882352941177,424.78368197305815,10.085778339367348,34,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Champadanga APMC,Nasik,training_median,34,1111.0294117647059,1229.4561805936803,39.16507184109003,34,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Pandua APMC,Dry F.A.Q.,persistence,33,356.8181818181818,652.6606385334642,12.551050510947336,33,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Pandua APMC,Dry F.A.Q.,training_median,33,1043.939393939394,1154.0935049560837,38.4707980204262,33,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Sheoraphuly APMC,Nasik,persistence,31,356.2903225806452,496.1472531156386,12.622106558173492,31,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,Sheoraphuly APMC,Nasik,training_median,31,1019.1935483870968,1146.6117688158868,37.18393885695692,31,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Champadanga APMC,Nasik,persistence,29,41.37931034482759,78.78385971583353,0.8867374017697791,29,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Champadanga APMC,Nasik,training_median,29,2970.689655172414,2981.219953943872,64.22685111920414,29,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Pandua APMC,Dry F.A.Q.,persistence,36,72.22222222222223,112.26827987756232,1.7230557040066707,36,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Pandua APMC,Dry F.A.Q.,training_median,36,2511.4583333333335,2524.474814744203,60.473502226063175,36,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Sheoraphuly APMC,Nasik,persistence,43,114.53488372093024,169.77241948739686,2.5100415433164835,43,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,Sheoraphuly APMC,Nasik,training_median,43,2716.860465116279,2732.8202805977767,61.26098816516069,43,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Champadanga APMC,Nasik,persistence,31,225.80645161290323,291.82407426835204,4.859857422806901,31,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Champadanga APMC,Nasik,training_median,31,2975.8064516129034,2990.374342733267,64.40147513089235,31,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Pandua APMC,Dry F.A.Q.,persistence,36,292.3611111111111,417.8940256412703,6.95254900802337,36,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Pandua APMC,Dry F.A.Q.,training_median,36,2540.625,2554.814864731994,61.01040291584598,36,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Sheoraphuly APMC,Nasik,persistence,44,265.90909090909093,341.4957074134581,5.981192684558726,44,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,Sheoraphuly APMC,Nasik,training_median,44,2731.25,2745.276159729986,61.99753512268171,44,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Champadanga APMC,Nasik,persistence,29,44.827586206896555,92.84766908852593,1.051564125975968,29,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Champadanga APMC,Nasik,training_median,29,2661.637931034483,2688.9791438772627,59.811450721244285,29,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Pandua APMC,Dry F.A.Q.,persistence,27,154.62962962962962,206.995705806237,4.006104664248081,27,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Pandua APMC,Dry F.A.Q.,training_median,27,2306.9444444444443,2339.222478849662,57.520883832120944,27,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Sheoraphuly APMC,Nasik,persistence,20,176.25,237.89440935003074,4.193069812344261,20,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,Sheoraphuly APMC,Nasik,training_median,20,2473.75,2498.755940463174,57.55843908530579,20,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Champadanga APMC,Nasik,persistence,28,225.0,400.4461797259937,5.83398961831456,28,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Champadanga APMC,Nasik,training_median,28,2646.4285714285716,2676.416097134375,59.81012932528951,28,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Pandua APMC,Dry F.A.Q.,persistence,27,365.74074074074076,455.5470866421474,9.46091241854859,27,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Pandua APMC,Dry F.A.Q.,training_median,27,2367.5925925925926,2394.6168409194015,58.57181716654133,27,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Sheoraphuly APMC,Nasik,persistence,20,365.0,515.9336197613022,9.658767497804368,20,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,Sheoraphuly APMC,Nasik,training_median,20,2405.0,2447.4221131631543,56.64292817883266,20,percentage errors are unstable near zero; undefined when actual price is zero

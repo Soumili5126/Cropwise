@@ -1,0 +1,13 @@
+horizon_days,market_exact,variety_exact,method,evaluated_forecasts,mae_inr_per_quintal,rmse_inr_per_quintal,mape_percent,mape_defined_forecasts,mape_limitation
+1,Champadanga APMC,Nasik,persistence,37,43.24324324324324,86.991767240168,1.0071090924589148,37,percentage errors are unstable near zero; undefined when actual price is zero
+1,Champadanga APMC,Nasik,training_median,37,2810.810810810811,2829.764578117333,63.495006638295024,37,percentage errors are unstable near zero; undefined when actual price is zero
+1,Pandua APMC,Dry F.A.Q.,persistence,45,115.55555555555556,168.0773631397161,2.990736106841789,45,percentage errors are unstable near zero; undefined when actual price is zero
+1,Pandua APMC,Dry F.A.Q.,training_median,45,2422.222222222222,2441.1006169804273,60.73992741581745,45,percentage errors are unstable near zero; undefined when actual price is zero
+1,Sheoraphuly APMC,Nasik,persistence,40,126.25,194.37399517425163,2.967343059243424,40,percentage errors are unstable near zero; undefined when actual price is zero
+1,Sheoraphuly APMC,Nasik,training_median,40,2648.125,2661.9336252055573,62.17046098738143,40,percentage errors are unstable near zero; undefined when actual price is zero
+7,Champadanga APMC,Nasik,persistence,36,208.33333333333334,363.24157862838945,5.3149645083283525,36,percentage errors are unstable near zero; undefined when actual price is zero
+7,Champadanga APMC,Nasik,training_median,36,2780.5555555555557,2800.743948786941,63.23128491702101,36,percentage errors are unstable near zero; undefined when actual price is zero
+7,Pandua APMC,Dry F.A.Q.,persistence,44,284.09090909090907,373.9758742826261,7.314587983331804,44,percentage errors are unstable near zero; undefined when actual price is zero
+7,Pandua APMC,Dry F.A.Q.,training_median,44,2447.7272727272725,2467.24565788728,60.98052737854757,44,percentage errors are unstable near zero; undefined when actual price is zero
+7,Sheoraphuly APMC,Nasik,persistence,38,270.39473684210526,404.51806933813555,6.907330039796888,38,percentage errors are unstable near zero; undefined when actual price is zero
+7,Sheoraphuly APMC,Nasik,training_median,38,2604.6052631578946,2627.5394984261366,61.65777669027212,38,percentage errors are unstable near zero; undefined when actual price is zero

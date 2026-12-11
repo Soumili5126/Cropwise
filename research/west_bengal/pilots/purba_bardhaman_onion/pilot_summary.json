@@ -1,0 +1,215 @@
+{
+  "analysis_date": "2026-12-11",
+  "conflict_policy": "Preserve every source variant; exclude every conflicted date/market/variety key from qualification.",
+  "crop": "Onion",
+  "date_coverage": {
+    "first": "2003-01-22",
+    "latest": "2026-12-10"
+  },
+  "district": "Purba Bardhaman",
+  "district_comparison": [
+    {
+      "conflicting_keys": 86,
+      "days_since_latest_observation": 3,
+      "district": "Nadia",
+      "exact_duplicate_extra_rows": 4350,
+      "exact_market_labels": 13,
+      "exact_series_reviewed": 28,
+      "exact_varieties": 6,
+      "first_observation_date": "2008-02-05",
+      "latest_observation_date": "2026-12-08",
+      "one_day_research_eligible": 9,
+      "retrieval_date_utc": "2026-12-09",
+      "seven_day_research_eligible": 9,
+      "source_records": 20141,
+      "unique_observations": 15791,
+      "visualization_eligible": 24
+    },
+    {
+      "conflicting_keys": 6,
+      "days_since_latest_observation": 1,
+      "district": "Hooghly",
+      "exact_duplicate_extra_rows": 1300,
+      "exact_market_labels": 11,
+      "exact_series_reviewed": 23,
+      "exact_varieties": 8,
+      "first_observation_date": "2007-01-09",
+      "latest_observation_date": "2026-12-10",
+      "one_day_research_eligible": 10,
+      "retrieval_date_utc": "2026-12-11",
+      "seven_day_research_eligible": 10,
+      "source_records": 12400,
+      "unique_observations": 11100,
+      "visualization_eligible": 15
+    },
+    {
+      "conflicting_keys": 0,
+      "days_since_latest_observation": 1,
+      "district": "Purba Bardhaman",
+      "exact_duplicate_extra_rows": 2640,
+      "exact_market_labels": 6,
+      "exact_series_reviewed": 13,
+      "exact_varieties": 4,
+      "first_observation_date": "2003-01-22",
+      "latest_observation_date": "2026-12-10",
+      "one_day_research_eligible": 4,
+      "retrieval_date_utc": "2026-12-11",
+      "seven_day_research_eligible": 4,
+      "source_records": 16786,
+      "unique_observations": 14146,
+      "visualization_eligible": 11
+    }
+  ],
+  "eligibility_is_screening_not_proven_performance": true,
+  "exact_market_label_count": 6,
+  "exact_market_labels": [
+    "Burdwan",
+    "Burdwan APMC",
+    "Kalna",
+    "Kalna APMC",
+    "Katwa",
+    "Katwa APMC"
+  ],
+  "exact_variety_count": 4,
+  "exact_variety_labels": [
+    "Local",
+    "Nasik",
+    "Onion",
+    "Other"
+  ],
+  "filters": {
+    "commodity": "Onion",
+    "district": "Purba Bardhaman",
+    "state": "West Bengal"
+  },
+  "freshness_review": {
+    "freshness_threshold_days": 30,
+    "note": "Freshness is reported separately from the inherited historical eligibility screen; it does not change that screen's classification.",
+    "one_day_screen_eligible_and_fresh": 0,
+    "series_with_latest_observation_within_30_days": 3,
+    "seven_day_screen_eligible_and_fresh": 0
+  },
+  "market_label_policy": "Exact labels are distinct; APMC and non-APMC labels are never merged.",
+  "per_market_source_record_counts": {
+    "Burdwan": 4307,
+    "Burdwan APMC": 243,
+    "Kalna": 5332,
+    "Kalna APMC": 381,
+    "Katwa": 3689,
+    "Katwa APMC": 194
+  },
+  "per_variety_source_record_counts": {
+    "Local": 2116,
+    "Nasik": 4492,
+    "Onion": 239,
+    "Other": 7299
+  },
+  "production_context": {
+    "limitations": "The source does not report seasonal breakdowns or yield; derived yield is an arithmetic ratio of district area and production estimates.",
+    "missing_or_unrecorded_fields": [
+      "season",
+      "yield as reported"
+    ],
+    "records": [
+      {
+        "area_thousand_hectares": "2.939",
+        "area_unit_original": "thousand hectares",
+        "crop": "onion",
+        "derived_yield_kg_per_hectare": 22215.38,
+        "district": "Purba Bardhaman",
+        "district_name_as_reported": "Purba Bardhaman",
+        "estimate_type": "Final Estimate",
+        "estimate_year": "2021-22",
+        "production_thousand_tonnes": "65.291",
+        "production_unit_original": "thousand tonnes",
+        "season": "not specified",
+        "source_id": "wb_fpi_horticulture_2021_22",
+        "source_table_reference": "Onion district-wise Final Estimate table; PDF page 10; Purba Bardhaman row",
+        "source_url": "https://wbfpih.wb.gov.in/assets/user_uploads/directorate_fpi/1352888335_1684762845.pdf",
+        "source_verification_status": "verified_against_official_pdf_table_and_page",
+        "state": "West Bengal",
+        "transcription_status": "transcribed_from_official_pdf",
+        "yield_as_reported": "",
+        "yield_derivation_status": "derived_from_official_area_and_production; not a source-reported yield",
+        "yield_kg_per_hectare": ""
+      },
+      {
+        "area_thousand_hectares": "3.186",
+        "area_unit_original": "thousand hectares",
+        "crop": "onion",
+        "derived_yield_kg_per_hectare": 16702.13,
+        "district": "Purba Bardhaman",
+        "district_name_as_reported": "Purba Bardhaman",
+        "estimate_type": "Final Estimate",
+        "estimate_year": "2022-23",
+        "production_thousand_tonnes": "53.213",
+        "production_unit_original": "thousand tonnes",
+        "season": "not specified",
+        "source_id": "wb_fpi_horticulture_2022_23",
+        "source_table_reference": "Onion district-wise Final Estimate table; PDF page 5; Purba Bardhaman row",
+        "source_url": "https://wbfpih.wb.gov.in/assets/user_uploads/directorate_fpi/622058725_1723626014.pdf",
+        "source_verification_status": "verified_against_official_pdf_table_and_page",
+        "state": "West Bengal",
+        "transcription_status": "transcribed_from_official_pdf",
+        "yield_as_reported": "",
+        "yield_derivation_status": "derived_from_official_area_and_production; not a source-reported yield",
+        "yield_kg_per_hectare": ""
+      }
+    ],
+    "reporting_years": [
+      "2021-22",
+      "2022-23"
+    ],
+    "source_file": "research/west_bengal/district_crop_production.csv",
+    "yield_can_be_calculated_arithmetically": true,
+    "yield_status": "Area and production were verified against official district tables; derived yield is calculated as production/area × 1000 kg per tonne and is explicitly not source-reported."
+  },
+  "qualification_counts": {
+    "exact_series_reviewed": 13,
+    "historical_visualization_eligible": 11,
+    "one_day_forecasting_research_eligible": 4,
+    "seven_day_forecasting_research_eligible": 4
+  },
+  "quality": {
+    "conflicting_observation_keys": 0,
+    "exact_duplicate_extra_rows": 2640,
+    "invalid_or_missing_dates": 0,
+    "invalid_or_missing_numeric_price_values_by_field": {
+      "Max_Price": 0,
+      "Min_Price": 0,
+      "Modal_Price": 0
+    },
+    "missing_values_by_source_field": {
+      "Arrival_Date": 0,
+      "Commodity": 0,
+      "Commodity_Code": 0,
+      "District": 0,
+      "Grade": 0,
+      "Market": 0,
+      "Max_Price": 0,
+      "Min_Price": 0,
+      "Modal_Price": 0,
+      "State": 0,
+      "Variety": 0
+    },
+    "non_finite_numeric_price_values_by_field": {
+      "Max_Price": 0,
+      "Min_Price": 0,
+      "Modal_Price": 0
+    },
+    "quality_policy": "No conflict is averaged or resolved; exact duplicates are counted and represented once.",
+    "retrieved_source_rows": 16786,
+    "rows_with_complete_price_triplets": 14146,
+    "rows_with_invalid_price_ordering": 0,
+    "rows_with_min_modal_max_ordering": 14146,
+    "rows_with_missing_or_non_numeric_modal_prices": 0,
+    "rows_with_nonpositive_modal_prices": 0,
+    "source_rows_in_conflicting_keys": 0,
+    "unique_source_records": 14146
+  },
+  "retrieval_date_utc": "2026-12-11",
+  "source": "Data.gov.in / AGMARKNET",
+  "source_records_retrieved": 16786,
+  "unique_observations_after_exact_deduplication": 14146,
+  "weather_or_arrivals_used": false
+}

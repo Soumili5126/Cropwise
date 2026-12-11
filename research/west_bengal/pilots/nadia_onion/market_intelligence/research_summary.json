@@ -1,0 +1,47 @@
+{
+  "analysis_date": "2026-12-11",
+  "audit": {
+    "analysis_observation_rows": 15545,
+    "approved_series_count": 24,
+    "conflicted_keys_excluded": 86,
+    "conflicted_rows_excluded_from_selected_series": 172,
+    "invalid_price_rows_excluded": 0,
+    "selected_series_count": 24,
+    "source_rows_after_exact_deduplication": 15791
+  },
+  "conflict_dataset": "conflicting_observations.csv",
+  "conflict_dataset_sha256": "105928ceb3c1b0495c246cd5332a508e2b913a2390575bc299850fc550861ff5",
+  "crop": "Onion",
+  "currency": "INR",
+  "district": "Nadia",
+  "first_observation_date": "2008-02-05",
+  "interpretation_boundaries": [
+    "Historical charts and summaries are not forecasts.",
+    "Market and variety labels remain exact; no APMC/non-APMC aliasing or variety aggregation is performed.",
+    "Conflicted market/date/variety keys are excluded; every original conflict variant remains in the source conflict file.",
+    "Price changes compare consecutive valid observations and include elapsed calendar days; no missing date is interpolated.",
+    "Arrivals and weather are excluded from this price-only analysis."
+  ],
+  "latest_observation_date": "2026-12-08",
+  "markets": 12,
+  "matched_comparisons_meeting_ranking_threshold": 12,
+  "matched_market_comparisons": 27,
+  "observations_analyzed": 15545,
+  "price_unit": "per quintal, per source schema",
+  "qualification_dataset": "descriptive_readiness.csv",
+  "qualification_dataset_sha256": "eb1fe9bbf7db820dfb4d51f985896c8703458f026f145d302b7eee1b0d26844a",
+  "ranking_eligible_series": 10,
+  "selected_series": 24,
+  "series_with_supported_month_of_year_pattern": 7,
+  "source_dataset": "historical_observations.csv",
+  "source_dataset_sha256": "beafbc6c41cd7846e1340f49ae3983a1d9e718c3daeed6023ec075f33f0ce3e6",
+  "varieties": 6,
+  "visualizations": [
+    "visualizations/historical_price_trends.png",
+    "visualizations/monthly_median_market_comparison.png",
+    "visualizations/price_distributions.png",
+    "visualizations/matched_market_comparisons.png",
+    "visualizations/price_volatility.png",
+    "visualizations/observation_coverage.png"
+  ]
+}

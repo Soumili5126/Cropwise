@@ -1,0 +1,129 @@
+{
+  "analysis_date": "2026-12-11",
+  "common_cutoff": "2025-11-05",
+  "district_persistence_win_rates": [
+    {
+      "district": "Hooghly",
+      "horizon_days": 1,
+      "mae_win_rate": 1.0,
+      "mape_win_rate": 1.0,
+      "persistence_mae_wins": 12,
+      "persistence_mape_wins": 12,
+      "persistence_rmse_wins": 12,
+      "rmse_win_rate": 1.0,
+      "series_windows": 12
+    },
+    {
+      "district": "Hooghly",
+      "horizon_days": 7,
+      "mae_win_rate": 1.0,
+      "mape_win_rate": 1.0,
+      "persistence_mae_wins": 12,
+      "persistence_mape_wins": 12,
+      "persistence_rmse_wins": 12,
+      "rmse_win_rate": 1.0,
+      "series_windows": 12
+    },
+    {
+      "district": "Nadia",
+      "horizon_days": 1,
+      "mae_win_rate": 1.0,
+      "mape_win_rate": 1.0,
+      "persistence_mae_wins": 6,
+      "persistence_mape_wins": 6,
+      "persistence_rmse_wins": 6,
+      "rmse_win_rate": 1.0,
+      "series_windows": 6
+    },
+    {
+      "district": "Nadia",
+      "horizon_days": 7,
+      "mae_win_rate": 1.0,
+      "mape_win_rate": 1.0,
+      "persistence_mae_wins": 6,
+      "persistence_mape_wins": 6,
+      "persistence_rmse_wins": 6,
+      "rmse_win_rate": 1.0,
+      "series_windows": 6
+    }
+  ],
+  "eligible_selected_series_windows": 36,
+  "excluded_candidate_window_rows": 192,
+  "forecast_pairs_by_district_horizon": {
+    "Hooghly": {
+      "1": 472,
+      "7": 471
+    },
+    "Nadia": {
+      "1": 169,
+      "7": 158
+    }
+  },
+  "ineligible_selected_series_windows": 0,
+  "limitations": [
+    "The latest date among Nadia's previously qualified candidate series is 2025-11-05; these series are stale as of the 2026 analysis date, although the broader snapshot contains later observations in other series.",
+    "Hooghly observations after the common cutoff were excluded, including newer APMC observations.",
+    "Six 60-day windows cover one year and only three exact series passed common criteria.",
+    "MAPE can be unstable near zero; no missing target prices are filled.",
+    "Freshness/gap relationships are descriptive and do not establish causation."
+  ],
+  "methods": [
+    "persistence",
+    "training_median"
+  ],
+  "production_integration": false,
+  "reviewed_series_per_horizon": {
+    "Hooghly": {
+      "1": 10,
+      "7": 10
+    },
+    "Nadia": {
+      "1": 9,
+      "7": 9
+    }
+  },
+  "selected_series_per_horizon": {
+    "Hooghly": {
+      "1": 2,
+      "7": 2
+    },
+    "Nadia": {
+      "1": 1,
+      "7": 1
+    }
+  },
+  "weather_or_arrivals_used": false,
+  "window_count": 6,
+  "windows": [
+    {
+      "evaluation_end_inclusive": "2025-01-09",
+      "evaluation_start": "2024-11-11",
+      "window_id": "W01"
+    },
+    {
+      "evaluation_end_inclusive": "2025-03-10",
+      "evaluation_start": "2025-01-10",
+      "window_id": "W02"
+    },
+    {
+      "evaluation_end_inclusive": "2025-05-09",
+      "evaluation_start": "2025-03-11",
+      "window_id": "W03"
+    },
+    {
+      "evaluation_end_inclusive": "2025-07-08",
+      "evaluation_start": "2025-05-10",
+      "window_id": "W04"
+    },
+    {
+      "evaluation_end_inclusive": "2025-09-06",
+      "evaluation_start": "2025-07-09",
+      "window_id": "W05"
+    },
+    {
+      "evaluation_end_inclusive": "2025-11-05",
+      "evaluation_start": "2025-09-07",
+      "window_id": "W06"
+    }
+  ]
+}

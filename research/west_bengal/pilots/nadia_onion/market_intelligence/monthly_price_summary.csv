@@ -1,0 +1,895 @@
+market_exact,variety_exact,year_month,observations,mean_modal_price_inr_per_quintal,median_modal_price_inr_per_quintal,minimum_modal_price_inr_per_quintal,maximum_modal_price_inr_per_quintal,period_semantics,source_dataset,analysis_date
+Bethuadahari,Dry F.A.Q.,2016-08,11,1468.1818181818182,1450.0,1450,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2016-09,14,1467.857142857143,1500.0,1350,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2016-10,20,1303.5,1300.0,1225,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2016-12,7,1350.0,1300.0,1150,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-01,23,1439.1304347826087,1400.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-02,21,1250.0,1200.0,1100,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-04,22,686.3636363636364,675.0,550,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-05,30,877.6666666666666,875.0,750,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-06,30,1018.3333333333334,1025.0,900,1150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-07,31,1119.3548387096773,1100.0,950,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-08,31,2683.8709677419356,2800.0,1500,3250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-09,30,2286.6666666666665,2350.0,1950,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-10,31,2840.3225806451615,2850.0,2250,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-11,30,4051.6666666666665,3950.0,3700,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017-12,31,4082.2580645161293,3950.0,3700,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-01,25,3798.0,3900.0,3050,4150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-02,19,2639.4736842105262,2750.0,1700,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-03,20,1660.0,1700.0,1400,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-04,5,1140.0,1000.0,1000,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-05,15,840.0,800.0,800,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-06,14,1050.0,950.0,800,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-07,15,1513.3333333333333,1500.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-08,12,1541.6666666666667,1500.0,1500,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-09,18,1944.4444444444443,1950.0,1800,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-10,14,1950.0,1900.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-11,9,1588.888888888889,1600.0,1400,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018-12,10,1220.0,1200.0,1000,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-01,19,1121.0526315789473,1200.0,900,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-02,16,1200.0,1200.0,600,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-03,20,720.0,800.0,500,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-04,18,613.8888888888889,600.0,450,700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-05,23,860.8695652173913,800.0,700,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-06,20,1215.0,1200.0,1200,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-07,19,1610.5263157894738,1400.0,1300,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-08,15,2193.3333333333335,1900.0,1500,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-09,18,4016.6666666666665,3950.0,3200,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-10,12,4108.333333333333,4000.0,3900,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019-11,5,5060.0,5500.0,4300,5600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-01,9,3288.8888888888887,3300.0,3100,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-02,3,3533.3333333333335,3500.0,3500,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-03,1,2000.0,2000.0,2000,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-04,17,1327.6470588235295,1300.0,1200,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-05,14,1278.5714285714287,1300.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-06,14,1614.2857142857142,1700.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-07,11,1900.0,1900.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-08,11,1963.6363636363637,1950.0,1900,2050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-09,5,2000.0,2000.0,2000,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-10,14,2492.8571428571427,2700.0,2000,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-11,14,3110.714285714286,2900.0,2700,5350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022-12,10,2570.0,2550.0,2500,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-01,15,2493.3333333333335,2400.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-02,16,1975.0,2000.0,1600,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-03,16,1268.75,1250.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-04,16,1306.25,1300.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-05,12,1450.0,1450.0,1300,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-06,14,1828.5714285714287,1900.0,1600,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-07,10,2220.0,2200.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-08,7,2442.8571428571427,2400.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-09,5,2600.0,2600.0,2500,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-10,6,2783.3333333333335,2750.0,2600,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-11,7,5171.428571428572,5200.0,5000,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023-12,12,4541.666666666667,4800.0,3800,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-01,12,3266.6666666666665,3350.0,2700,3700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-02,15,2186.6666666666665,2200.0,1900,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-03,15,2413.3333333333335,2400.0,2000,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-04,14,2685.714285714286,2600.0,2400,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-05,22,2122.7272727272725,2200.0,1700,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-06,18,2588.8888888888887,2400.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-07,12,3225.0,3300.0,3000,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-08,19,3468.4210526315787,3400.0,3000,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-09,24,4316.666666666667,4300.0,4000,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-10,18,3933.3333333333335,3900.0,3600,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-11,17,4405.882352941177,4500.0,3800,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024-12,17,4335.294117647059,4600.0,3100,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2025-01,17,2754.4117647058824,2775.0,2550,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2025-03,2,3100.0,3100.0,3100,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-03,5,2690.0,2600.0,2600,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-04,7,2742.8571428571427,2700.0,2700,2850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-06,20,1611.5,1600.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-07,20,2030.0,2000.0,1800,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-08,14,2025.0,1975.0,1900,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-09,12,1925.0,1925.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-10,23,1754.3478260869565,1750.0,1600,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-11,5,1680.0,1700.0,1600,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-03,4,1350.0,1350.0,1200,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-04,17,1282.3529411764705,1200.0,1000,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-05,18,1672.2222222222222,1700.0,1300,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-06,8,1731.25,1700.0,1500,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-07,1,2800.0,2800.0,2800,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-08,1,2500.0,2500.0,2500,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-09,1,4000.0,4000.0,4000,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2025-11,16,1884.375,1900.0,1600,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2025-12,20,2080.0,2000.0,1800,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-01,10,2470.0,2550.0,1600,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-02,13,1853.8461538461538,1900.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-03,12,1733.3333333333333,1700.0,1600,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-04,2,1450.0,1450.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-05,4,1675.0,1700.0,1500,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-06,15,2073.3333333333335,2000.0,1700,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-07,29,2913.793103448276,2900.0,2600,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-08,27,3207.4074074074074,2800.0,2500,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-09,30,4166.666666666667,4150.0,3500,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-10,29,4144.827586206897,4000.0,3600,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-11,27,4870.37037037037,4900.0,3300,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026-12,8,4887.5,4900.0,4600,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2011-12,20,975.0,1050.0,600,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2012-01,1,850.0,850.0,850,850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2012-02,13,650.0,650.0,600,700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2012-03,20,597.5,600.0,500,650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2012-04,28,539.2857142857143,500.0,500,700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2012-05,13,738.4615384615385,750.0,700,750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-02,3,2266.6666666666665,2300.0,2200,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-03,12,1525.0,1650.0,1300,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-04,13,946.1538461538462,850.0,700,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-05,17,944.1176470588235,950.0,850,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-06,8,1937.5,2200.0,1450,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-07,16,2518.75,2550.0,2450,2550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-08,19,2228.9473684210525,2150.0,1850,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Onion,2014-09,14,1357.142857142857,1150.0,1150,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-05,12,925.0,900.0,750,1000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-06,22,838.6363636363636,825.0,750,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-07,21,1019.047619047619,1000.0,850,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-08,12,1320.8333333333333,1250.0,1150,1650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-09,8,1443.75,1475.0,1275,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-11,14,975.0,925.0,750,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2011-12,2,1200.0,1200.0,1200,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2014-10,18,2052.777777777778,2050.0,1780,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2014-11,17,2276.470588235294,2260.0,2040,2460,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2014-12,19,2371.5789473684213,2400.0,2150,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-01,25,1957.2,1960.0,1760,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-02,21,2047.142857142857,2000.0,1800,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-03,27,1241.851851851852,1050.0,1000,2050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-04,22,1581.8181818181818,1650.0,1250,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-05,21,1878.5714285714287,1850.0,1750,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-06,22,2047.7272727272727,2050.0,1850,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-07,22,2324.5454545454545,2295.0,2050,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-08,9,4033.3333333333335,4100.0,3700,4100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-09,3,5033.333333333333,5000.0,4900,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-10,18,3647.222222222222,3175.0,3100,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-11,24,3047.9166666666665,3050.0,2300,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2015-12,30,2118.3333333333335,2000.0,1950,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-01,17,1882.3529411764705,1900.0,1750,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-02,14,1714.2857142857142,1700.0,1700,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-03,16,1600.0,1650.0,1250,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-04,16,1121.875,1200.0,1000,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-05,16,987.5,900.0,900,1100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-06,16,1290.625,1250.0,1250,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-07,15,1456.6666666666667,1450.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-08,10,1500.0,1500.0,1500,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-09,16,1425.0,1450.0,1300,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-10,12,1304.1666666666667,1300.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-11,15,1425.0,1300.0,1300,1650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2016-12,15,1456.6666666666667,1500.0,1300,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-01,25,1344.0,1300.0,1200,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-02,21,1169.047619047619,1150.0,1150,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-03,18,1119.4444444444443,1100.0,1100,1175,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-04,19,789.4736842105264,750.0,700,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-05,15,971.6666666666666,975.0,950,1000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-06,16,972.5,970.0,900,1000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-07,16,997.5,980.0,900,1100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-08,9,2361.1111111111113,2150.0,1500,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-09,7,2285.714285714286,2250.0,2250,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-10,8,3212.5,3500.0,2500,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-11,11,3845.4545454545455,3600.0,3500,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2017-12,13,4230.7692307692305,4250.0,4000,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-01,14,3996.4285714285716,4000.0,3600,4150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-02,11,2877.2727272727275,2650.0,2650,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-03,13,1676.923076923077,1700.0,1300,2550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-04,14,1121.4285714285713,1050.0,1000,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-05,16,1118.75,1100.0,1000,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-06,10,1185.0,1150.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-07,13,1803.8461538461538,1850.0,1550,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-08,17,1805.8823529411766,1800.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-09,15,1716.6666666666667,1700.0,1650,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-10,11,1786.3636363636363,1800.0,1600,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-11,15,1786.6666666666667,1850.0,1500,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2018-12,18,1458.3333333333333,1500.0,1250,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-01,22,1311.3636363636363,1350.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-02,17,1052.9411764705883,1050.0,1000,1100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-03,21,866.6666666666666,850.0,500,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-04,16,673.75,650.0,500,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-05,27,1074.0740740740741,1100.0,900,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-06,26,1344.2307692307693,1325.0,1200,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-07,22,1836.3636363636363,1800.0,1750,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-08,22,2213.6363636363635,1900.0,1900,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-09,26,3715.3846153846152,3400.0,2500,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-10,22,4156.818181818182,4000.0,3900,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2019-11,20,5565.0,5750.0,4000,6100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-01,28,4957.142857142857,4850.0,3650,6300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-02,12,2483.3333333333335,2500.0,2300,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-03,22,1868.1818181818182,1700.0,1400,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-06,6,1600.0,1550.0,1500,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-07,22,1491.8181818181818,1400.0,1400,2320,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-08,21,1528.5714285714287,1500.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-09,25,2968.0,2800.0,2000,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-10,26,5584.615384615385,4800.0,4000,8200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-11,25,5148.0,5000.0,4200,6500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2020-12,27,3840.740740740741,4200.0,3000,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-01,21,3869.0476190476193,3800.0,3300,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-02,19,4571.0526315789475,4400.0,3400,5800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-03,21,2333.3333333333335,2400.0,1400,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-04,19,1710.5263157894738,1700.0,1600,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-05,20,2030.0,2050.0,1800,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-06,22,2740.909090909091,2800.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-07,21,2719.0476190476193,2700.0,2600,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-08,25,2668.0,2700.0,2600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-09,19,2500.0,2500.0,2400,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-10,21,3595.2380952380954,3800.0,2500,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-11,20,3540.0,3500.0,3300,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2021-12,16,3312.5,3300.0,3100,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-01,16,3268.75,3300.0,3000,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-02,17,3282.3529411764707,3300.0,3000,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-03,12,2216.6666666666665,2000.0,1500,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-04,12,1216.6666666666667,1200.0,1100,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-05,12,1225.0,1200.0,1200,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-06,19,1621.0526315789473,1700.0,1200,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-07,18,1927.7777777777778,1900.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-08,19,1942.1052631578948,1900.0,1900,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-09,9,1988.888888888889,2000.0,1900,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-10,14,2518.5714285714284,2700.0,1900,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-11,16,2962.5,3000.0,2600,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2022-12,11,2645.4545454545455,2700.0,2500,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-01,11,2445.4545454545455,2500.0,2200,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-02,8,1987.5,2050.0,1500,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-03,11,1290.909090909091,1200.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-04,14,1150.0,1100.0,1000,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-05,12,1566.6666666666667,1600.0,1300,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-06,14,1792.857142857143,1850.0,1600,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-07,13,2207.6923076923076,2200.0,2000,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-08,15,2813.3333333333335,3000.0,2200,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-09,17,2670.5882352941176,2600.0,2500,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-10,16,3431.25,3100.0,3000,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-11,20,5100.0,5000.0,4800,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2023-12,18,3988.8888888888887,4500.0,2400,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-01,16,2675.0,2700.0,2100,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-02,10,2150.0,2100.0,2000,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-03,17,2452.9411764705883,2500.0,2000,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-04,12,1475.0,1450.0,1300,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-05,25,2128.0,2100.0,1500,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-06,17,3200.0,3400.0,2700,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-07,16,3812.5,3800.0,3700,4100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-08,26,4146.153846153846,4100.0,3800,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-09,26,4446.153846153846,4450.0,4000,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-10,24,4858.333333333333,4800.0,4800,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-11,21,4866.666666666667,4900.0,4300,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2024-12,22,3754.5454545454545,4000.0,2700,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-01,12,3200.0,3250.0,2900,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-02,5,3320.0,3250.0,3250,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-03,17,3100.0,3200.0,2700,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-04,30,2641.6666666666665,2750.0,2150,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-05,18,1676.111111111111,1700.0,1350,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-06,23,1544.3478260869565,1450.0,1350,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-07,17,2052.9411764705883,2050.0,2000,2150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-08,17,2094.1176470588234,2100.0,2000,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-09,13,1876.923076923077,1850.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-10,3,1716.6666666666667,1700.0,1650,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah,Other,2025-11,1,1500.0,1500.0,1500,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-05,1,1300.0,1300.0,1300,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-06,4,1962.5,1875.0,1800,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-07,22,2579.5454545454545,2650.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-08,8,2850.0,2825.0,2550,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-09,27,4522.222222222223,4300.0,4100,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-10,17,4106.470588235294,4100.0,4000,4250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-11,23,5019.565217391304,5000.0,4600,5300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-12,6,5000.0,5000.0,4900,5050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2025-11,10,1429.0,1425.0,1340,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2025-12,10,1633.0,1500.0,1340,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-01,11,1940.909090909091,1950.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-02,7,1707.142857142857,1750.0,1450,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-04,16,1215.625,1200.0,1000,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-05,14,1900.0,2000.0,1300,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-06,15,1690.0,1700.0,1550,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026-10,1,3900.0,3900.0,3900,3900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-02,13,631.9230769230769,630.0,540,895,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-03,21,595.2380952380952,600.0,530,630,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-04,16,564.375,580.0,500,580,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-06,12,741.6666666666666,750.0,700,750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-07,30,868.3333333333334,850.0,740,1000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-08,25,1201.2,1200.0,900,1270,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2008-09,25,1102.0,1100.0,1000,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2010-08,31,1337.741935483871,1350.0,1150,1475,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2010-09,30,1832.8333333333333,1925.0,1400,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2010-10,31,2065.967741935484,2100.0,1900,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2010-11,29,2561.206896551724,2700.0,2025,3050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2010-12,22,3679.5454545454545,3700.0,2900,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-01,9,3877.777777777778,3900.0,3600,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-02,18,1563.611111111111,1550.0,850,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-03,19,672.3684210526316,650.0,625,850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-05,1,930.0,930.0,930,930,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-07,25,1183.6,1100.0,1000,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-08,22,1943.6363636363637,1750.0,1100,3650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-09,23,1719.5652173913043,1700.0,1650,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-10,20,1625.0,1600.0,1550,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-11,22,1500.4545454545455,1455.0,1350,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Big,2011-12,4,1550.0,1550.0,1550,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2014-10,18,2133.3333333333335,2125.0,1900,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2014-11,20,2177.5,2200.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2014-12,24,2406.25,2400.0,2300,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-01,27,2177.777777777778,2200.0,1900,2350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-02,22,2204.5454545454545,2200.0,2000,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-03,20,1247.5,1200.0,1100,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-04,24,1587.5,1625.0,1300,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-05,24,1868.75,1850.0,1750,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-06,25,2126.0,2100.0,1950,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-07,23,2393.478260869565,2400.0,2200,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-08,17,4258.823529411765,4000.0,3600,5850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-09,19,5110.526315789473,5100.0,4800,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-10,17,4158.823529411765,4300.0,3100,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-11,17,3129.4117647058824,3000.0,2700,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2015-12,15,2273.3333333333335,2200.0,1850,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-01,6,1866.6666666666667,1850.0,1800,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-02,7,1614.2857142857142,1600.0,1500,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-03,11,1500.0,1500.0,1500,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-04,13,1107.6923076923076,1100.0,1000,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-05,14,1003.5714285714286,1000.0,900,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-06,12,1054.1666666666667,1050.0,900,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-07,10,1415.0,1400.0,1400,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-08,12,1413.3333333333333,1400.0,1250,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-09,12,1533.3333333333333,1550.0,1400,1650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-10,7,1371.4285714285713,1350.0,1350,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-11,13,1476.923076923077,1500.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2016-12,12,1616.6666666666667,1600.0,1500,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-01,14,1400.0,1400.0,1350,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-02,11,1304.5454545454545,1300.0,1250,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-03,11,1031.8181818181818,1050.0,850,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-04,9,966.6666666666666,1000.0,800,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-05,15,1104.0,1100.0,1000,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-06,15,1123.3333333333333,1100.0,1000,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-07,13,1103.8461538461538,1100.0,1000,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-08,18,2536.1111111111113,2700.0,1400,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-09,11,2518.181818181818,2500.0,2200,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-11,13,3507.6923076923076,3500.0,3000,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2017-12,6,3933.3333333333335,3300.0,3200,5300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-01,9,4188.888888888889,4200.0,4000,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-02,14,3628.5714285714284,3500.0,3100,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-03,10,2640.0,2750.0,1500,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-04,16,1259.375,1200.0,1100,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-05,19,1302.6315789473683,1300.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-06,15,1383.3333333333333,1400.0,1200,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-07,16,1756.25,1800.0,1400,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-08,18,2011.111111111111,2000.0,1800,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-09,18,1836.111111111111,1800.0,1800,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-10,21,1685.7142857142858,1700.0,1600,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-11,23,1847.8260869565217,1900.0,1600,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2018-12,22,1650.0,1650.0,1600,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-01,19,1334.2105263157894,1400.0,1100,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-02,16,1159.375,1150.0,1000,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-03,21,1104.7619047619048,1100.0,900,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-04,21,720.952380952381,740.0,600,800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-05,20,1087.5,1100.0,1000,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-06,14,1482.142857142857,1400.0,1250,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-07,20,1895.0,1900.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-08,21,2323.809523809524,2100.0,1900,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-09,17,3717.6470588235293,3500.0,3100,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-10,12,4125.0,4050.0,4000,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-11,13,5546.153846153846,5700.0,4000,6400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2019-12,3,4466.666666666667,4500.0,4400,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-01,21,5780.952380952381,5200.0,4500,8500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-02,22,3350.0,3300.0,2900,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-03,16,1956.25,1600.0,1500,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-06,8,1687.5,1700.0,1550,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-07,24,1714.5833333333333,1675.0,1500,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-08,17,1717.6470588235295,1700.0,1600,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-09,22,2950.0,2900.0,1900,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-10,23,4691.304347826087,4200.0,3900,6900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-11,19,4868.421052631579,4500.0,4200,6200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2020-12,27,3825.925925925926,4100.0,3000,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-01,21,3814.285714285714,3800.0,3200,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-02,21,4364.285714285715,4200.0,3700,5300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-03,19,2378.9473684210525,2400.0,1700,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-04,19,1755.2631578947369,1800.0,1650,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-05,22,2109.090909090909,2100.0,1900,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-06,18,2744.4444444444443,2850.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-08,14,2664.285714285714,2600.0,2600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-09,18,2538.8888888888887,2600.0,2400,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-10,18,3438.8888888888887,3600.0,2500,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-11,18,3572.222222222222,3400.0,3200,5600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2021-12,16,3287.5,3300.0,3100,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-01,12,3300.0,3300.0,3000,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-02,7,3228.5714285714284,3300.0,3000,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-03,12,2575.0,2750.0,1500,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-05,11,1290.909090909091,1300.0,1250,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-06,14,1575.0,1700.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-07,18,1916.6666666666667,1900.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-08,17,1970.5882352941176,2000.0,1900,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-09,12,2016.6666666666667,2000.0,2000,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-10,23,2591.304347826087,2600.0,2000,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-11,24,2916.6666666666665,2900.0,2600,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2022-12,25,2646.0,2700.0,2450,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-01,18,2555.5555555555557,2650.0,2300,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-02,13,1961.5384615384614,2000.0,1500,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-03,20,1285.0,1200.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-04,19,1205.2631578947369,1200.0,1000,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-05,20,1545.0,1500.0,1500,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-06,21,1840.4761904761904,1900.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-07,21,2276.190476190476,2300.0,2100,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-08,23,2800.0,2700.0,2200,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-09,17,2700.0,2700.0,2500,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-10,20,3430.0,3000.0,3000,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-11,15,5120.0,5000.0,4700,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2023-12,15,4226.666666666667,4600.0,2700,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-01,21,2847.6190476190477,2800.0,2500,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-02,19,2500.0,2500.0,2300,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-03,16,2743.75,2750.0,2500,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-04,20,2510.0,2500.0,1500,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-05,26,2173.076923076923,2100.0,1600,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-06,24,3300.0,3500.0,2600,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-07,24,3816.6666666666665,3800.0,3600,4100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-08,22,4059.090909090909,4050.0,3800,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-09,25,4424.0,4700.0,4000,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-10,27,4759.259259259259,4700.0,4700,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-11,22,4827.272727272727,4900.0,4300,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2024-12,23,3734.782608695652,3900.0,2700,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-01,9,3133.3333333333335,3100.0,2900,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-02,24,3362.5,3200.0,3100,3700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-03,17,3135.294117647059,3200.0,2700,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-04,28,2785.714285714286,3000.0,2200,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-05,20,2495.0,2650.0,2200,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-06,24,2116.6666666666665,2200.0,1700,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-07,20,2250.0,2250.0,2100,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-08,13,2200.0,2300.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-09,16,2118.75,2100.0,2100,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-10,23,1869.5652173913043,1700.0,1700,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Onion,2025-11,2,1600.0,1600.0,1600,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2011-03,1,600.0,600.0,600,600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2011-04,23,650.2173913043479,650.0,625,675,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2011-05,19,771.0526315789474,760.0,630,930,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2011-11,3,1516.6666666666667,1550.0,1450,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2011-12,17,1038.235294117647,950.0,750,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-01,19,839.4736842105264,750.0,750,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-02,22,681.8181818181819,650.0,650,750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-03,26,613.4615384615385,550.0,550,750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-04,25,662.0,650.0,550,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-05,23,943.4782608695652,950.0,900,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-06,23,1017.3913043478261,950.0,900,1150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-07,20,1089.5,1050.0,1050,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-08,23,1428.2608695652175,1450.0,1250,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-09,25,1286.0,1350.0,1050,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-10,23,1597.8260869565217,1750.0,1250,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-11,13,1915.3846153846155,2000.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2012-12,16,1993.75,2000.0,1850,2050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2013-01,15,1786.6666666666667,1800.0,1700,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-02,7,1397.857142857143,1375.0,1230,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-03,20,1299.0,1300.0,1200,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-04,21,1186.904761904762,1200.0,950,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-05,23,1423.9130434782608,1400.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-06,18,1697.2222222222222,1650.0,1550,2050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-07,22,2368.181818181818,2400.0,2100,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-08,16,2531.25,2525.0,2400,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani,Other,2014-09,18,2475.0,2500.0,2300,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2025-11,2,1650.0,1650.0,1600,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2025-12,3,1600.0,1600.0,1600,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026-03,6,1575.0,1400.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026-04,14,1421.4285714285713,1400.0,1400,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026-05,21,2085.714285714286,2100.0,1300,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026-06,7,1700.0,1700.0,1700,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026-08,7,3192.8571428571427,3050.0,2700,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2025-11,12,1616.6666666666667,1600.0,1600,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2025-12,9,1988.888888888889,2100.0,1600,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-01,11,2381.818181818182,2600.0,2100,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-02,7,1728.5714285714287,1700.0,1700,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-03,8,1712.5,1825.0,1400,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-04,1,1600.0,1600.0,1600,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-06,15,2066.6666666666665,2100.0,1700,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-07,24,2868.75,2800.0,2700,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-08,17,3470.5882352941176,3300.0,2800,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-09,24,4833.333333333333,4900.0,4600,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-10,18,4600.0,4600.0,4600,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-11,20,4740.0,4800.0,4600,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026-12,6,4666.666666666667,4800.0,4400,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2015-03,1,1050.0,1050.0,1050,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-03,7,2071.4285714285716,2200.0,1800,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-04,11,1954.5454545454545,1900.0,1750,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-05,15,2410.0,2300.0,1900,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-06,24,3554.1666666666665,3500.0,3000,3900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-07,19,3578.9473684210525,3600.0,3400,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-08,25,3552.0,3600.0,3400,3700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Local,2021-09,11,2454.5454545454545,2450.0,2400,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021-09,2,2550.0,2550.0,2500,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021-10,28,3528.5714285714284,3600.0,2500,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021-11,30,4140.0,4200.0,3800,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021-12,30,3670.0,3600.0,3200,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-01,31,3233.8709677419356,3300.0,2600,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-02,28,2705.3571428571427,2700.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-03,28,2178.5714285714284,2100.0,1700,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-04,30,1560.0,1500.0,1250,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-05,31,1468.7096774193549,1400.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-06,30,1815.8333333333333,1800.0,1650,1975,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-07,31,2096.7741935483873,2200.0,1750,2350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-08,31,1993.5483870967741,1900.0,1800,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-09,28,1982.142857142857,1900.0,1800,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-10,19,2326.315789473684,2300.0,2200,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-11,24,2795.8333333333335,2850.0,2450,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022-12,21,2407.1428571428573,2400.0,2100,2750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-01,27,2490.185185185185,2525.0,2150,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-02,24,1704.1666666666667,1575.0,1250,2350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-03,22,1382.5,1350.0,1225,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-04,22,1462.9545454545455,1450.0,1225,1620,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-05,21,1624.5238095238096,1650.0,1400,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-06,26,1663.4615384615386,1650.0,1450,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-07,19,2000.0,1950.0,1800,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-08,20,2907.5,3050.0,2250,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-09,18,2936.1111111111113,2875.0,2600,3450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-10,13,3096.153846153846,3000.0,2450,5600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-11,20,4725.0,4850.0,3800,6450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023-12,15,4373.333333333333,4400.0,3900,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-01,24,3113.5416666666665,3100.0,2300,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-02,19,1950.0,1900.0,1700,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-03,21,2278.5714285714284,2250.0,1825,2850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-04,19,2757.8947368421054,2750.0,2500,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-05,25,2598.0,2600.0,2300,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-06,21,2815.4761904761904,2700.0,2325,3550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-07,17,3783.823529411765,3850.0,3300,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-08,24,3702.0833333333335,3675.0,3000,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-09,26,4785.576923076923,4800.0,4500,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-10,21,4488.0952380952385,4600.0,4200,4750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-11,18,4881.944444444444,4862.5,4750,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024-12,23,4565.217391304348,4900.0,3000,5300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-01,15,2656.6666666666665,2800.0,1800,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-02,7,3171.4285714285716,3100.0,3000,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-03,22,2988.6363636363635,3000.0,2800,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-04,28,2503.5714285714284,2500.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-05,23,2345.6521739130435,2200.0,1900,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-06,24,2016.6666666666667,2100.0,1600,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-07,15,2303.3333333333335,2300.0,2100,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-08,17,2126.470588235294,2100.0,1900,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-09,24,1925.0,1900.0,1850,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-10,21,1742.857142857143,1800.0,1500,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025-11,5,1660.0,1600.0,1600,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-02,1,1900.0,1900.0,1900,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-03,3,1466.6666666666667,1500.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-04,18,1252.7777777777778,1225.0,1000,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-05,21,1609.5238095238096,1600.0,1400,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-06,9,1727.7777777777778,1700.0,1500,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-07,1,2900.0,2900.0,2900,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-08,2,2900.0,2900.0,2800,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-09,1,4000.0,4000.0,4000,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-10,1,4300.0,4300.0,4300,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2025-11,20,1875.0,1900.0,1600,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2025-12,20,2092.5,2000.0,1800,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-01,15,2483.3333333333335,2600.0,1600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-02,10,1850.0,1850.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-03,7,1771.4285714285713,1800.0,1500,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-04,3,1502.6666666666667,1600.0,1200,1708,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-05,3,1566.6666666666667,1600.0,1400,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-06,16,2006.25,1900.0,1800,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-07,29,2867.2413793103447,2900.0,2500,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-08,26,3357.6923076923076,2800.0,2500,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-09,27,4248.148148148148,4300.0,3800,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-10,30,4190.0,4000.0,3300,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-11,27,4914.814814814815,4900.0,4500,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026-12,8,4787.5,4750.0,4500,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2012-03,1,750.0,750.0,750,750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-04,13,1157.6923076923076,1250.0,900,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-05,19,1523.6842105263158,1400.0,1350,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-06,14,1857.142857142857,1875.0,1500,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-07,20,2575.0,2650.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-08,13,2353.846153846154,2300.0,2300,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2014-09,18,2191.6666666666665,2200.0,2100,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2021-03,27,2372.222222222222,2400.0,1700,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2021-04,26,1751.923076923077,1750.0,1650,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2021-05,22,2047.7272727272727,2000.0,1900,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2022-03,1,1500.0,1500.0,1500,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2022-04,22,1272.7272727272727,1250.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2022-05,14,1250.0,1225.0,1200,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2022-06,20,1607.5,1700.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2025-04,21,2107.1428571428573,2000.0,1850,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2025-05,24,1766.6666666666667,1900.0,1400,2050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Local,2025-06,6,1400.0,1400.0,1400,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2008-11,20,1522.5,1550.0,1200,1825,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2008-12,7,1642.857142857143,1650.0,1550,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-01,17,1791.1764705882354,1800.0,1750,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-02,7,1185.7142857142858,1150.0,1150,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-03,19,1105.2631578947369,1100.0,850,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-04,20,910.0,875.0,775,1075,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-09,17,1210.2941176470588,1200.0,1150,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-10,16,1962.5,2050.0,1300,2150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-11,19,2131.5789473684213,2150.0,1650,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2009-12,8,2256.25,2250.0,2250,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-02,18,2013.888888888889,2000.0,1800,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-03,26,948.0769230769231,750.0,600,1650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-04,26,732.6923076923077,800.0,600,800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-05,23,845.6521739130435,850.0,800,900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-06,20,929.75,940.0,830,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-07,24,1221.0416666666667,1250.0,1000,1280,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-08,19,1263.157894736842,1250.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-09,18,1697.2222222222222,1650.0,1300,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-10,24,2110.8333333333335,2130.0,2000,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-11,20,2470.0,2700.0,2000,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2010-12,22,3377.2727272727275,3150.0,3000,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-01,20,3885.0,4000.0,3500,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-02,18,2161.1111111111113,2200.0,1800,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-03,17,1391.1764705882354,1200.0,1150,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-04,13,1110.0,1100.0,1050,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-05,23,1163.0434782608695,1150.0,1100,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-06,22,1249.5454545454545,1250.0,1230,1260,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-07,9,1327.7777777777778,1350.0,1300,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2011-08,19,1663.157894736842,1650.0,1600,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2014-03,5,1480.0,1400.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2014-08,1,2500.0,2500.0,2500,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2018-03,17,2029.4117647058824,2200.0,1600,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2018-04,8,1175.0,1200.0,1000,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2019-06,3,1700.0,1700.0,1700,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2019-07,21,1923.8095238095239,1900.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2019-08,22,2368.181818181818,2200.0,2000,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2019-09,17,3582.3529411764707,3200.0,3200,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2019-12,9,9777.777777777777,9200.0,8700,11000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-01,26,5630.7692307692305,5350.0,4300,8200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-02,23,3373.913043478261,3300.0,3100,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-03,1,2500.0,2500.0,2500,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-04,25,1832.0,1800.0,1600,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-05,24,1570.8333333333333,1600.0,1400,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-06,25,1548.0,1500.0,1450,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-07,24,1668.75,1625.0,1450,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-08,21,1716.6666666666667,1700.0,1550,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-09,23,2950.0,2950.0,1850,4250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-10,25,4836.0,4250.0,3900,6900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-11,24,5291.666666666667,5000.0,4600,6400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2020-12,26,3796.153846153846,4050.0,3000,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-01,26,3811.5384615384614,3800.0,3200,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-02,23,4471.739130434783,4200.0,3700,5800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-05,4,2287.5,2300.0,2250,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-06,26,2686.5384615384614,2750.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-07,25,2758.0,2700.0,2600,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-08,26,2678.846153846154,2650.0,2600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-09,25,2524.0,2500.0,2400,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-10,27,3581.4814814814813,3700.0,2700,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-11,26,3480.769230769231,3400.0,3200,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2021-12,27,3305.5555555555557,3300.0,3050,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-01,19,3321.0526315789475,3400.0,3000,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-02,16,3206.25,3250.0,3000,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-03,22,2550.0,2750.0,1450,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-05,10,1265.0,1250.0,1250,1300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-06,4,1425.0,1300.0,1300,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-07,16,1915.625,1900.0,1850,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-08,17,1982.3529411764705,2000.0,1900,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-09,19,2010.5263157894738,2000.0,2000,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-10,14,2464.285714285714,2650.0,1950,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-11,15,2960.0,2900.0,2600,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2022-12,6,2700.0,2700.0,2700,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-03,20,2870.0,2850.0,2600,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-04,6,2950.0,2950.0,2900,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-06,20,1837.5,1800.0,1550,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-07,24,2281.25,2100.0,1900,6200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-08,16,2046.875,2050.0,1900,2150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-09,5,2020.0,2000.0,1900,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-10,2,1775.0,1775.0,1750,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Nasik,2025-11,2,1575.0,1575.0,1550,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2014-10,23,2180.4347826086955,2150.0,1850,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2014-11,23,2301.086956521739,2250.0,2100,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2014-12,20,2322.5,2250.0,2050,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-01,27,2042.5925925925926,2000.0,1800,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-02,24,2192.7083333333335,2200.0,1875,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-03,18,1358.3333333333333,1300.0,1200,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-04,21,1523.8095238095239,1300.0,1200,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-05,14,1792.857142857143,1800.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-06,19,2252.6315789473683,2300.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-07,22,2536.3636363636365,2375.0,2250,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-08,20,4395.0,4000.0,4000,5800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-09,25,5084.0,5100.0,4600,5400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-10,22,4009.090909090909,3700.0,3500,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-11,25,3044.0,3000.0,2700,3700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2015-12,26,2144.230769230769,2200.0,1850,2500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-01,14,1900.0,1850.0,1700,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-02,5,1530.0,1650.0,1300,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-03,16,1062.5,1000.0,900,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-04,7,1028.5714285714287,1000.0,900,1100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-05,13,1007.6923076923077,1000.0,1000,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-06,8,918.75,900.0,900,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-07,20,1175.0,1200.0,900,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-08,13,1350.0,1350.0,1300,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-09,10,1400.0,1400.0,1350,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-10,10,1455.0,1500.0,1350,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-11,10,1675.0,1750.0,1350,1850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2016-12,19,1610.5263157894738,1650.0,1350,1750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-01,20,1385.0,1350.0,1250,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-02,17,1279.4117647058824,1300.0,1200,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-03,18,858.3333333333334,850.0,750,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-04,21,901.1904761904761,950.0,700,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-05,15,1026.6666666666667,1050.0,950,1150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-06,19,1113.157894736842,1100.0,1050,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-07,18,1298.611111111111,1200.0,1150,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-08,23,2745.6521739130435,2850.0,2000,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-09,23,2550.0,2600.0,2300,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-10,24,3333.3333333333335,3375.0,2300,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-11,25,4204.0,4000.0,3600,5250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2017-12,11,5245.454545454545,5300.0,5000,5300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-01,17,4576.470588235294,4600.0,4400,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-02,21,3433.3333333333335,3300.0,2900,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-03,5,2680.0,2400.0,2400,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-04,8,1212.5,1200.0,1100,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-05,20,1420.0,1400.0,1200,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-06,23,1384.7826086956522,1400.0,1200,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-07,21,1966.6666666666667,2000.0,1400,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-08,21,2142.8571428571427,2200.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-09,17,1982.3529411764705,1900.0,1900,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-10,20,2000.0,2000.0,1800,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-11,22,1918.1818181818182,1950.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2018-12,20,1660.0,1600.0,1600,1800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-01,17,1223.5294117647059,1200.0,1000,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-02,22,1245.4545454545455,1200.0,1000,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-03,18,1083.3333333333333,1000.0,900,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-04,20,715.0,700.0,650,800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-05,23,1128.2608695652175,1100.0,1050,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-06,16,1259.375,1200.0,1200,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-09,3,5066.666666666667,5100.0,5000,5100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-10,18,4244.444444444444,4100.0,4000,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2019-11,17,5729.411764705882,5900.0,4100,6300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2022-12,7,2500.0,2500.0,2450,2550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-01,18,2538.8888888888887,2500.0,2200,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-02,23,1993.4782608695652,2000.0,1500,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-03,17,1364.7058823529412,1300.0,1200,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-05,2,1600.0,1600.0,1500,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-06,20,1807.5,1900.0,1350,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-07,21,2309.5238095238096,2300.0,2200,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-08,24,2762.5,2600.0,2200,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-09,23,2630.4347826086955,2500.0,2500,3050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-10,18,3538.8888888888887,3000.0,2500,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-11,23,5050.0,5000.0,4600,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2023-12,21,4152.380952380952,4800.0,2400,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-01,24,2775.0,2700.0,2500,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-02,24,2458.3333333333335,2500.0,2100,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-03,12,2666.6666666666665,2650.0,2400,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-04,17,2576.470588235294,2500.0,2500,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-05,27,2574.074074074074,2500.0,2300,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-06,12,3191.6666666666665,3500.0,2600,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-07,20,3730.0,3750.0,3600,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-08,10,3860.0,3700.0,3700,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-09,28,4578.571428571428,4650.0,4000,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-10,26,4765.384615384615,4800.0,4600,4900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-11,24,4979.166666666667,4800.0,4300,5800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2024-12,29,3634.4827586206898,3800.0,2500,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2025-01,12,2687.5,2750.0,2400,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2025-02,1,2800.0,2800.0,2800,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia,Other,2025-03,4,2606.25,2600.0,2600,2625,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Local,2025-11,6,1448.3333333333333,1450.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Local,2026-04,13,1392.3076923076924,1400.0,1250,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Local,2026-05,13,1903.8461538461538,2100.0,1300,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Local,2026-06,5,1580.0,1600.0,1550,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2025-11,5,1490.0,1500.0,1450,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2025-12,15,1704.0,1550.0,1450,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-01,9,2138.8888888888887,2200.0,1900,2350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-02,10,1655.0,1600.0,1500,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-06,14,1896.4285714285713,1900.0,1650,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-07,24,2725.0,2750.0,2550,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-08,24,3100.0,2850.0,2600,4500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-09,22,4479.545454545455,4475.0,4200,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-10,23,4071.7391304347825,4050.0,3900,4350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-11,11,4163.636363636364,4100.0,3600,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026-12,5,4540.0,4600.0,4400,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2014-10,7,2235.714285714286,2150.0,2150,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2014-11,17,2347.0588235294117,2450.0,2150,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2014-12,16,2409.375,2250.0,2150,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-01,21,2235.714285714286,2150.0,1950,2750,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-02,12,2054.1666666666665,1950.0,1550,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-03,11,1513.6363636363637,1450.0,1150,2150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-04,10,1550.0,1350.0,1350,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-05,1,1350.0,1350.0,1350,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-06,6,2133.3333333333335,2150.0,1950,2350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-07,7,2521.4285714285716,2450.0,2450,2650,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-08,22,4272.727272727273,3950.0,3250,5950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-09,18,5263.888888888889,5250.0,4950,5450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-10,7,4807.142857142857,4950.0,4450,4950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-11,17,3247.0588235294117,3150.0,2750,3950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2015-12,12,2441.6666666666665,2750.0,1950,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-01,12,1816.6666666666667,1950.0,1450,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-02,10,1800.0,1950.0,1550,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-03,16,1731.25,1350.0,950,2950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-04,6,950.0,950.0,950,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-05,9,1116.6666666666667,1150.0,1050,1150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-06,9,1172.2222222222222,1150.0,1150,1350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-07,14,1877.857142857143,1400.0,1350,8000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-08,14,1500.0,1500.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-09,14,1600.0,1500.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-10,5,1300.0,1300.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-11,13,1400.0,1400.0,1200,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2016-12,9,1511.111111111111,1500.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-01,24,1462.5,1400.0,1300,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-02,20,1230.0,1200.0,1100,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-04,23,743.4782608695652,650.0,600,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-05,30,943.6666666666666,950.0,800,1050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-06,30,1108.3333333333333,1100.0,950,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-07,31,1220.967741935484,1200.0,1100,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-08,31,2666.1290322580644,2750.0,1700,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-09,30,2241.6666666666665,2300.0,1900,2450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-10,31,2774.1935483870966,2800.0,2200,3500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-11,26,3846.153846153846,3875.0,3600,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2017-12,28,3921.4285714285716,3850.0,3650,4700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-01,21,3750.0,3850.0,3200,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-02,21,2869.0476190476193,3000.0,2000,3350,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-03,25,988.0,850.0,700,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-04,24,837.5,850.0,750,950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-05,27,1037.037037037037,1000.0,900,1250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-06,7,1114.2857142857142,1100.0,1100,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-07,27,1894.4444444444443,1900.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-08,25,1912.0,1900.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-09,24,1818.75,1825.0,1600,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-10,27,1937.037037037037,1800.0,1600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-11,25,1910.0,1950.0,1600,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2018-12,26,1507.6923076923076,1500.0,1400,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-01,27,1388.888888888889,1400.0,1200,1550,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-02,26,1180.7692307692307,1200.0,1100,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-03,25,1010.8,1100.0,700,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-04,23,657.3913043478261,650.0,550,850,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-05,30,1194.6666666666667,1180.0,900,1450,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-06,26,1492.3076923076924,1400.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-07,25,2116.0,2200.0,2000,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-08,24,2537.5,2275.0,2200,3250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-09,25,4034.0,3600.0,3250,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-10,24,4154.166666666667,4100.0,4100,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2019-11,18,5761.111111111111,6000.0,4200,6500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-01,31,5425.806451612903,5100.0,3900,8100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-02,28,3175.0,3050.0,2800,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-03,21,2300.0,2500.0,1500,3000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-05,4,1450.0,1450.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-06,30,1660.0,1500.0,1500,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-07,28,1739.2857142857142,1800.0,1600,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-08,19,1789.4736842105262,1800.0,1600,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-09,21,3190.4761904761904,3000.0,2500,4400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-10,28,5739.285714285715,5250.0,4200,8200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-11,30,5403.333333333333,5200.0,4500,7000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2020-12,31,3906.451612903226,4200.0,3000,4600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-01,30,3900.0,3900.0,3300,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-02,28,4607.142857142857,4400.0,3800,6000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-03,26,2438.4615384615386,2400.0,1800,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-04,24,1841.6666666666667,1800.0,1700,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-05,24,2091.6666666666665,2100.0,2000,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-06,27,2809.259259259259,2800.0,2300,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-07,25,2754.0,2700.0,2600,3050,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-08,30,2680.0,2700.0,2600,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-09,20,2635.0,2550.0,2400,4200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-10,24,3691.6666666666665,3800.0,3000,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-11,24,3654.1666666666665,3600.0,3300,4000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2021-12,25,3468.0,3500.0,3100,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-01,19,3331.5789473684213,3300.0,3000,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-02,9,3300.0,3200.0,3100,3700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-03,10,2430.0,2200.0,1900,3200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-04,7,1271.4285714285713,1200.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-05,10,1260.0,1250.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-06,15,1750.0,1800.0,1400,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-07,15,1986.6666666666667,2000.0,1800,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-08,11,1972.7272727272727,2000.0,1900,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-09,17,2000.0,2000.0,2000,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-10,21,2485.714285714286,2700.0,1900,2900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-11,17,2964.705882352941,2900.0,2600,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2022-12,22,2645.4545454545455,2700.0,2500,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-01,28,2475.0,2400.0,2300,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-02,22,1954.5454545454545,2050.0,1400,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-03,24,1229.1666666666667,1200.0,1200,1400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-04,24,1200.0,1200.0,1200,1200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-05,28,1535.7142857142858,1700.0,1200,1700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-06,26,1911.5384615384614,2000.0,1700,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-07,22,2286.3636363636365,2300.0,2000,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-08,28,2985.714285714286,3200.0,2200,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-09,19,3005.2631578947367,3000.0,2900,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-10,24,3650.0,3250.0,3200,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-11,22,5281.818181818182,5200.0,4900,5500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2023-12,21,4000.0,4500.0,2500,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-01,27,2733.3333333333335,2700.0,2200,3400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-02,21,2290.4761904761904,2200.0,2000,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-03,20,2425.0,2500.0,2000,2600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-04,25,1560.0,1400.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-05,26,2119.230769230769,2050.0,1500,2700,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-06,13,3323.076923076923,3500.0,2700,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-07,24,3850.0,3800.0,3700,4100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-08,29,4127.586206896552,4000.0,3800,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-09,30,4446.666666666667,4450.0,4000,4800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-10,28,4857.142857142857,4800.0,4800,5000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-11,23,4891.304347826087,5000.0,4300,5200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2024-12,19,3726.315789473684,4000.0,2800,4300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-01,29,3244.8275862068967,3300.0,2900,3800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-02,5,3360.0,3250.0,3250,3600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-03,20,3112.5,3200.0,2900,3300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-04,26,2717.3076923076924,2850.0,2200,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-05,23,1859.1304347826087,1800.0,1450,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-06,18,1750.5555555555557,1600.0,1440,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-07,16,2118.75,2100.0,2000,2200,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-08,12,2162.5,2200.0,2000,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-09,8,1943.75,1900.0,1800,2100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-10,4,1775.0,1725.0,1700,1950,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat,Other,2025-11,2,1565.0,1565.0,1530,1600,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2025-11,7,1457.142857142857,1450.0,1400,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2025-12,7,1644.2857142857142,1500.0,1400,2000,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-01,12,2070.8333333333335,2075.0,1900,2250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-02,6,1741.6666666666667,1800.0,1500,1900,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-04,15,1356.6666666666667,1350.0,1250,1500,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-05,12,1850.0,2000.0,1300,2300,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-06,21,1786.6666666666667,1850.0,1550,2400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-07,22,2672.7272727272725,2700.0,2350,2800,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-08,6,2966.6666666666665,3000.0,2800,3100,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-09,27,4627.777777777777,4400.0,4200,5400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-10,18,4127.777777777777,4150.0,4000,4250,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-11,22,5102.272727272727,5100.0,4800,5400,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026-12,5,5090.0,5100.0,5000,5150,"calendar month; missing dates are absent, not filled",historical_observations.csv,2026-12-11

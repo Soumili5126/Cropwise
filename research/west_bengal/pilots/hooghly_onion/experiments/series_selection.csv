@@ -1,0 +1,21 @@
+horizon_days,market_exact,variety_exact,first_observation_date,last_observation_date,conflict_free_observations,days_since_last_observation,largest_reporting_gap_days,median_reporting_interval_days,exact_target_date_pairs,training_rows_after_embargo,validation_rows_after_embargo,test_rows_after_embargo,qualification_eligible,selected_for_experiment,eligibility_and_selection_reasons,split_embargo_valid
+1,Champadanga,Nasik,2021-09-01,2025-11-05,1361,401,17,1.0,1247,871,186,188,True,False,excluded from experiment: stale latest observation (401 days; maximum 30),True
+1,Champadanga APMC,Nasik,2025-11-01,2026-12-09,300,2,40,1.0,243,169,35,37,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True
+1,Kalipur,Nasik,2021-09-01,2025-11-05,1332,401,17,1.0,1192,833,178,179,True,False,excluded from experiment: stale latest observation (401 days; maximum 30),True
+1,Kalipur APMC,Nasik,2025-11-01,2026-09-20,278,82,4,1.0,248,172,36,38,True,False,excluded from experiment: stale latest observation (82 days; maximum 30),True
+1,Pandua,Nasik,2021-11-16,2025-03-20,926,631,72,1.0,782,546,116,118,True,False,excluded from experiment: stale latest observation (631 days; maximum 30); largest reporting gap 72 days exceeds 60,True
+1,Pandua APMC,Dry F.A.Q.,2025-11-01,2026-12-10,346,1,4,1.0,300,209,45,45,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True
+1,Sheoraphuly,Local,2007-02-22,2025-06-19,1108,540,1712,1.0,987,689,147,149,True,False,excluded from experiment: stale latest observation (540 days; maximum 30); largest reporting gap 1712 days exceeds 60,True
+1,Sheoraphuly,Nasik,2007-01-09,2025-11-05,2812,401,1040,1.0,2417,1690,362,363,True,False,excluded from experiment: stale latest observation (401 days; maximum 30); largest reporting gap 1040 days exceeds 60,True
+1,Sheoraphuly,Other,2007-05-12,2019-07-06,1426,2715,1353,1.0,1244,869,186,187,True,False,excluded from experiment: stale latest observation (2715 days; maximum 30); largest reporting gap 1353 days exceeds 60,True
+1,Sheoraphuly APMC,Nasik,2025-11-01,2026-12-08,305,3,43,1.0,262,182,38,40,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True
+7,Champadanga,Nasik,2021-09-01,2025-11-05,1361,401,17,1.0,1234,856,180,186,True,False,excluded from experiment: stale latest observation (401 days; maximum 30),True
+7,Champadanga APMC,Nasik,2025-11-01,2026-12-09,300,2,40,1.0,236,162,30,36,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True
+7,Kalipur,Nasik,2021-09-01,2025-11-05,1332,401,17,1.0,1183,821,173,178,True,False,excluded from experiment: stale latest observation (401 days; maximum 30),True
+7,Kalipur APMC,Nasik,2025-11-01,2026-09-20,278,82,4,1.0,237,158,32,36,True,False,excluded from experiment: stale latest observation (82 days; maximum 30),True
+7,Pandua,Nasik,2021-11-16,2025-03-20,926,631,72,1.0,765,531,109,115,True,False,excluded from experiment: stale latest observation (631 days; maximum 30); largest reporting gap 72 days exceeds 60,True
+7,Pandua APMC,Dry F.A.Q.,2025-11-01,2026-12-10,346,1,4,1.0,292,200,41,44,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True
+7,Sheoraphuly,Local,2007-02-22,2025-06-19,1108,540,1712,1.0,860,597,122,129,True,False,excluded from experiment: stale latest observation (540 days; maximum 30); largest reporting gap 1712 days exceeds 60,True
+7,Sheoraphuly,Nasik,2007-01-09,2025-11-05,2812,401,1040,1.0,2284,1593,336,343,True,False,excluded from experiment: stale latest observation (401 days; maximum 30); largest reporting gap 1040 days exceeds 60,True
+7,Sheoraphuly,Other,2007-05-12,2019-07-06,1426,2715,1353,1.0,1181,819,170,178,True,False,excluded from experiment: stale latest observation (2715 days; maximum 30); largest reporting gap 1353 days exceeds 60,True
+7,Sheoraphuly APMC,Nasik,2025-11-01,2026-12-08,305,3,43,1.0,249,171,31,38,True,True,"selected: passed qualification, freshness, gap, and test-count criteria",True

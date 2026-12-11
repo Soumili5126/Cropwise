@@ -1,0 +1,315 @@
+{
+  "provider": "CEDA Agri Market Data API",
+  "underlying_source": "AGMARKNET / Directorate of Marketing and Inspection, Ministry of Agriculture and Farmers Welfare",
+  "api_url": "https://agmarknet.ceda.ashoka.edu.in/api/quantities",
+  "terms_url": "https://ceda.ashoka.edu.in/api-terms-conditions/",
+  "citation": "CEDA Agri Market Data (CEDA-AMD), Centre for Economic Data & Analysis, Ashoka University, https://ceda.ashoka.edu.in/agmarknet",
+  "query": {
+    "state_id": 19,
+    "district_id": 336,
+    "commodity_id": 23,
+    "calculation_type": "d",
+    "chart_type": "datadownload"
+  },
+  "years": [
+    2022,
+    2024,
+    2025
+  ],
+  "snapshot_count": 36,
+  "source_rows": 4810,
+  "normalized_rows": 4810,
+  "missing_rows_mean_no_record_not_zero": true,
+  "variety_dimension_available": false,
+  "pages": [
+    {
+      "start_date": "2022-01-01",
+      "end_date": "2022-01-31",
+      "record_count": 160,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-01-01_2022-01-31.json",
+      "sha256": "674a317a07f4df164adf261fcc72d7fe0b5b1b6593dc5ef00cb514dd0d098a75",
+      "collected_at_utc": "2026-12-11T06:03:02.136414+00:00"
+    },
+    {
+      "start_date": "2022-02-01",
+      "end_date": "2022-02-28",
+      "record_count": 136,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-02-01_2022-02-28.json",
+      "sha256": "904f6bad5d9e1269cf77e5de3694f8e894de5e1d6633bb7dc91647c3e639c79f",
+      "collected_at_utc": "2026-12-11T06:03:02.763544+00:00"
+    },
+    {
+      "start_date": "2022-03-01",
+      "end_date": "2022-03-31",
+      "record_count": 137,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-03-01_2022-03-31.json",
+      "sha256": "2ab2fb03a0fd5b8dd9f7e45908a44a945191102594c4e67666a1d59055ea53d2",
+      "collected_at_utc": "2026-12-11T06:03:03.389295+00:00"
+    },
+    {
+      "start_date": "2022-04-01",
+      "end_date": "2022-04-30",
+      "record_count": 134,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-04-01_2022-04-30.json",
+      "sha256": "38839c321e60e7a607115c70b4a429126c7417d885f1bcb625b6cdf123984922",
+      "collected_at_utc": "2026-12-11T06:03:04.000345+00:00"
+    },
+    {
+      "start_date": "2022-05-01",
+      "end_date": "2022-05-31",
+      "record_count": 155,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-05-01_2022-05-31.json",
+      "sha256": "4a35229c75646082b0e6dc540c03bcaeb8926d77190ba57091ddb45d7561cb34",
+      "collected_at_utc": "2026-12-11T06:03:04.612326+00:00"
+    },
+    {
+      "start_date": "2022-06-01",
+      "end_date": "2022-06-30",
+      "record_count": 157,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-06-01_2022-06-30.json",
+      "sha256": "01a66834c98ed8f7dd9729946647485990e50c9f327516fe532cea8d037a06dd",
+      "collected_at_utc": "2026-12-11T06:03:05.236173+00:00"
+    },
+    {
+      "start_date": "2022-07-01",
+      "end_date": "2022-07-31",
+      "record_count": 160,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-07-01_2022-07-31.json",
+      "sha256": "a253a8199b6d502092a79ecf8bb8151c164fe28796fe5c4909791fda0ddbff25",
+      "collected_at_utc": "2026-12-11T06:03:05.848692+00:00"
+    },
+    {
+      "start_date": "2022-08-01",
+      "end_date": "2022-08-31",
+      "record_count": 155,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-08-01_2022-08-31.json",
+      "sha256": "1df0269e2b7db1486afee399f6ea95e7a1476088bc3e7425553a361a578a8883",
+      "collected_at_utc": "2026-12-11T06:03:06.463069+00:00"
+    },
+    {
+      "start_date": "2022-09-01",
+      "end_date": "2022-09-30",
+      "record_count": 151,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-09-01_2022-09-30.json",
+      "sha256": "ace60984ce4669a1abf9c9c5b0fc2cdadfec95793ca2f02832c593a61c17f2d5",
+      "collected_at_utc": "2026-12-11T06:03:07.078201+00:00"
+    },
+    {
+      "start_date": "2022-10-01",
+      "end_date": "2022-10-31",
+      "record_count": 148,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-10-01_2022-10-31.json",
+      "sha256": "c7d7e9b1eada86fb3965820f63f8e1cdd24644d29c805e052417f98c6346be95",
+      "collected_at_utc": "2026-12-11T06:03:07.688530+00:00"
+    },
+    {
+      "start_date": "2022-11-01",
+      "end_date": "2022-11-30",
+      "record_count": 153,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-11-01_2022-11-30.json",
+      "sha256": "715a2e65c5508dbcc36bfd3973b9d5615272deda5d38493ae764ccbdc1ad7d58",
+      "collected_at_utc": "2026-12-11T06:03:08.305510+00:00"
+    },
+    {
+      "start_date": "2022-12-01",
+      "end_date": "2022-12-31",
+      "record_count": 158,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2022-12-01_2022-12-31.json",
+      "sha256": "c8729cbd44bdd677f0edfff794eb395b4fc5322efeca1655ab9eae596e40fc3d",
+      "collected_at_utc": "2026-12-11T06:03:08.918922+00:00"
+    },
+    {
+      "start_date": "2024-01-01",
+      "end_date": "2024-01-31",
+      "record_count": 164,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-01-01_2024-01-31.json",
+      "sha256": "c4a26f9a79bd2318ec4bed739014780c5a9e75bb47b3c2622f66241854c6962f",
+      "collected_at_utc": "2026-12-11T06:03:09.530932+00:00"
+    },
+    {
+      "start_date": "2024-02-01",
+      "end_date": "2024-02-29",
+      "record_count": 144,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-02-01_2024-02-29.json",
+      "sha256": "243e6e19b03162bd3fdfb6627f8d3e398bf9af2228447fa7a8e61b8f3e607728",
+      "collected_at_utc": "2026-12-11T06:03:10.148183+00:00"
+    },
+    {
+      "start_date": "2024-03-01",
+      "end_date": "2024-03-31",
+      "record_count": 137,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-03-01_2024-03-31.json",
+      "sha256": "f835fb66d27fe6e88365fcfe1ce0dcaf9acab91fb980186ceaba9389e8dad2b2",
+      "collected_at_utc": "2026-12-11T06:03:10.758261+00:00"
+    },
+    {
+      "start_date": "2024-04-01",
+      "end_date": "2024-04-30",
+      "record_count": 125,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-04-01_2024-04-30.json",
+      "sha256": "43b2ba5c96a6305e3d48c76e964b0fa70287760f947ccd71424a481cb8ac8d19",
+      "collected_at_utc": "2026-12-11T06:03:11.368398+00:00"
+    },
+    {
+      "start_date": "2024-05-01",
+      "end_date": "2024-05-31",
+      "record_count": 157,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-05-01_2024-05-31.json",
+      "sha256": "eb5d753835959fb2c624e05eca9474e36827f7bae65812e7d22bedd245fde72c",
+      "collected_at_utc": "2026-12-11T06:03:11.989926+00:00"
+    },
+    {
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "record_count": 0,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-06-01_2024-06-30.json",
+      "sha256": "0345797eb7c9a8572a37748670cd59d03232674f0df8b9bdb5ae61d77a1c07eb",
+      "collected_at_utc": "2026-12-11T06:03:12.558043+00:00"
+    },
+    {
+      "start_date": "2024-07-01",
+      "end_date": "2024-07-31",
+      "record_count": 0,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-07-01_2024-07-31.json",
+      "sha256": "0345797eb7c9a8572a37748670cd59d03232674f0df8b9bdb5ae61d77a1c07eb",
+      "collected_at_utc": "2026-12-11T06:03:13.125838+00:00"
+    },
+    {
+      "start_date": "2024-08-01",
+      "end_date": "2024-08-31",
+      "record_count": 125,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-08-01_2024-08-31.json",
+      "sha256": "6cffb0837f9f725487d81b3e363c0f04e5f28c70e1112e9fe4902e7942551cb4",
+      "collected_at_utc": "2026-12-11T06:03:13.735758+00:00"
+    },
+    {
+      "start_date": "2024-09-01",
+      "end_date": "2024-09-30",
+      "record_count": 159,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-09-01_2024-09-30.json",
+      "sha256": "e704c0a42387731146b0d7cbc6e8b2edd96d967c3ce339e6e2ded8903d233d89",
+      "collected_at_utc": "2026-12-11T06:03:14.348580+00:00"
+    },
+    {
+      "start_date": "2024-10-01",
+      "end_date": "2024-10-31",
+      "record_count": 161,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-10-01_2024-10-31.json",
+      "sha256": "56ec5c0c706b953aac5be292dfbfc3a4f1340dd8c7e34e4de3ac0eb32c98c757",
+      "collected_at_utc": "2026-12-11T06:03:14.959785+00:00"
+    },
+    {
+      "start_date": "2024-11-01",
+      "end_date": "2024-11-30",
+      "record_count": 156,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-11-01_2024-11-30.json",
+      "sha256": "f187459008747ae48f87da004034f210d08de34cfc26d042a627d75f515cf278",
+      "collected_at_utc": "2026-12-11T06:03:15.670685+00:00"
+    },
+    {
+      "start_date": "2024-12-01",
+      "end_date": "2024-12-31",
+      "record_count": 159,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2024-12-01_2024-12-31.json",
+      "sha256": "bef56a4823c1fbdf0800e81561955112ffb75dd9ac90c726ccdffccfdb38e52f",
+      "collected_at_utc": "2026-12-11T06:03:16.282598+00:00"
+    },
+    {
+      "start_date": "2025-01-01",
+      "end_date": "2025-01-31",
+      "record_count": 175,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-01-01_2025-01-31.json",
+      "sha256": "0bfbc1143cd6b011b41337bc2b87f9332dadafb6603de3cff049fec0cac99607",
+      "collected_at_utc": "2026-12-11T06:03:16.900848+00:00"
+    },
+    {
+      "start_date": "2025-02-01",
+      "end_date": "2025-02-28",
+      "record_count": 115,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-02-01_2025-02-28.json",
+      "sha256": "69eb7615f0c5a33e83d25ac102dff4ec4a017353d8d04b644293ee2ee46b8591",
+      "collected_at_utc": "2026-12-11T06:03:17.511146+00:00"
+    },
+    {
+      "start_date": "2025-03-01",
+      "end_date": "2025-03-31",
+      "record_count": 170,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-03-01_2025-03-31.json",
+      "sha256": "5846b4c5ae109fc6451ced4710670a20096b02252c52fb30c49dc87a65790c92",
+      "collected_at_utc": "2026-12-11T06:03:18.132513+00:00"
+    },
+    {
+      "start_date": "2025-04-01",
+      "end_date": "2025-04-30",
+      "record_count": 175,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-04-01_2025-04-30.json",
+      "sha256": "6ef33d43fb222691f4d89e42a58629eba36d8ba61a15a46b7bdbf418aeda3e52",
+      "collected_at_utc": "2026-12-11T06:03:18.745113+00:00"
+    },
+    {
+      "start_date": "2025-05-01",
+      "end_date": "2025-05-31",
+      "record_count": 168,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-05-01_2025-05-31.json",
+      "sha256": "f82e5446674ba3e84e2376b2a32e543b79ee140bd05029453b8d440540c96270",
+      "collected_at_utc": "2026-12-11T06:03:19.354999+00:00"
+    },
+    {
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-30",
+      "record_count": 162,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-06-01_2025-06-30.json",
+      "sha256": "1e11dac0dbc55c6a9abe2a31c7934cd853fbb5ac113ee76f77472d163bac5fc1",
+      "collected_at_utc": "2026-12-11T06:03:19.970129+00:00"
+    },
+    {
+      "start_date": "2025-07-01",
+      "end_date": "2025-07-31",
+      "record_count": 174,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-07-01_2025-07-31.json",
+      "sha256": "078ca432f646079d86d2941c88029e35c484423d01fdfa3fc8d0da66edb7bcdd",
+      "collected_at_utc": "2026-12-11T06:03:20.582509+00:00"
+    },
+    {
+      "start_date": "2025-08-01",
+      "end_date": "2025-08-31",
+      "record_count": 152,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-08-01_2025-08-31.json",
+      "sha256": "2f4458e3ed9a95e3ab70413781f0d33ef45eddbda10f0416e6b0a8f8fccf6640",
+      "collected_at_utc": "2026-12-11T06:03:21.202724+00:00"
+    },
+    {
+      "start_date": "2025-09-01",
+      "end_date": "2025-09-30",
+      "record_count": 138,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-09-01_2025-09-30.json",
+      "sha256": "f900f1d3c01f983bd79e237708d37b8db1e6dcb26bb1403c55e11bc539d10e71",
+      "collected_at_utc": "2026-12-11T06:03:21.820517+00:00"
+    },
+    {
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-31",
+      "record_count": 90,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-10-01_2025-10-31.json",
+      "sha256": "799a9f4d5a1c14c004e4b01b2be355ea626c6c54a9d18f0b664ff4748e746779",
+      "collected_at_utc": "2026-12-11T06:03:22.435737+00:00"
+    },
+    {
+      "start_date": "2025-11-01",
+      "end_date": "2025-11-30",
+      "record_count": 0,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-11-01_2025-11-30.json",
+      "sha256": "0345797eb7c9a8572a37748670cd59d03232674f0df8b9bdb5ae61d77a1c07eb",
+      "collected_at_utc": "2026-12-11T06:03:23.005435+00:00"
+    },
+    {
+      "start_date": "2025-12-01",
+      "end_date": "2025-12-31",
+      "record_count": 0,
+      "raw_file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/supply_arrivals/raw/pages/2025-12-01_2025-12-31.json",
+      "sha256": "0345797eb7c9a8572a37748670cd59d03232674f0df8b9bdb5ae61d77a1c07eb",
+      "collected_at_utc": "2026-12-11T06:03:23.573111+00:00"
+    }
+  ],
+  "generated_at_utc": "2026-12-11T06:03:26.067986+00:00"
+}

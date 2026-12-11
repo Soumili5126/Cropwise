@@ -1,0 +1,61 @@
+{
+  "analysis_date": "2026-12-11",
+  "crop": "Onion",
+  "district": "Hooghly",
+  "eligible_series_windows": 36,
+  "fixed_series_from_phase_4_9": [
+    {
+      "market": "Champadanga APMC",
+      "variety": "Nasik"
+    },
+    {
+      "market": "Pandua APMC",
+      "variety": "Dry F.A.Q."
+    },
+    {
+      "market": "Sheoraphuly APMC",
+      "variety": "Nasik"
+    }
+  ],
+  "forecast_counts_by_horizon": {
+    "1": 637,
+    "7": 626
+  },
+  "horizons_days": [
+    1,
+    7
+  ],
+  "ineligible_series_windows": 0,
+  "ineligible_window_reasons": [],
+  "limitations": [
+    "Rolling windows overlap in their expanding training histories; only test windows are non-overlapping.",
+    "Prices are evaluated only when exact calendar-day target observations exist; missing dates are not filled.",
+    "The selected series have roughly one year of recent data and do not span many seasonal cycles.",
+    "MAPE may be unstable near zero; error breakdowns are descriptive and not causal."
+  ],
+  "methods": [
+    "persistence",
+    "training_median"
+  ],
+  "persistence_win_rates_by_horizon": [
+    {
+      "horizon_days": 1,
+      "mean_window_mae_win_rate": 1.0,
+      "mean_window_mape_win_rate": 1.0,
+      "mean_window_rmse_win_rate": 1.0,
+      "series_count": 3
+    },
+    {
+      "horizon_days": 7,
+      "mean_window_mae_win_rate": 0.888888888888889,
+      "mean_window_mape_win_rate": 0.888888888888889,
+      "mean_window_rmse_win_rate": 0.888888888888889,
+      "series_count": 3
+    }
+  ],
+  "production_integration": false,
+  "training_policy": "expanding exact-target training pairs; per-origin train target must be earlier than origin minus forecast horizon",
+  "weather_or_arrivals_used": false,
+  "window_count": 6,
+  "window_policy": "non-overlapping fixed 60-calendar-day target windows beginning 2026-01-01; final window truncated at latest input date"
+}

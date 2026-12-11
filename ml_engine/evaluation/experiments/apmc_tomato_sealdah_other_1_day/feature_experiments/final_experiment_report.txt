@@ -1,0 +1,45 @@
+ISOLATED TOMATO APMC FEATURE EXPERIMENTS — RESEARCH ONLY
+
+Series: Tomato / Sealdah Koley Market APMC / Other / 1-day.
+Final original test period was not evaluated or used for feature selection.
+Candidate variants were evaluated on the original chronological validation partition and three expanding windows before that validation period.
+Validation rows: 33; walk-forward windows: 1=24 rows (2026-03-01 to 2026-03-26), 2=23 rows (2026-03-27 to 2026-05-25), 3=24 rows (2026-05-26 to 2026-08-12)
+Fixed XGBoost params reused from parent experiment: {"eval_metric": "rmse", "learning_rate": 0.05, "max_depth": 3, "n_estimators": 100, "n_jobs": 1, "objective": "reg:squarederror", "random_state": 42, "tree_method": "hist"}.
+Hyperparameters were not tuned in these windows. Because the parent parameters were selected later on validation, pre-validation fold scores are diagnostic rather than fully nested estimates.
+
+AGGREGATE PRE-VALIDATION WALK-FORWARD COMPARISON
+Feature set | XGB MAE | baseline MAE | XGB RMSE | baseline RMSE | XGB MAPE | baseline MAPE | mean signed error | XGB MAE windows won
+original_features | 286.53 | 142.25 | 401.31 | 293.83 | 12.347% | 4.962% | ₹71.35 | 0/3
+recent_price_change | 280.33 | 142.25 | 395.65 | 293.83 | 12.075% | 4.962% | ₹62.93 | 0/3
+short_term_rolling_averages | 275.44 | 142.25 | 380.57 | 293.83 | 11.994% | 4.962% | ₹60.24 | 0/3
+recent_momentum | 282.12 | 142.25 | 386.55 | 293.83 | 12.133% | 4.962% | ₹51.79 | 0/3
+recent_volatility | 286.02 | 142.25 | 402.89 | 293.83 | 12.236% | 4.962% | ₹70.31 | 0/3
+price_plateau | 273.11 | 142.25 | 383.43 | 293.83 | 11.748% | 4.962% | ₹51.75 | 0/3
+observation_gap | 281.77 | 142.25 | 396.05 | 293.83 | 12.077% | 4.962% | ₹63.45 | 0/3
+controlled_price_dynamics | 274.16 | 142.25 | 383.71 | 293.83 | 11.743% | 4.962% | ₹49.10 | 0/3
+controlled_smoothing_volatility | 280.42 | 142.25 | 388.68 | 293.83 | 12.141% | 4.962% | ₹65.28 | 0/3
+controlled_plateau_dynamics | 272.20 | 142.25 | 384.41 | 293.83 | 11.701% | 4.962% | ₹53.25 | 0/3
+all_candidate_features | 266.98 | 142.25 | 372.19 | 293.83 | 11.506% | 4.962% | ₹45.36 | 0/3
+
+VALIDATION COMPARISON
+Validation metrics are listed in feature_experiment_comparison.csv for each feature set, paired with the same persistence rows.
+On walk-forward pooled MAE, best measured feature set was all_candidate_features at ₹266.98; original-feature XGBoost was ₹286.53; persistence was ₹142.25.
+The ranked result is descriptive only. It is not a model promotion decision and the prior test period was not consulted.
+
+PRICE CHANGE AND PLATEAU SUBSETS
+Pooled pre-validation walk-forward: sudden-change rows=10; persistence MAE ₹340.00, original-feature XGBoost MAE ₹644.38, all-candidate XGBoost MAE ₹622.85.
+Repeated-price rows=46; persistence MAE ₹32.61, original-feature XGBoost MAE ₹211.64, all-candidate XGBoost MAE ₹197.11.
+The combined candidates lower XGBoost subset MAE somewhat versus original features, but both subsets remain far worse than persistence.
+For each validation/window and feature set, comparison CSV reports MAE for targets with absolute current-to-next-day change >= ₹300 and for rows with a repeated-price streak >=2.
+These subsets may be small; inspect their observation counts before interpreting error differences.
+
+FEATURE AVAILABILITY / SAFETY
+See feature_availability_report.txt for formulas, missing-value counts, existing feature coverage, and causality notes.
+Recent change/momentum/plateau features use the known current observation plus past observations. Rolling means and volatility exclude current and use prior observations only. Calendar gap uses the current date and prior available observation date.
+
+LIMITATIONS AND INTERPRETATION
+- Existing hyperparameters were selected on the parent validation partition and are held fixed; pre-validation walk-forward scores are diagnostic and not a fully nested hyperparameter evaluation.
+- The original final test period was excluded entirely from feature comparison and candidate selection.
+- This one-market, approximately one-year dataset is too short to establish reliable seasonal improvement.
+- Performance improvements on validation or pre-validation walk-forward folds do not establish generalization to future seasons.
+- No candidate was chosen using the final original test results; no candidate feature was added to production feature engineering.

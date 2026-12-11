@@ -1,0 +1,37 @@
+{
+  "common_cutoff": "2025-11-05",
+  "complex_models_used": false,
+  "conflict_policy": "exclude all declared or locally detected conflicting date/market/variety records",
+  "crop": "Onion",
+  "districts": [
+    "Nadia",
+    "Hooghly"
+  ],
+  "embargo_policy": "training target date < evaluation origin date minus horizon days",
+  "harmonization_note": "Re-evaluates both source datasets on six common calendar windows. Nadia Phase 4.3 used a 70/15/15 split with three expanding windows; Hooghly Phase 4.10 used six windows in 2026. Neither existing metric output is reused.",
+  "horizons_days": [
+    1,
+    7
+  ],
+  "persistence": "modal price observed on the exact test origin date",
+  "selection_criteria": {
+    "max_freshness_days": 30,
+    "max_reporting_interval_days": 60,
+    "min_conflict_free_observations": 100,
+    "min_exact_test_pairs_each_window": 10,
+    "min_training_pairs_each_origin": 50
+  },
+  "selection_uses_test_scores": false,
+  "series_key": [
+    "district",
+    "exact market label",
+    "exact variety label"
+  ],
+  "target_policy": "exact observed target at origin plus calendar horizon; no forward/zero fill",
+  "training_median": "median of embargo-safe training-pair origin prices, recalculated at every origin",
+  "weather_or_arrivals_used": false,
+  "windows": {
+    "count": 6,
+    "days": 60
+  }
+}

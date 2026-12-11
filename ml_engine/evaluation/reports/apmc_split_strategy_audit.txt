@@ -1,0 +1,103 @@
+APMC PER-SERIES CHRONOLOGICAL SPLIT STRATEGY AUDIT
+
+No models were trained. Per-series splits use 70% / 15% / 15% of unique target-eligible dates.
+Rows are split chronologically; train and validation rows whose target date reaches the next partition are purged.
+Minimums from train_models.py: train=30, validation=30, test=30 rows.
+Every exact Crop / Market / Variety series is assessed independently; APMC labels are unchanged.
+
+RESULTS
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 1-day
+  Raw observations/dates: 206 / 206; coverage 2025-11-01 to 2026-11-25
+  Exact targets: 125; target-missing rows: 81
+  Per-series split after embargo: train=86, validation=19, test=19 (purged train=1, validation=0)
+  Dates: train 2025-11-03–2026-09-03; validation 2026-09-08–2026-10-13; test 2026-10-16–2026-11-19
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=125.
+  Assessment: Insufficient under configured minimums: validation 19<30, test 19<30.
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 7-day
+  Raw observations/dates: 206 / 206; coverage 2025-11-01 to 2026-11-25
+  Exact targets: 138; target-missing rows: 68
+  Per-series split after embargo: train=91, validation=20, test=21 (purged train=5, validation=1)
+  Dates: train 2025-11-03–2026-08-26; validation 2026-09-03–2026-10-06; test 2026-10-14–2026-11-18
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=138.
+  Assessment: Insufficient under configured minimums: validation 20<30, test 21<30.
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 1-day
+  Raw observations/dates: 197 / 197; coverage 2025-11-18 to 2026-11-25
+  Exact targets: 128; target-missing rows: 69
+  Per-series split after embargo: train=88, validation=19, test=20 (purged train=1, validation=0)
+  Dates: train 2025-11-18–2026-08-06; validation 2026-08-11–2026-09-28; test 2026-10-05–2026-11-19
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=128.
+  Assessment: Insufficient under configured minimums: validation 19<30, test 20<30.
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 7-day
+  Raw observations/dates: 197 / 197; coverage 2025-11-18 to 2026-11-25
+  Exact targets: 143; target-missing rows: 54
+  Per-series split after embargo: train=96, validation=19, test=22 (purged train=4, validation=2)
+  Dates: train 2025-11-18–2026-07-31; validation 2026-08-10–2026-09-14; test 2026-09-24–2026-11-18
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=143.
+  Assessment: Insufficient under configured minimums: validation 19<30, test 22<30.
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 1-day
+  Raw observations/dates: 158 / 158; coverage 2025-11-01 to 2026-11-25
+  Exact targets: 96; target-missing rows: 62
+  Per-series split after embargo: train=66, validation=14, test=15 (purged train=1, validation=0)
+  Dates: train 2025-11-03–2026-08-26; validation 2026-09-01–2026-09-23; test 2026-10-06–2026-11-19
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=96.
+  Assessment: Insufficient under configured minimums: validation 14<30, test 15<30.
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 7-day
+  Raw observations/dates: 158 / 158; coverage 2025-11-01 to 2026-11-25
+  Exact targets: 102; target-missing rows: 56
+  Per-series split after embargo: train=69, validation=12, test=16 (purged train=2, validation=3)
+  Dates: train 2025-11-03–2026-08-13; validation 2026-08-26–2026-09-14; test 2026-09-22–2026-11-18
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=102.
+  Assessment: Insufficient under configured minimums: validation 12<30, test 16<30.
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 1-day
+  Raw observations/dates: 116 / 116; coverage 2025-12-04 to 2026-10-14
+  Exact targets: 61; target-missing rows: 55
+  Per-series split after embargo: train=41, validation=9, test=10 (purged train=1, validation=0)
+  Dates: train 2025-12-04–2026-05-04; validation 2026-05-06–2026-06-08; test 2026-06-18–2026-10-13
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=61.
+  Assessment: Insufficient under configured minimums: validation 9<30, test 10<30.
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 7-day
+  Raw observations/dates: 116 / 116; coverage 2025-12-04 to 2026-10-14
+  Exact targets: 67; target-missing rows: 49
+  Per-series split after embargo: train=43, validation=9, test=11 (purged train=3, validation=1)
+  Dates: train 2025-12-04–2026-04-28; validation 2026-05-06–2026-06-01; test 2026-06-12–2026-10-06
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=67.
+  Assessment: Insufficient under configured minimums: validation 9<30, test 11<30.
+Tomato / Sealdah Koley Market APMC / Other / 1-day
+  Raw observations/dates: 290 / 290; coverage 2025-11-02 to 2026-11-25
+  Exact targets: 225; target-missing rows: 65
+  Per-series split after embargo: train=156, validation=33, test=34 (purged train=1, validation=1)
+  Dates: train 2025-11-02–2026-08-12; validation 2026-08-14–2026-10-06; test 2026-10-08–2026-11-24
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=225.
+  Assessment: Meets configured row minimums; still a short one-year series and requires stability checks.
+Tomato / Sealdah Koley Market APMC / Other / 7-day
+  Raw observations/dates: 290 / 290; coverage 2025-11-02 to 2026-11-25
+  Exact targets: 221; target-missing rows: 69
+  Per-series split after embargo: train=151, validation=29, test=34 (purged train=3, validation=4)
+  Dates: train 2025-11-02–2026-07-21; validation 2026-08-05–2026-09-22; test 2026-09-30–2026-11-18
+  Embargo valid=True; same dates kept together=True
+  Crop-wide split: train=0, validation=0, test=221.
+  Assessment: Insufficient under configured minimums: validation 29<30.
+
+INTERPRETATION
+The per-series proposal makes training rows available, unlike the crop-wide split, because each
+series establishes its own date boundaries. However, the series cover roughly one year. A 70/15/15 split
+therefore produces relatively small holdouts; validation and test counts below 30 are below the current
+trainer's configured evaluation minimum. Even when all minimums pass, a single short holdout can give
+unstable estimates across seasons and market shocks. The embargo prevents target horizons crossing
+partition boundaries, but does not compensate for limited seasonal coverage.
+
+CONCLUSION
+Per-series splitting is technically feasible and preserves time order, with explicit horizon embargo.
+It can support exploratory independent models only where training, validation, and test minimums all pass.
+It does not establish reliability for series whose holdout counts are too small or whose history spans only
+one seasonal cycle. A walk-forward design with additional history is recommended before production claims.
+This audit does not remove APMC training exclusion, train models, or edit training datasets/registry.

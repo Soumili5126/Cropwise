@@ -1,0 +1,12 @@
+{
+  "series_reviewed": 28,
+  "descriptive_suitable": 24,
+  "one_day_experiment_eligible": 9,
+  "seven_day_experiment_eligible": 9,
+  "conflicting_keys": 86,
+  "conflicts_with_price_variation": 86,
+  "extra_exact_api_rows_for_conflicting_variants": 46,
+  "series_with_gaps": 28,
+  "weather_mapping_status": "unmapped",
+  "method": "Exact market and variety labels; ambiguous keys excluded; exact calendar target matches; chronological 70/15/15 split with horizon embargo; 30 rows minimum per split, >=10 target months and >=2 years."
+}

@@ -1,0 +1,6 @@
+{
+  "model": "previous_available_modal_price_baseline",
+  "prediction_column": "previous_observation_price",
+  "target": "target_price_7_days",
+  "horizon_days": 7
+}

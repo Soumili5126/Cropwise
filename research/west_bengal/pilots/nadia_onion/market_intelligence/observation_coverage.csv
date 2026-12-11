@@ -1,0 +1,25 @@
+market_exact,variety_exact,first_observation_date,latest_observation_date,observations,calendar_days_inclusive,observed_date_coverage_percent,missing_calendar_dates_inside_span,intervals_with_missing_calendar_dates,longest_days_between_observations,largest_unobserved_calendar_gap_days,missing_days_are_not_zero_or_closure,source_dataset,analysis_date
+Bethuadahari,Dry F.A.Q.,2016-08-01,2025-03-06,1204,3140,38.34394904458599,1936,408,773,772,True,historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025-03-23,2025-11-05,106,228,46.49122807017544,122,34,59,58,True,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026-03-25,2026-09-06,50,166,30.120481927710845,116,20,41,40,True,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2025-11-01,2026-12-08,242,403,60.049627791563275,161,56,29,28,True,historical_observations.csv,2026-12-11
+Chakdah,Onion,2011-12-03,2014-09-23,197,1026,19.200779727095515,829,55,653,652,True,historical_observations.csv,2026-12-11
+Chakdah,Other,2011-05-13,2025-11-03,2343,5289,44.299489506522974,2946,831,1035,1034,True,historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026-05-05,2026-12-08,108,218,49.54128440366973,110,22,48,47,True,historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2025-11-04,2026-10-26,84,357,23.52941176470588,273,42,129,128,True,historical_observations.csv,2026-12-11
+Kalyani,Big,2008-02-05,2011-12-05,448,1400,32.0,952,80,670,669,True,historical_observations.csv,2026-12-11
+Kalyani,Onion,2014-10-03,2025-11-04,2240,4051,55.29498889163169,1811,759,91,90,True,historical_observations.csv,2026-12-11
+Kalyani,Other,2011-03-31,2014-09-29,481,1279,37.60750586395621,798,128,396,395,True,historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2025-11-01,2026-08-26,60,299,20.066889632107024,239,25,90,89,True,historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2025-11-10,2026-12-07,172,393,43.765903307888046,221,64,51,50,True,historical_observations.csv,2026-12-11
+Karimpur,Local,2015-03-24,2021-09-27,113,2380,4.7478991596638656,2267,32,2190,2189,True,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021-09-28,2025-11-05,1128,1500,75.2,372,221,19,18,True,historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026-02-10,2026-10-21,57,254,22.440944881889763,197,21,44,43,True,historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2025-11-01,2026-12-08,241,403,59.801488833746895,162,56,24,23,True,historical_observations.csv,2026-12-11
+Nadia,Local,2012-03-06,2025-06-06,281,4841,5.804585829374096,4560,70,2344,2343,True,historical_observations.csv,2026-12-11
+Nadia,Nasik,2008-11-01,2025-11-05,1389,6214,22.3527518506598,4825,408,1289,1288,True,historical_observations.csv,2026-12-11
+Nadia,Other,2014-10-01,2025-03-07,1564,3811,41.03909734977696,2247,518,1123,1122,True,historical_observations.csv,2026-12-11
+Nadia APMC,Local,2025-11-11,2026-06-08,37,210,17.61904761904762,173,18,128,127,True,historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2025-11-05,2026-12-07,162,398,40.7035175879397,236,52,103,102,True,historical_observations.csv,2026-12-11
+Ranaghat,Other,2014-10-20,2025-11-05,2658,4035,65.8736059479554,1377,601,66,65,True,historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2025-11-12,2026-12-07,180,391,46.03580562659847,211,59,33,32,True,historical_observations.csv,2026-12-11

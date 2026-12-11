@@ -1,0 +1,5 @@
+horizon_days,method,aggregation,series_count,evaluated_forecasts,mae_inr_per_quintal,rmse_inr_per_quintal,mape_percent,mape_limitation
+1,persistence,unweighted_mean_of_series_metrics,3,122,95.01626626626626,149.8143751847119,2.321729419514709,unweighted series mean; percentage errors unstable near zero
+1,training_median,unweighted_mean_of_series_metrics,3,122,2627.0526776776774,2644.266273434439,62.13513168049797,unweighted series mean; percentage errors unstable near zero
+7,persistence,unweighted_mean_of_series_metrics,3,118,254.27299308878256,380.5785074163837,6.512294177152349,unweighted series mean; percentage errors unstable near zero
+7,training_median,unweighted_mean_of_series_metrics,3,118,2610.962697146908,2631.8430350334525,61.956529661946895,unweighted series mean; percentage errors unstable near zero

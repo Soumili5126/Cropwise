@@ -1,0 +1,40 @@
+{
+  "complex_models_used": false,
+  "conflicts": "exclude every exact date/market/variety conflict key per Phase 4.8 manifest",
+  "horizon_embargo": "training target date < current evaluation origin date minus horizon days",
+  "horizons_days": [
+    1,
+    7
+  ],
+  "max_freshness_days_at_window_start": 30,
+  "metric_partition": "eligible test pairs only; identical dates for both methods",
+  "min_test_pairs_per_window": 10,
+  "min_training_pairs_per_origin": 30,
+  "persistence": "modal price observed at exact test origin",
+  "series": [
+    {
+      "market": "Champadanga APMC",
+      "variety": "Nasik"
+    },
+    {
+      "market": "Pandua APMC",
+      "variety": "Dry F.A.Q."
+    },
+    {
+      "market": "Sheoraphuly APMC",
+      "variety": "Nasik"
+    }
+  ],
+  "series_selection_source": "Phase 4.9 series_selection.csv; fixed exact labels",
+  "source_files": {
+    "conflicts": "conflicting_observations.csv",
+    "observations": "historical_observations.csv",
+    "selection": "series_selection.csv"
+  },
+  "target_matching": "exact observed source date plus horizon calendar days; no interpolation/fill",
+  "test_window_definition": "target_date in [window_start, window_end_exclusive); windows are non-overlapping",
+  "training_median": "median of eligible historical training-pair origin modal prices; recalculated at every origin",
+  "weather_or_arrivals_used": false,
+  "window_days": 60,
+  "window_start": "2026-01-01"
+}

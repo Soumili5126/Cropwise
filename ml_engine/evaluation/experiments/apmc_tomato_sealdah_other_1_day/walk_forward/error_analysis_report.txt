@@ -1,0 +1,86 @@
+TOMATO APMC WALK-FORWARD ERROR ANALYSIS
+
+Scope: Tomato / Sealdah Koley Market APMC / Other / 1-day only.
+Measured findings below are computed from saved walk-forward predictions and matched source observations.
+Hypotheses are labeled separately and are not causal conclusions.
+Paired dates: 34; cleaned next-day target alignment matched: 34/34.
+Material per-date advantage rule: absolute-error advantage >= ₹100 and >= 25% lower error; descriptive, not statistical significance.
+Sudden move flag: absolute next-calendar-day change >= ₹300.
+
+OVERALL MEASURED ERROR AND BIAS
+Persistence: mean absolute error ₹141.18; mean absolute percentage error 4.189%; mean signed error ₹41.18; median signed error ₹0.00; overprediction dates 10/34, underprediction dates 6/34, exact 18.
+XGBoost: mean absolute error ₹142.74; mean absolute percentage error 4.267%; mean signed error ₹-34.84; median signed error ₹-61.66; overprediction dates 11/34, underprediction dates 23/34, exact 0.
+Aggregate paired metrics recomputed from walk-forward predictions: persistence MAE/RMSE/MAPE ₹141.18 / ₹215.57 / 4.189%; XGBoost ₹142.74 / ₹175.58 / 4.267%.
+
+WINDOW COMPARISON (recomputed from paired predictions)
+Window 1 (2026-10-08 to 2026-10-26, n=12): Persistence MAE/RMSE/MAPE ₹166.67/₹219.85/4.414%; XGBoost ₹139.28/₹163.32/3.627%; XGBoost win MAE/RMSE/MAPE=True/True/True
+Window 2 (2026-10-27 to 2026-11-09, n=11): Persistence MAE/RMSE/MAPE ₹181.82/₹248.63/5.860%; XGBoost ₹138.93/₹186.91/4.471%; XGBoost win MAE/RMSE/MAPE=True/True/True
+Window 3 (2026-11-12 to 2026-11-24, n=11): Persistence MAE/RMSE/MAPE ₹72.73/₹170.56/2.273%; XGBoost ₹150.34/₹176.79/4.760%; XGBoost win MAE/RMSE/MAPE=False/False/False
+
+FIVE LARGEST XGBOOST ABSOLUTE ERRORS
+2026-10-22 (window 1): actual target ₹3500; XGBoost ₹3851.76, error ₹351.76 (10.05%); persistence error ₹500.00; current modal ₹4000, actual change ₹-500 (-12.50%).
+2026-11-07 (window 2): actual target ₹2800; XGBoost ₹3133.31, error ₹333.31 (11.90%); persistence error ₹400.00; current modal ₹3200, actual change ₹-400 (-12.50%).
+2026-11-16 (window 3): actual target ₹3200; XGBoost ₹2892.95, error ₹307.05 (9.60%); persistence error ₹400.00; current modal ₹2800, actual change ₹400 (14.29%).
+2026-10-30 (window 2): actual target ₹3200; XGBoost ₹3494.85, error ₹294.85 (9.21%); persistence error ₹300.00; current modal ₹3500, actual change ₹-300 (-8.57%).
+2026-10-31 (window 2): actual target ₹3200; XGBoost ₹3493.23, error ₹293.23 (9.16%); persistence error ₹300.00; current modal ₹3200, actual change ₹0 (0.00%).
+
+DATES WITH A MATERIAL PAIRED ADVANTAGE
+Persistence materially better: 2026-10-09 (errors ₹0 vs ₹144), 2026-10-21 (errors ₹0 vs ₹193), 2026-11-18 (errors ₹0 vs ₹202), 2026-11-19 (errors ₹0 vs ₹215), 2026-11-20 (errors ₹0 vs ₹237), 2026-11-21 (errors ₹0 vs ₹209), 2026-11-24 (errors ₹0 vs ₹140)
+XGBoost materially better: 2026-10-10 (errors ₹74 vs ₹200), 2026-10-11 (errors ₹46 vs ₹200), 2026-10-15 (errors ₹91 vs ₹200), 2026-10-22 (errors ₹352 vs ₹500), 2026-10-26 (errors ₹98 vs ₹300), 2026-10-29 (errors ₹14 vs ₹300), 2026-11-08 (errors ₹108 vs ₹400), 2026-11-17 (errors ₹192 vs ₹400)
+
+FINAL WINDOW ANALYSIS
+2026-11-12: current modal ₹2800 -> actual next-day ₹2800 (change +0); persistence predicts ₹2800 (abs error ₹0); XGBoost predicts ₹2853 (abs error ₹53).
+2026-11-13: current modal ₹2800 -> actual next-day ₹2800 (change +0); persistence predicts ₹2800 (abs error ₹0); XGBoost predicts ₹2822 (abs error ₹22).
+2026-11-14: current modal ₹2800 -> actual next-day ₹2800 (change +0); persistence predicts ₹2800 (abs error ₹0); XGBoost predicts ₹2834 (abs error ₹34).
+2026-11-15: current modal ₹2800 -> actual next-day ₹2800 (change +0); persistence predicts ₹2800 (abs error ₹0); XGBoost predicts ₹2844 (abs error ₹44).
+2026-11-16: current modal ₹2800 -> actual next-day ₹3200 (change +400); persistence predicts ₹2800 (abs error ₹400); XGBoost predicts ₹2893 (abs error ₹307).
+2026-11-17: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹2800 (abs error ₹400); XGBoost predicts ₹3008 (abs error ₹192).
+2026-11-18: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹3200 (abs error ₹0); XGBoost predicts ₹2998 (abs error ₹202).
+2026-11-19: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹3200 (abs error ₹0); XGBoost predicts ₹2985 (abs error ₹215).
+2026-11-20: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹3200 (abs error ₹0); XGBoost predicts ₹2963 (abs error ₹237).
+2026-11-21: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹3200 (abs error ₹0); XGBoost predicts ₹2991 (abs error ₹209).
+2026-11-24: current modal ₹3200 -> actual next-day ₹3200 (change +0); persistence predicts ₹3200 (abs error ₹0); XGBoost predicts ₹3060 (abs error ₹140).
+Final window summary: 11 dates; persistence MAE ₹72.73; XGBoost MAE ₹150.34; XGBoost mean signed error ₹-122.69; XGBoost overpredicted 4/11 and underpredicted 7/11 targets.
+
+ACTUAL PRICE MOVEMENTS, GAPS, AND FEATURE VALUES
+Large next-day movements >= ₹300: 5/34 prediction dates.
+Price-level concentration in the 34-date sample: current modal values {2800.0: 7, 3200.0: 11, 3500.0: 2, 3800.0: 6, 4000.0: 8}; next-day target values {2800.0: 7, 3200.0: 12, 3500.0: 3, 3800.0: 6, 4000.0: 6}.
+The observed targets occupy five discrete price levels in this holdout, with repeated plateaus at ₹2,800 and ₹3,200.
+2026-10-22: current ₹4000 -> target ₹3500 (-500); XGBoost error ₹352, persistence error ₹500.
+2026-10-28: current ₹3800 -> target ₹3500 (-300); XGBoost error ₹279, persistence error ₹300.
+2026-10-30: current ₹3500 -> target ₹3200 (-300); XGBoost error ₹295, persistence error ₹300.
+2026-11-07: current ₹3200 -> target ₹2800 (-400); XGBoost error ₹333, persistence error ₹400.
+2026-11-16: current ₹2800 -> target ₹3200 (+400); XGBoost error ₹307, persistence error ₹400.
+Missing historical feature counts on evaluation dates: {'previous_observation_price': 0, 'price_7_days_earlier': 7, 'price_30_days_earlier': 5, 'rolling_mean_previous_7_days': 0, 'rolling_mean_previous_30_days': 0}.
+Observation spacing: 6/34 prediction dates have a prior observation gap >1 calendar day; maximum gap is 3 days. Dates between recorded observations have no row in the cleaned series; this alone does not establish a missed scheduled report.
+Actual movement direction matched: persistence 18/34 dates; XGBoost 7/34 dates (direction is based on next-day target minus current-day Modal_Price).
+Top-error feature snapshots:
+  2026-10-22: previous_observation_price=4,000.00, price_7_days_earlier=3,800.00, price_30_days_earlier=3,500.00, rolling_mean_previous_7_days=3,900.00, rolling_mean_previous_30_days=3,776.00.
+  2026-11-07: previous_observation_price=3,200.00, price_7_days_earlier=3,200.00, price_30_days_earlier=4,000.00, rolling_mean_previous_7_days=3,200.00, rolling_mean_previous_30_days=3,704.17.
+  2026-11-16: previous_observation_price=2,800.00, price_7_days_earlier=2,800.00, price_30_days_earlier=n/a, rolling_mean_previous_7_days=2,800.00, rolling_mean_previous_30_days=3,354.17.
+  2026-10-30: previous_observation_price=3,500.00, price_7_days_earlier=3,500.00, price_30_days_earlier=3,800.00, rolling_mean_previous_7_days=3,680.00, rolling_mean_previous_30_days=3,841.67.
+  2026-10-31: previous_observation_price=3,500.00, price_7_days_earlier=n/a, price_30_days_earlier=3,800.00, rolling_mean_previous_7_days=3,680.00, rolling_mean_previous_30_days=3,829.17.
+
+MEASURED FINDINGS
+- XGBoost absolute error is larger than persistence on 19/34 dates; smaller on 15/34.
+- XGBoost materially outperforms on 8 dates and persistence materially outperforms on 7 dates by the declared operational threshold.
+- Cleaned target prices match all saved actual targets across exact calendar-day joins; 0 target dates are absent.
+- Feature engineering uses previous available observation, exact 7/30-day reindex matches, and left-closed rolling windows; current-day price is excluded from historical rolling windows.
+
+POTENTIAL EXPLANATIONS (HYPOTHESES, NOT CAUSAL FINDINGS)
+- Tree predictions can remain near learned price regimes and respond less smoothly than the persistence value when recent levels shift; inspect the per-date feature snapshots and prediction changes before attributing causation.
+- Sparse observation calendars mean the previous-observation baseline may refer to a date several calendar days earlier; this can help or hurt depending on market movement.
+- Calendar, rolling, and exact-lag features may not provide enough information to predict sudden price changes; this report is observational and does not establish feature importance.
+
+POTENTIAL FEATURE ENGINEERING EXPERIMENTS (NOT IMPLEMENTED)
+- Add elapsed calendar days since previous observation as a missingness/recency indicator.
+- Add past-only price change and percentage-change features between the current observation and prior available observation, with strict groupwise shifts.
+- Consider robust rolling volatility/range features based only on observations available by the prediction date.
+- Compare these candidates using training/validation or walk-forward retraining; keep the final evaluation dates sealed during selection.
+
+SOURCES
+Cleaned source: /home/web64/Documents/crop-price-prediction-ai/datasets/processed/mandi_prices_tomato_cleaned.csv
+Feature source: /home/web64/Documents/crop-price-prediction-ai/datasets/processed/features/mandi_prices_tomato_features.csv
+Walk-forward predictions: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/walk_forward/out_of_sample_predictions.csv
+Per-window metrics: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/walk_forward/per_window_metrics.csv
+No models were retrained and no source dataset, model artifact, registry, or application code was changed.

@@ -1,0 +1,7 @@
+horizon_days,market_exact,variety_exact,windows_evaluated,persistence_mae_window_wins,persistence_rmse_window_wins,persistence_mape_window_wins,mae_win_rate,rmse_win_rate,mape_win_rate
+1,Champadanga APMC,Nasik,6,6,6,6,1.0,1.0,1.0
+1,Pandua APMC,Dry F.A.Q.,6,6,6,6,1.0,1.0,1.0
+1,Sheoraphuly APMC,Nasik,6,6,6,6,1.0,1.0,1.0
+7,Champadanga APMC,Nasik,6,5,5,5,0.8333333333333334,0.8333333333333334,0.8333333333333334
+7,Pandua APMC,Dry F.A.Q.,6,5,5,5,0.8333333333333334,0.8333333333333334,0.8333333333333334
+7,Sheoraphuly APMC,Nasik,6,6,6,6,1.0,1.0,1.0

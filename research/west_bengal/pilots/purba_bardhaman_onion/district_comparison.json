@@ -1,0 +1,56 @@
+{
+  "comparison_note": "Acquisition counts were retrieved on different dates; labels remain exact and eligibility follows each pilot's established qualification screen.",
+  "districts": [
+    {
+      "conflicting_keys": 86,
+      "days_since_latest_observation": 3,
+      "district": "Nadia",
+      "exact_duplicate_extra_rows": 4350,
+      "exact_market_labels": 13,
+      "exact_series_reviewed": 28,
+      "exact_varieties": 6,
+      "first_observation_date": "2008-02-05",
+      "latest_observation_date": "2026-12-08",
+      "one_day_research_eligible": 9,
+      "retrieval_date_utc": "2026-12-09",
+      "seven_day_research_eligible": 9,
+      "source_records": 20141,
+      "unique_observations": 15791,
+      "visualization_eligible": 24
+    },
+    {
+      "conflicting_keys": 6,
+      "days_since_latest_observation": 1,
+      "district": "Hooghly",
+      "exact_duplicate_extra_rows": 1300,
+      "exact_market_labels": 11,
+      "exact_series_reviewed": 23,
+      "exact_varieties": 8,
+      "first_observation_date": "2007-01-09",
+      "latest_observation_date": "2026-12-10",
+      "one_day_research_eligible": 10,
+      "retrieval_date_utc": "2026-12-11",
+      "seven_day_research_eligible": 10,
+      "source_records": 12400,
+      "unique_observations": 11100,
+      "visualization_eligible": 15
+    },
+    {
+      "conflicting_keys": 0,
+      "days_since_latest_observation": 1,
+      "district": "Purba Bardhaman",
+      "exact_duplicate_extra_rows": 2640,
+      "exact_market_labels": 6,
+      "exact_series_reviewed": 13,
+      "exact_varieties": 4,
+      "first_observation_date": "2003-01-22",
+      "latest_observation_date": "2026-12-10",
+      "one_day_research_eligible": 4,
+      "retrieval_date_utc": "2026-12-11",
+      "seven_day_research_eligible": 4,
+      "source_records": 16786,
+      "unique_observations": 14146,
+      "visualization_eligible": 11
+    }
+  ]
+}

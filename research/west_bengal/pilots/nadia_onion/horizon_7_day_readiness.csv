@@ -1,0 +1,29 @@
+market_exact,variety_exact,horizon_days,valid_conflict_free_source_dates,exact_target_date_matches,no_exact_target_rows,target_months_covered,target_years_covered,train_rows_after_embargo,validation_rows_after_embargo,test_rows_after_embargo,purged_train_rows,purged_validation_rows,horizon_embargo_valid,predictive_experiment_eligible,weather_based_experiment_eligible,classification,conflict_policy
+Bethuadahari,Dry F.A.Q.,7,1204,732,472,12,8,512,110,110,0,0,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Bethuadahari,Local,7,57,46,11,2,1,26,3,7,6,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Bethuadahari,Nasik,7,106,56,50,7,1,35,5,9,4,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Bethuadahari,Other,7,8,3,5,1,1,2,0,1,0,0,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Bethuadahari APMC,Local,7,50,26,24,4,1,16,1,4,2,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Bethuadahari APMC,Nasik,7,242,174,68,11,2,115,20,27,6,6,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Chakdah,Onion,7,197,133,64,9,3,92,17,20,1,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Chakdah,Other,7,2343,1595,748,12,13,1114,235,240,2,4,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Chakdah APMC,Onion,7,108,70,38,6,1,44,7,11,5,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Chakdah APMC,Other,7,84,38,46,7,2,23,3,6,3,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Big,7,448,341,107,11,3,237,48,52,1,3,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Onion,7,2240,1618,622,12,12,1130,240,243,2,3,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Other,7,481,351,130,12,4,243,49,53,2,4,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani APMC,Onion,7,60,31,29,5,1,16,1,5,5,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani APMC,Other,7,172,106,66,9,2,69,12,16,5,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur,Local,7,113,66,47,7,1,44,3,10,2,7,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur,Nasik,7,1128,872,256,12,5,607,128,131,3,3,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur,Other,7,3,1,2,1,1,0,0,1,0,0,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur APMC,Local,7,57,32,25,5,1,20,1,5,2,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur APMC,Nasik,7,241,177,64,10,2,116,20,27,7,7,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Nadia,Local,7,281,199,82,7,4,134,23,30,5,7,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Nadia,Nasik,7,1389,1064,325,12,11,739,154,160,5,6,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Nadia,Other,7,1564,1117,447,12,10,779,163,168,2,5,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Nadia APMC,Local,7,37,13,24,3,2,7,0,2,2,2,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Nadia APMC,Nasik,7,162,112,50,9,2,73,13,17,5,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Ranaghat,Other,7,2658,2045,613,12,12,1429,303,307,2,4,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Ranaghat APMC,Other,7,180,105,75,10,2,68,12,16,5,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Ranaghat(Kalyani),Nasik,7,6,1,5,1,1,0,0,1,0,0,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records

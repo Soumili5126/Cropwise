@@ -1,0 +1,54 @@
+NADIA–ONION EXPERIMENTAL FORECASTING — RESEARCH ONLY
+
+Qualified exact-series runs evaluated: 18 (9 one-day, 9 seven-day).
+Fixed XGBoost wins by series: MAE=0, RMSE=3, MAPE=0; wins across all three metrics=0.
+
+AGGREGATE OUT-OF-SAMPLE METRICS (same dates within each horizon)
+1-day persistence: n=1427, MAE=50.72, RMSE=122.75, MAPE=1.870%, signed bias=4.28; under/over=251/260.
+1-day xgboost: n=1427, MAE=80.62, RMSE=138.98, MAPE=2.936%, signed bias=-1.90; under/over=740/687.
+7-day persistence: n=1464, MAE=205.58, RMSE=331.55, MAPE=7.549%, signed bias=5.07; under/over=534/548.
+7-day xgboost: n=1464, MAE=282.71, RMSE=377.31, MAPE=9.908%, signed bias=15.98; under/over=661/803.
+
+PER-SERIES MAE / RMSE / MAPE (walk-forward test predictions)
+1-day Bethuadahari / Dry F.A.Q. / persistence: 85.83 / 231.57 / 2.428% (n=120).
+1-day Bethuadahari / Dry F.A.Q. / xgboost: 117.92 / 222.81 / 3.313% (n=120).
+1-day Chakdah / Other / persistence: 45.55 / 112.21 / 1.754% (n=227).
+1-day Chakdah / Other / xgboost: 70.11 / 118.75 / 2.412% (n=227).
+1-day Kalyani / Big / persistence: 33.21 / 65.66 / 2.002% (n=56).
+1-day Kalyani / Big / xgboost: 56.44 / 79.36 / 3.485% (n=56).
+1-day Kalyani / Onion / persistence: 31.98 / 107.18 / 1.215% (n=222).
+1-day Kalyani / Onion / xgboost: 58.08 / 115.08 / 2.020% (n=222).
+1-day Kalyani / Other / persistence: 26.42 / 46.58 / 1.170% (n=53).
+1-day Kalyani / Other / xgboost: 190.32 / 269.10 / 8.151% (n=53).
+1-day Karimpur / Nasik / persistence: 63.24 / 94.91 / 2.813% (n=136).
+1-day Karimpur / Nasik / xgboost: 79.76 / 109.21 / 3.637% (n=136).
+1-day Nadia / Nasik / persistence: 55.44 / 100.08 / 2.407% (n=147).
+1-day Nadia / Nasik / xgboost: 71.72 / 111.64 / 3.126% (n=147).
+1-day Nadia / Other / persistence: 71.34 / 125.05 / 2.008% (n=157).
+1-day Nadia / Other / xgboost: 107.61 / 144.03 / 3.003% (n=157).
+1-day Ranaghat / Other / persistence: 43.46 / 115.90 / 1.565% (n=309).
+1-day Ranaghat / Other / xgboost: 66.51 / 121.51 / 2.406% (n=309).
+7-day Bethuadahari / Dry F.A.Q. / persistence: 213.41 / 297.37 / 6.682% (n=110).
+7-day Bethuadahari / Dry F.A.Q. / xgboost: 332.76 / 407.00 / 10.710% (n=110).
+7-day Chakdah / Other / persistence: 194.38 / 295.35 / 6.753% (n=240).
+7-day Chakdah / Other / xgboost: 295.21 / 368.15 / 9.434% (n=240).
+7-day Kalyani / Big / persistence: 124.62 / 153.20 / 7.777% (n=52).
+7-day Kalyani / Big / xgboost: 152.53 / 181.29 / 9.537% (n=52).
+7-day Kalyani / Onion / persistence: 201.65 / 316.49 / 7.145% (n=243).
+7-day Kalyani / Onion / xgboost: 271.64 / 363.04 / 9.205% (n=243).
+7-day Kalyani / Other / persistence: 93.40 / 118.36 / 4.263% (n=53).
+7-day Kalyani / Other / xgboost: 324.46 / 362.31 / 14.191% (n=53).
+7-day Karimpur / Nasik / persistence: 204.58 / 267.80 / 9.573% (n=131).
+7-day Karimpur / Nasik / xgboost: 240.57 / 288.74 / 11.217% (n=131).
+7-day Nadia / Nasik / persistence: 215.62 / 513.84 / 8.395% (n=160).
+7-day Nadia / Nasik / xgboost: 242.68 / 467.39 / 9.460% (n=160).
+7-day Nadia / Other / persistence: 266.07 / 381.22 / 7.885% (n=168).
+7-day Nadia / Other / xgboost: 286.93 / 373.67 / 8.092% (n=168).
+7-day Ranaghat / Other / persistence: 209.80 / 301.51 / 7.844% (n=307).
+7-day Ranaghat / Other / xgboost: 315.17 / 393.93 / 10.540% (n=307).
+
+Error audit: {"error_analysis_note": "20% movement, repeated target price, and source-gap flags are descriptive only; no causal attribution is made.", "evaluated_forecasts": 2891, "forecast_rows_after_7_plus_day_reporting_gap": 41, "large_movements_20pct": 131, "persistence_overprediction_rows": 808, "persistence_underprediction_rows": 785, "repeated_target_price_rows": 1298, "xgboost_overprediction_rows": 1490, "xgboost_underprediction_rows": 1401}
+
+Per-window scores are in walk_forward_window_metrics.csv; predictions include actuals and both model outputs. Fixed parameters were not tuned against these held-out windows. Three windows partition one final test period, so they do not represent independent seasonal replications.
+
+No production artifacts, datasets, APIs, registry, or frontend behavior were changed.

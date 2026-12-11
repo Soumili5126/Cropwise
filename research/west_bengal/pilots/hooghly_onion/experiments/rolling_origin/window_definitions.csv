@@ -1,0 +1,7 @@
+window_id,evaluation_start,evaluation_end_exclusive,evaluation_end_inclusive,planned_window_days,observed_window_days,partial_window
+W01,2026-01-01,2026-03-02,2026-03-01,60,60,False
+W02,2026-03-02,2026-05-01,2026-04-30,60,60,False
+W03,2026-05-01,2026-06-30,2026-06-29,60,60,False
+W04,2026-06-30,2026-08-29,2026-08-28,60,60,False
+W05,2026-08-29,2026-10-28,2026-10-27,60,60,False
+W06,2026-10-28,2026-12-11,2026-12-10,60,44,True

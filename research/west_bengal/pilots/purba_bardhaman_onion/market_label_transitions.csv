@@ -1,0 +1,4 @@
+market_label_a,market_label_b,shared_normalized_name,overlapping_observation_dates,nonoverlapping_dates_a,nonoverlapping_dates_b,merged,assessment
+Burdwan,Burdwan APMC,Burdwan,3,4304,240,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Kalna,Kalna APMC,Kalna,5,4664,298,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Katwa,Katwa APMC,Katwa,5,3684,189,False,possible label family only; overlap does not establish equivalence; exact market series remain separate

@@ -1,0 +1,2 @@
+report_date,location_id,district,state,requested_start_date,requested_end_date,total_observations,valid_observations,partial_observations,invalid_observations,invalid_date_rows,duplicate_location_date_rows,missing_date_count,missing_dates,unexpected_date_count,latest_observation_date,days_since_latest,freshness_status,weather_source,source_dataset,previous_duplicate_rows_removed,new_records
+2026-12-09,kolkata_city_reference,Kolkata,West Bengal,2025-01-01,2026-11-27,696,696,0,0,0,0,0,,0,2026-11-27,12,stale,NASA POWER,POWER daily meteorological analysis/reanalysis,0,696

@@ -1,0 +1,16 @@
+{
+  "locations": [
+    {
+      "location_id": "kolkata_city_reference",
+      "name": "Kolkata city reference point",
+      "state": "West Bengal",
+      "district": "Kolkata",
+      "location_type": "weather_observation_location",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "related_production_region_ids": [],
+      "related_market_ids": [],
+      "mapping_note": "City reference point only; this coordinate is not a district average and is not linked to crop-growing regions or wholesale markets."
+    }
+  ]
+}

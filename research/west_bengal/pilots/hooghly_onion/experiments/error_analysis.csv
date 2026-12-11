@@ -1,0 +1,33 @@
+horizon_days,market_exact,variety_exact,method,reporting_interval_band,large_change_vs_training_threshold,forecasts,mean_absolute_error,median_absolute_error,mean_absolute_price_change,mean_reporting_interval_days,analysis_scope
+1,Champadanga APMC,Nasik,persistence,1-2 days,False,36,36.111111111111114,0.0,36.111111111111114,1.2777777777777777,descriptive test-set error breakdown; no causal interpretation
+1,Champadanga APMC,Nasik,persistence,1-2 days,True,1,300.0,300.0,300.0,1.0,descriptive test-set error breakdown; no causal interpretation
+1,Champadanga APMC,Nasik,training_median,1-2 days,False,36,2802.777777777778,3000.0,36.111111111111114,1.2777777777777777,descriptive test-set error breakdown; no causal interpretation
+1,Champadanga APMC,Nasik,training_median,1-2 days,True,1,3100.0,3100.0,300.0,1.0,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,persistence,1-2 days,False,31,54.03225806451613,50.0,54.03225806451613,1.2580645161290323,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,persistence,1-2 days,True,12,289.5833333333333,275.0,289.5833333333333,1.0833333333333333,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,persistence,3-13 days,False,2,25.0,25.0,25.0,3.5,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,training_median,1-2 days,False,31,2425.0,2400.0,54.03225806451613,1.2580645161290323,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,training_median,1-2 days,True,12,2364.5833333333335,2412.5,289.5833333333333,1.0833333333333333,descriptive test-set error breakdown; no causal interpretation
+1,Pandua APMC,Dry F.A.Q.,training_median,3-13 days,False,2,2725.0,2725.0,25.0,3.5,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,persistence,1-2 days,False,34,71.32352941176471,75.0,71.32352941176471,1.2647058823529411,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,persistence,1-2 days,True,5,480.0,450.0,480.0,1.0,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,persistence,3-13 days,True,1,225.0,225.0,225.0,6.0,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,training_median,1-2 days,False,34,2650.735294117647,2637.5,71.32352941176471,1.2647058823529411,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,training_median,1-2 days,True,5,2630.0,2575.0,480.0,1.0,descriptive test-set error breakdown; no causal interpretation
+1,Sheoraphuly APMC,Nasik,training_median,3-13 days,True,1,2650.0,2650.0,225.0,6.0,descriptive test-set error breakdown; no causal interpretation
+7,Champadanga APMC,Nasik,persistence,1-2 days,False,28,71.42857142857143,0.0,71.42857142857143,1.2142857142857142,descriptive test-set error breakdown; no causal interpretation
+7,Champadanga APMC,Nasik,persistence,1-2 days,True,8,687.5,700.0,687.5,1.25,descriptive test-set error breakdown; no causal interpretation
+7,Champadanga APMC,Nasik,training_median,1-2 days,False,28,2914.285714285714,3000.0,71.42857142857143,1.2142857142857142,descriptive test-set error breakdown; no causal interpretation
+7,Champadanga APMC,Nasik,training_median,1-2 days,True,8,2312.5,2100.0,687.5,1.25,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,persistence,1-2 days,False,13,61.53846153846154,50.0,61.53846153846154,1.2307692307692308,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,persistence,1-2 days,True,27,403.7037037037037,350.0,403.7037037037037,1.1851851851851851,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,persistence,3-13 days,False,1,0.0,0.0,0.0,3.0,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,persistence,3-13 days,True,3,266.6666666666667,275.0,266.6666666666667,3.3333333333333335,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,training_median,1-2 days,False,13,2494.230769230769,2575.0,61.53846153846154,1.2307692307692308,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,training_median,1-2 days,True,27,2423.1481481481483,2450.0,403.7037037037037,1.1851851851851851,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,training_median,3-13 days,False,1,2300.0,2300.0,0.0,3.0,descriptive test-set error breakdown; no causal interpretation
+7,Pandua APMC,Dry F.A.Q.,training_median,3-13 days,True,3,2516.6666666666665,2575.0,266.6666666666667,3.3333333333333335,descriptive test-set error breakdown; no causal interpretation
+7,Sheoraphuly APMC,Nasik,persistence,1-2 days,False,25,98.0,100.0,98.0,1.2,descriptive test-set error breakdown; no causal interpretation
+7,Sheoraphuly APMC,Nasik,persistence,1-2 days,True,13,601.9230769230769,500.0,601.9230769230769,1.3076923076923077,descriptive test-set error breakdown; no causal interpretation
+7,Sheoraphuly APMC,Nasik,training_median,1-2 days,False,25,2658.0,2575.0,98.0,1.2,descriptive test-set error breakdown; no causal interpretation
+7,Sheoraphuly APMC,Nasik,training_median,1-2 days,True,13,2501.923076923077,2675.0,601.9230769230769,1.3076923076923077,descriptive test-set error breakdown; no causal interpretation

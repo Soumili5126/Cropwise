@@ -1,0 +1,27 @@
+ISOLATED APMC EXPERIMENT — RESEARCH ONLY / NOT FOR PRODUCTION
+
+Series: Tomato / Sealdah Koley Market APMC / Other
+Forecast: 1 calendar day; target=target_price_1_day
+Status: trained
+Split counts: train=156, validation=33, test=34
+Train dates: 2025-11-02 to 2026-08-12 (156 rows)
+Validation dates: 2026-08-14 to 2026-10-06 (33 rows)
+Test dates: 2026-10-08 to 2026-11-24 (34 rows)
+Embargo: verified=True; 1 day(s); purged train=1, validation=1
+Validation parameter selection used 3 candidate(s); test data was held out until selection.
+Validation persistence baseline metrics: {"MAE": 78.78787878787878, "MAPE_percent": 2.4698108908635223, "RMSE": 155.6997888323046}
+Selected XGBoost validation metrics: {"MAE": 85.87576201467803, "MAPE_percent": 2.799384525901972, "RMSE": 120.6690323048752}
+Validation candidate scores:
+  {"learning_rate": 0.05, "max_depth": 3, "n_estimators": 100} => {"MAE": 85.87576201467803, "MAPE_percent": 2.799384525901972, "RMSE": 120.6690323048752}
+  {"learning_rate": 0.05, "max_depth": 3, "n_estimators": 200} => {"MAE": 91.47244910037878, "MAPE_percent": 2.9844669307564753, "RMSE": 125.75835607695231}
+  {"learning_rate": 0.08, "max_depth": 5, "n_estimators": 150} => {"MAE": 122.7935458096591, "MAPE_percent": 3.9504682836259533, "RMSE": 145.64390644717955}
+Selected XGBoost parameters: {"eval_metric": "rmse", "learning_rate": 0.05, "max_depth": 3, "n_estimators": 100, "n_jobs": 1, "objective": "reg:squarederror", "random_state": 42, "tree_method": "hist"}
+
+FINAL TEST METRICS (same observations)
+Persistence baseline: MAE=141.1765, RMSE=215.5704, MAPE=4.1892%
+XGBoost: MAE=126.0781, RMSE=153.0729, MAPE=3.7541%
+Lower MAE: XGBoost
+
+XGBoost version: 2.1.4; pandas version: 2.3.3.
+Limitations: only one short APMC series was eligible by current row thresholds; a single test period is noisy and does not establish seasonal or future-year generalization.
+No other APMC combination was trained. Production artifacts, registry, APMC trainer exclusion, datasets, and prediction/API/frontend code were not modified.

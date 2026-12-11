@@ -1,0 +1,40 @@
+CANDIDATE FEATURE AVAILABILITY AND CAUSALITY
+
+Source: one exact Tomato / Sealdah Koley Market APMC / Other series. Candidate features are generated from observations no later than Arrival_Date.
+No target column is read while constructing candidates. Rolling means and volatility shift by one observation before aggregation.
+Recent change/momentum/plateau may use the current Modal_Price because it is the known forecast-origin observation.
+A feature value can be missing when its required lag does not exist; the workflow retains such rows and XGBoost handles missing numeric values.
+
+Existing features already present in the engineered dataset:
+- previous_observation_price; exact calendar-day prices at 7 and 30 days when present; prior-only calendar rolling means over 7 and 30 days; current Min/Modal/Max and calendar fields.
+- Production feature engineering leaves missing exact calendar lags as missing and does not interpolate.
+
+Existing historical feature missing counts on the target-eligible rows:
+- previous_observation_price: 1/225 missing.
+- price_7_days_earlier: 51/225 missing.
+- price_30_days_earlier: 64/225 missing.
+- rolling_mean_previous_7_days: 1/225 missing.
+- rolling_mean_previous_30_days: 1/225 missing.
+
+Candidate definition (past-only / known-at-origin):
+- recent_price_change: Current Modal_Price minus previous available observation; also percentage change. Missing values across 225 target-eligible rows: {'recent_price_change': 1, 'recent_price_change_pct': 1}.
+- short_term_rolling_averages: Means of prior 3 and prior 7 observed Modal_Price values, excluding current. Missing values across 225 target-eligible rows: {'rolling_mean_previous_3_observations': 1, 'rolling_mean_previous_7_observations': 1}.
+- recent_momentum: Current Modal_Price minus price 3 available observations earlier; also percentage change. Missing values across 225 target-eligible rows: {'momentum_3_observations': 3, 'momentum_3_observations_pct': 3}.
+- recent_volatility: Population standard deviation of up to 7 prior observations, excluding current. Missing values across 225 target-eligible rows: {'volatility_previous_7_observations': 2}.
+- price_plateau: Count of consecutive equal prices ending at current observation; boolean when count >=2. Missing values across 225 target-eligible rows: {'consecutive_repeated_price_count': 0, 'is_price_plateau': 0}.
+- observation_gap: Calendar-day difference between current and previous available observation. Missing values across 225 target-eligible rows: {'calendar_days_since_previous_observation': 1}.
+
+Feature sets compared:
+- original_features: existing engineered input set only
+- recent_price_change: recent_price_change, recent_price_change_pct
+- short_term_rolling_averages: rolling_mean_previous_3_observations, rolling_mean_previous_7_observations
+- recent_momentum: momentum_3_observations, momentum_3_observations_pct
+- recent_volatility: volatility_previous_7_observations
+- price_plateau: consecutive_repeated_price_count, is_price_plateau
+- observation_gap: calendar_days_since_previous_observation
+- controlled_price_dynamics: recent_price_change, recent_price_change_pct, momentum_3_observations, momentum_3_observations_pct, calendar_days_since_previous_observation
+- controlled_smoothing_volatility: rolling_mean_previous_3_observations, rolling_mean_previous_7_observations, volatility_previous_7_observations
+- controlled_plateau_dynamics: consecutive_repeated_price_count, is_price_plateau, recent_price_change, recent_price_change_pct, calendar_days_since_previous_observation
+- all_candidate_features: recent_price_change, recent_price_change_pct, rolling_mean_previous_3_observations, rolling_mean_previous_7_observations, momentum_3_observations, momentum_3_observations_pct, volatility_previous_7_observations, consecutive_repeated_price_count, is_price_plateau, calendar_days_since_previous_observation
+
+Leakage controls: exact series filtering; chronological target creation; causal groupwise feature construction; train/evaluation horizon embargo; final test partition excluded.

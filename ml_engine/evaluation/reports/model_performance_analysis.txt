@@ -1,0 +1,220 @@
+CROP PRICE PREDICTION — MODEL PERFORMANCE ANALYSIS
+Predictions are reconstructed from saved artifacts. No model was refit and no test data was used for selection.
+Positive percentage change means XGBoost improved over baseline; negative means deterioration. For R², positive means increase.
+Residual is prediction minus actual. Metrics and residual distributions use matching observations.
+Potential-overfit flag is a screening heuristic (test MAE >= 1.5x train MAE and worse than validation), not proof; temporal drift can also widen the gap.
+The baseline is previous_observation_price (the previous available Modal_Price in the same Commodity/Market/Variety series).
+
+Potato 1-day
+Same test observations compared: 420 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 3148 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (2223 rows):
+    Baseline: MAE=36.381, RMSE=88.732, MAPE=3.806%, R²=0.9727
+    XGBoost:  MAE=18.621, RMSE=36.028, MAPE=2.017%, R²=0.9955
+    Baseline residuals (predicted−actual): mean=1.59, std=88.74, median=0.00, median_abs=20.00, p90_abs=80.00, range=[-1080.00, 1360.00]
+    Xgboost residuals (predicted−actual): mean=0.01, std=36.04, median=0.31, median_abs=9.66, p90_abs=43.10, range=[-504.51, 594.17]
+  Validation (503 rows):
+    Baseline: MAE=39.523, RMSE=74.426, MAPE=2.550%, R²=0.9749
+    XGBoost:  MAE=42.859, RMSE=63.738, MAPE=2.570%, R²=0.9816
+    Baseline residuals (predicted−actual): mean=-2.80, std=74.45, median=0.00, median_abs=20.00, p90_abs=108.00, range=[-400.00, 420.00]
+    Xgboost residuals (predicted−actual): mean=-25.39, std=58.52, median=-19.94, median_abs=28.51, p90_abs=93.57, range=[-353.71, 346.83]
+  Test (420 rows):
+    Baseline: MAE=53.929, RMSE=106.406, MAPE=2.922%, R²=0.9712
+    XGBoost:  MAE=58.720, RMSE=89.424, MAPE=2.967%, R²=0.9796
+    XGBoost change vs baseline (positive is better): MAE=-8.89%, RMSE=+15.96%, MAPE_percent=-1.56%, R2=+0.87%
+    Baseline residuals (predicted−actual): mean=1.83, std=106.52, median=0.00, median_abs=20.00, p90_abs=130.00, range=[-1000.00, 980.00]
+    Xgboost residuals (predicted−actual): mean=-29.11, std=84.66, median=-27.58, median_abs=43.07, p90_abs=116.40, range=[-307.87, 908.60]
+Test errors by market:
+  Bara Bazar (Posta Bazar) (420 rows): baseline MAE=53.93; XGBoost MAE=58.72
+Test errors by variety:
+  Jyoti (212 rows): baseline MAE=44.62; XGBoost MAE=54.85
+  Other (208 rows): baseline MAE=63.41; XGBoost MAE=62.67
+Test errors by market and variety:
+  Bara Bazar (Posta Bazar) / Jyoti (212 rows): baseline MAE=44.62; XGBoost MAE=54.85
+  Bara Bazar (Posta Bazar) / Other (208 rows): baseline MAE=63.41; XGBoost MAE=62.67
+Top XGBoost features by gain: Max_Price (38.7%), Modal_Price (31.1%), Min_Price (17.6%), previous_observation_price (8.9%), rolling_mean_previous_7_days (3.0%), month (0.1%), day (0.1%), rolling_mean_previous_30_days (0.1%)
+Zero-gain features: Source_Record_Count, is_weekend, Market_Bara Bazar (Posta Bazar), Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=3.15, train=18.62, validation=42.86, test=58.72.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/potato_1_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/potato_1_day_predictions.csv
+
+Potato 7-day
+Same test observations compared: 456 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 3442 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (2426 rows):
+    Baseline: MAE=76.723, RMSE=154.434, MAPE=7.967%, R²=0.9202
+    XGBoost:  MAE=46.754, RMSE=74.595, MAPE=5.133%, R²=0.9814
+    Baseline residuals (predicted−actual): mean=5.77, std=154.36, median=0.00, median_abs=40.00, p90_abs=180.00, range=[-1120.00, 1720.00]
+    Xgboost residuals (predicted−actual): mean=-0.01, std=74.61, median=6.20, median_abs=28.02, p90_abs=108.53, range=[-534.78, 826.09]
+  Validation (550 rows):
+    Baseline: MAE=82.500, RMSE=135.012, MAPE=5.604%, R²=0.9195
+    XGBoost:  MAE=134.703, RMSE=180.147, MAPE=8.344%, R²=0.8566
+    Baseline residuals (predicted−actual): mean=-2.32, std=135.11, median=0.00, median_abs=40.00, p90_abs=200.00, range=[-720.00, 700.00]
+    Xgboost residuals (predicted−actual): mean=-103.76, std=147.40, median=-96.27, median_abs=111.32, p90_abs=304.62, range=[-797.89, 665.46]
+  Test (456 rows):
+    Baseline: MAE=110.877, RMSE=167.753, MAPE=5.965%, R²=0.9283
+    XGBoost:  MAE=247.977, RMSE=315.431, MAPE=11.257%, R²=0.7466
+    XGBoost change vs baseline (positive is better): MAE=-123.65%, RMSE=-88.03%, MAPE_percent=-88.71%, R2=-19.58%
+    Baseline residuals (predicted−actual): mean=3.99, std=167.89, median=0.00, median_abs=80.00, p90_abs=260.00, range=[-940.00, 1050.00]
+    Xgboost residuals (predicted−actual): mean=-227.73, std=218.49, median=-186.14, median_abs=189.25, p90_abs=513.45, range=[-1000.56, 754.95]
+Test errors by market:
+  Bara Bazar (Posta Bazar) (456 rows): baseline MAE=110.88; XGBoost MAE=247.98
+Test errors by variety:
+  Jyoti (227 rows): baseline MAE=89.16; XGBoost MAE=218.53
+  Other (229 rows): baseline MAE=132.40; XGBoost MAE=277.16
+Test errors by market and variety:
+  Bara Bazar (Posta Bazar) / Jyoti (227 rows): baseline MAE=89.16; XGBoost MAE=218.53
+  Bara Bazar (Posta Bazar) / Other (229 rows): baseline MAE=132.40; XGBoost MAE=277.16
+Top XGBoost features by gain: Modal_Price (57.9%), Max_Price (24.9%), Min_Price (10.4%), previous_observation_price (1.8%), rolling_mean_previous_7_days (1.7%), month (0.8%), day_of_year (0.6%), year (0.6%)
+Zero-gain features: Source_Record_Count, is_weekend, Market_Bara Bazar (Posta Bazar), Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=5.30, train=46.75, validation=134.70, test=247.98.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/potato_7_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/potato_7_day_predictions.csv
+Potato 7-day diagnostic:
+  Target distribution by split: {'test': {'count': 456, 'mean': 2091.51, 'median': 2340.0, 'std': 627.25}, 'train': {'count': 2426, 'mean': 1002.12, 'median': 840.0, 'std': 546.95}, 'validation': {'count': 550, 'mean': 1534.38, 'median': 1500.0, 'std': 476.21}}
+  Validation candidate scores (validation only): [{'parameters': {'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05}, 'RMSE': 185.49, 'MAE': 139.61}, {'parameters': {'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05}, 'RMSE': 180.15, 'MAE': 134.7}, {'parameters': {'n_estimators': 150, 'max_depth': 5, 'learning_rate': 0.08}, 'RMSE': 240.49, 'MAE': 160.28}]
+  Test MAE deterioration vs baseline: 123.65%; validation already favored persistence (baseline RMSE=135.01 vs XGBoost RMSE=180.15). Test target mean rose from 1002.12 in training to 2091.51 in test, and XGBoost test mean residual was -227.73 (negative means underprediction). These observed shifts plausibly explain the 7-day deterioration; this is an inference from the split results. The model also has a large train/holdout gap. No test-driven retuning was performed.
+
+Tomato 1-day
+Same test observations compared: 399 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 3893 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (2876 rows):
+    Baseline: MAE=238.647, RMSE=400.830, MAPE=10.345%, R²=0.9114
+    XGBoost:  MAE=146.819, RMSE=238.870, MAPE=6.762%, R²=0.9686
+    Baseline residuals (predicted−actual): mean=-1.93, std=400.90, median=0.00, median_abs=200.00, p90_abs=600.00, range=[-3000.00, 3000.00]
+    Xgboost residuals (predicted−actual): mean=0.00, std=238.91, median=13.79, median_abs=82.31, p90_abs=352.73, range=[-2072.32, 1753.74]
+  Validation (617 rows):
+    Baseline: MAE=250.243, RMSE=455.615, MAPE=7.549%, R²=0.9258
+    XGBoost:  MAE=227.907, RMSE=465.434, MAPE=6.616%, R²=0.9225
+    Baseline residuals (predicted−actual): mean=-9.72, std=455.88, median=0.00, median_abs=200.00, p90_abs=800.00, range=[-2600.00, 2000.00]
+    Xgboost residuals (predicted−actual): mean=-51.11, std=462.99, median=11.38, median_abs=112.05, p90_abs=494.09, range=[-4964.72, 1180.14]
+  Test (399 rows):
+    Baseline: MAE=257.895, RMSE=462.829, MAPE=6.665%, R²=0.9281
+    XGBoost:  MAE=265.595, RMSE=401.213, MAPE=7.025%, R²=0.9460
+    XGBoost change vs baseline (positive is better): MAE=-2.99%, RMSE=+13.31%, MAPE_percent=-5.41%, R2=+1.93%
+    Baseline residuals (predicted−actual): mean=-10.78, std=463.28, median=0.00, median_abs=0.00, p90_abs=800.00, range=[-2400.00, 2200.00]
+    Xgboost residuals (predicted−actual): mean=9.80, std=401.60, median=13.96, median_abs=164.40, p90_abs=630.87, range=[-2425.38, 1667.47]
+Test errors by market:
+  Sealdah Koley Market (399 rows): baseline MAE=257.89; XGBoost MAE=265.59
+Test errors by variety:
+  Other (399 rows): baseline MAE=257.89; XGBoost MAE=265.59
+Test errors by market and variety:
+  Sealdah Koley Market / Other (399 rows): baseline MAE=257.89; XGBoost MAE=265.59
+Top XGBoost features by gain: Max_Price (50.6%), Modal_Price (27.2%), Min_Price (14.7%), rolling_mean_previous_7_days (3.3%), previous_observation_price (2.8%), day_of_week (0.2%), day_of_year (0.2%), rolling_mean_previous_30_days (0.2%)
+Zero-gain features: Source_Record_Count, is_weekend, Market_Sealdah Koley Market, Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=1.81, train=146.82, validation=227.91, test=265.59.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/tomato_1_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/tomato_1_day_predictions.csv
+
+Tomato 7-day
+Same test observations compared: 385 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 3801 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (2806 rows):
+    Baseline: MAE=440.930, RMSE=646.751, MAPE=19.723%, R²=0.7715
+    XGBoost:  MAE=332.267, RMSE=472.793, MAPE=15.837%, R²=0.8779
+    Baseline residuals (predicted−actual): mean=13.24, std=646.73, median=0.00, median_abs=300.00, p90_abs=1000.00, range=[-3800.00, 3500.00]
+    Xgboost residuals (predicted−actual): mean=-0.02, std=472.88, median=62.73, median_abs=234.12, p90_abs=718.97, range=[-3525.26, 1763.37]
+  Validation (598 rows):
+    Baseline: MAE=532.943, RMSE=859.133, MAPE=15.747%, R²=0.7097
+    XGBoost:  MAE=497.726, RMSE=775.546, MAPE=15.341%, R²=0.7634
+    Baseline residuals (predicted−actual): mean=-26.59, std=859.44, median=0.00, median_abs=200.00, p90_abs=1400.00, range=[-4400.00, 3000.00]
+    Xgboost residuals (predicted−actual): mean=-26.29, std=775.75, median=39.94, median_abs=283.10, p90_abs=1217.55, range=[-5186.73, 2123.16]
+  Test (385 rows):
+    Baseline: MAE=565.974, RMSE=879.241, MAPE=14.552%, R²=0.7495
+    XGBoost:  MAE=531.565, RMSE=749.513, MAPE=14.813%, R²=0.8179
+    XGBoost change vs baseline (positive is better): MAE=+6.08%, RMSE=+14.75%, MAPE_percent=-1.79%, R2=+9.14%
+    Baseline residuals (predicted−actual): mean=-34.03, std=879.73, median=0.00, median_abs=400.00, p90_abs=1500.00, range=[-3300.00, 4000.00]
+    Xgboost residuals (predicted−actual): mean=-16.84, std=750.30, median=71.81, median_abs=351.14, p90_abs=1202.95, range=[-3188.37, 1792.49]
+Test errors by market:
+  Sealdah Koley Market (385 rows): baseline MAE=565.97; XGBoost MAE=531.57
+Test errors by variety:
+  Other (385 rows): baseline MAE=565.97; XGBoost MAE=531.57
+Test errors by market and variety:
+  Sealdah Koley Market / Other (385 rows): baseline MAE=565.97; XGBoost MAE=531.57
+Top XGBoost features by gain: Max_Price (40.9%), Min_Price (21.5%), Modal_Price (17.3%), rolling_mean_previous_7_days (7.0%), previous_observation_price (6.2%), month (1.4%), day_of_year (1.4%), year (1.3%)
+Zero-gain features: Source_Record_Count, is_weekend, Market_Sealdah Koley Market, Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=1.60, train=332.27, validation=497.73, test=531.57.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/tomato_7_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/tomato_7_day_predictions.csv
+
+Onion 1-day
+Same test observations compared: 406 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 3758 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (2786 rows):
+    Baseline: MAE=115.377, RMSE=208.864, MAPE=6.154%, R²=0.9654
+    XGBoost:  MAE=66.582, RMSE=111.391, MAPE=3.933%, R²=0.9902
+    Baseline residuals (predicted−actual): mean=-3.79, std=208.87, median=0.00, median_abs=50.00, p90_abs=275.00, range=[-2000.00, 1000.00]
+    Xgboost residuals (predicted−actual): mean=-0.08, std=111.41, median=2.32, median_abs=34.93, p90_abs=170.50, range=[-769.65, 930.28]
+  Validation (564 rows):
+    Baseline: MAE=100.372, RMSE=176.726, MAPE=4.731%, R²=0.9380
+    XGBoost:  MAE=69.497, RMSE=115.419, MAPE=3.071%, R²=0.9735
+    Baseline residuals (predicted−actual): mean=10.04, std=176.60, median=0.00, median_abs=50.00, p90_abs=250.00, range=[-850.00, 1200.00]
+    Xgboost residuals (predicted−actual): mean=6.28, std=115.35, median=-7.44, median_abs=39.10, p90_abs=164.82, range=[-677.56, 610.14]
+  Test (406 rows):
+    Baseline: MAE=192.943, RMSE=352.361, MAPE=6.039%, R²=0.9307
+    XGBoost:  MAE=122.049, RMSE=186.395, MAPE=3.932%, R²=0.9806
+    XGBoost change vs baseline (positive is better): MAE=+36.74%, RMSE=+47.10%, MAPE_percent=+34.90%, R2=+5.36%
+    Baseline residuals (predicted−actual): mean=10.23, std=352.65, median=0.00, median_abs=100.00, p90_abs=450.00, range=[-3050.00, 2000.00]
+    Xgboost residuals (predicted−actual): mean=-22.78, std=185.23, median=-23.62, median_abs=70.69, p90_abs=280.20, range=[-944.13, 790.42]
+Test errors by market:
+  Bara Bazar (Posta Bazar) (406 rows): baseline MAE=192.94; XGBoost MAE=122.05
+Test errors by variety:
+  Nasik (325 rows): baseline MAE=176.94; XGBoost MAE=122.38
+  Other (81 rows): baseline MAE=257.16; XGBoost MAE=120.73
+Test errors by market and variety:
+  Bara Bazar (Posta Bazar) / Nasik (325 rows): baseline MAE=176.94; XGBoost MAE=122.38
+  Bara Bazar (Posta Bazar) / Other (81 rows): baseline MAE=257.16; XGBoost MAE=120.73
+Top XGBoost features by gain: Min_Price (38.9%), Max_Price (32.4%), Modal_Price (26.8%), previous_observation_price (0.6%), rolling_mean_previous_7_days (0.5%), rolling_mean_previous_30_days (0.2%), price_7_days_earlier (0.1%), day (0.1%)
+Zero-gain features: Source_Record_Count, day_of_week, is_weekend, Market_Bara Bazar (Posta Bazar), Variety_Nasik, Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=1.83, train=66.58, validation=69.50, test=122.05.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/onion_1_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/onion_1_day_predictions.csv
+
+Onion 7-day
+Same test observations compared: 419 (baseline and XGBoost use the identical rows)
+Selected XGBoost parameters: {'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': 1, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.05}
+Previous-observation baseline check: 0 mismatch(es) across 4095 rows; test baseline is the previous_observation_price column.
+Metrics by chronological split:
+  Train (3061 rows):
+    Baseline: MAE=241.514, RMSE=392.569, MAPE=12.903%, R²=0.8695
+    XGBoost:  MAE=182.186, RMSE=268.913, MAPE=10.559%, R²=0.9388
+    Baseline residuals (predicted−actual): mean=1.78, std=392.63, median=0.00, median_abs=125.00, p90_abs=550.00, range=[-3250.00, 3000.00]
+    Xgboost residuals (predicted−actual): mean=-0.14, std=268.96, median=22.42, median_abs=116.87, p90_abs=411.35, range=[-1747.12, 1217.51]
+  Validation (609 rows):
+    Baseline: MAE=220.041, RMSE=349.099, MAPE=9.886%, R²=0.7737
+    XGBoost:  MAE=219.420, RMSE=317.230, MAPE=9.693%, R²=0.8131
+    Baseline residuals (predicted−actual): mean=33.59, std=347.77, median=0.00, median_abs=125.00, p90_abs=560.00, range=[-1100.00, 1650.00]
+    Xgboost residuals (predicted−actual): mean=6.51, std=317.42, median=-8.58, median_abs=141.84, p90_abs=531.29, range=[-1154.18, 1188.08]
+  Test (419 rows):
+    Baseline: MAE=349.391, RMSE=535.670, MAPE=10.780%, R²=0.8316
+    XGBoost:  MAE=300.835, RMSE=443.403, MAPE=9.295%, R²=0.8846
+    XGBoost change vs baseline (positive is better): MAE=+13.90%, RMSE=+17.22%, MAPE_percent=+13.78%, R2=+6.38%
+    Baseline residuals (predicted−actual): mean=35.26, std=535.15, median=0.00, median_abs=225.00, p90_abs=850.00, range=[-2400.00, 2150.00]
+    Xgboost residuals (predicted−actual): mean=-141.06, std=420.87, median=-83.63, median_abs=205.05, p90_abs=641.45, range=[-2307.02, 1286.04]
+Test errors by market:
+  Bara Bazar (Posta Bazar) (419 rows): baseline MAE=349.39; XGBoost MAE=300.83
+Test errors by variety:
+  Nasik (345 rows): baseline MAE=340.52; XGBoost MAE=309.09
+  Other (74 rows): baseline MAE=390.74; XGBoost MAE=262.32
+Test errors by market and variety:
+  Bara Bazar (Posta Bazar) / Nasik (345 rows): baseline MAE=340.52; XGBoost MAE=309.09
+  Bara Bazar (Posta Bazar) / Other (74 rows): baseline MAE=390.74; XGBoost MAE=262.32
+Top XGBoost features by gain: Modal_Price (46.3%), Min_Price (29.9%), Max_Price (11.3%), rolling_mean_previous_7_days (4.0%), previous_observation_price (3.0%), day_of_year (0.8%), month (0.8%), price_30_days_earlier (0.7%)
+Zero-gain features: Source_Record_Count, is_weekend, Market_Bara Bazar (Posta Bazar), Variety_Other
+Overfitting screen: potential overfitting; XGBoost train/test MAE ratio=1.65, train=182.19, validation=219.42, test=300.83.
+Actual/predicted and residual chart: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/plots/onion_7_day_diagnostics.png
+Per-row actual/predicted export: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/onion_7_day_predictions.csv
+
+Analysis outputs generated: six per-row prediction CSVs and six diagnostic PNG charts.
+Feature-value guidance: zero-gain features were unused by the fitted tree ensemble; nonzero gain is not causal evidence.
+Suggested follow-up based on these results: keep persistence as the decision benchmark; do not prefer XGBoost for Potato 7-day while it loses on validation and test; use validation-only ablations for the zero-gain calendar/count/category columns and the highly dominant, correlated same-day Min/Modal/Max prices; test recency-aware training and seasonal-naive comparisons for long horizons; and run expanding-window walk-forward evaluation before treating one holdout period as representative. Keep the final test period untouched during those choices.

@@ -1,0 +1,100 @@
+CROPWISE MARKET DATA CONTINUITY INVESTIGATION
+As of: 2026-11-27
+Stale threshold: more than 30 days (inclusive age boundary uses the configured freshness rule)
+EXECUTIVE SUMMARY
+The existing refresh-monitoring report lists 6 stale exact series. 6 remain stale after recalculating age from cleaned records as of this report date.
+Classifications: {'Possible market-label transition': 5, 'Confirmed source reporting gap': 1}.
+This is a read-only comparison of the monitoring report, cleaned history, archived raw API exports, refresh history, and refresh/preprocessing implementation.
+APMC and non-APMC labels are never combined or treated as equivalent.
+A 'confirmed source reporting gap' refers only to absence in available exact-date API responses, not permanent provider cessation.
+
+SOURCE / COLLECTION CONTEXT
+Monitoring reference: /home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/reports/data_refresh_monitoring_report.csv
+Raw files inspected by crop: {'potato': {'cleaned': ['mandi_prices_potato_cleaned.csv'], 'raw': ['mandi_prices_potato_20261125T055418455200Z.csv', 'mandi_prices_potato_20261126T062346192717Z.csv']}, 'tomato': {'cleaned': ['mandi_prices_tomato_cleaned.csv'], 'raw': ['mandi_prices_tomato_20261125T062941167126Z.csv', 'mandi_prices_tomato_20261126T062346195954Z.csv']}, 'onion': {'cleaned': ['mandi_prices_onion_cleaned.csv'], 'raw': ['mandi_prices_onion_20261125T063704642633Z.csv', 'mandi_prices_onion_20261126T062346198838Z.csv']}}
+Refresh-history attempts recorded: 3.
+Latest successful refresh: 2026-11-26T06:23:33.158066+00:00; days requested=14; fetched=37; accepted=37; added=6; crops: onion: fetched=16, accepted=16, added=2, latest=2026-11-25; potato: fetched=9, accepted=9, added=1, latest=2026-11-25; tomato: fetched=12, accepted=12, added=3, latest=2026-11-25.
+2026-11-26T06:14:26.446107+00:00: status=failed; days=1; dry_run=True; API request failed after retries.
+The refresh client uses this exact generic message after retries are exhausted for either requests.Timeout or requests.ConnectionError; the recorded entry does not distinguish which occurred or provide endpoint/attempt detail.
+A later successful refresh followed the failed attempt; the logs do not connect that transient failure to the long-standing gaps.
+
+SIX STALE SERIES AND HISTORICAL REPORTING PATTERNS
+Onion / Bara Bazar (Posta Bazar) / Nasik — Possible market-label transition
+  Cleaned: 1962 observations on 1962 dates, 2017-04-01 to 2025-11-04; age=388d; last 30/60/90 days=0/0/0.
+  Reporting intervals: median 1.0 days; 90th percentile 3.0 days; maximum 103 days; gaps >7d=11, >30d=3; missing calendar days between observations=1178.
+  Modal price range: ₹600.00–₹7,000.00; median ₹2,050.00.
+  Raw exact-series history: 1963 rows, 2017-04-01 to 2025-11-04; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: Bara Bazar (Posta Bazar) APMC; observations=206.0; coverage=2025-11-01 to 2026-11-25; modal range=1400.0–5100.0; same-date overlap=3, identical modal prices=3.
+  Other exact labels for same crop/variety: Bara Bazar (Posta Bazar) APMC [2025-11-01..2026-11-25; fresh=True].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: A same-crop/variety market label with an APMC suffix has later observations. This temporal pattern does not establish physical-market equivalence.
+  Recommended action: Continue exact-label collection and monitor both labels; do not merge. Exclude this stale exact series from new experiments until recent exact-label observations return.
+Onion / Bara Bazar (Posta Bazar) / Other — Possible market-label transition
+  Cleaned: 3094 observations on 3094 dates, 2008-10-15 to 2025-10-20; age=403d; last 30/60/90 days=0/0/0.
+  Reporting intervals: median 1.0 days; 90th percentile 2.0 days; maximum 225 days; gaps >7d=53, >30d=19; missing calendar days between observations=3121.
+  Modal price range: ₹500.00–₹6,800.00; median ₹1,550.00.
+  Raw exact-series history: 3096 rows, 2008-10-15 to 2025-10-20; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: Bara Bazar (Posta Bazar) APMC; observations=197.0; coverage=2025-11-18 to 2026-11-25; modal range=1000.0–5100.0; same-date overlap=0, identical modal prices=0.
+  Other exact labels for same crop/variety: Bara Bazar (Posta Bazar) APMC [2025-11-18..2026-11-25; fresh=True].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: A same-crop/variety market label with an APMC suffix has later observations. This temporal pattern does not establish physical-market equivalence.
+  Recommended action: Continue exact-label collection and monitor both labels; do not merge. Exclude this stale exact series from new experiments until recent exact-label observations return.
+Potato / Bara Bazar (Posta Bazar) / Jyoti — Possible market-label transition
+  Cleaned: 2134 observations on 2134 dates, 2009-11-06 to 2025-11-03; age=389d; last 30/60/90 days=0/0/0.
+  Reporting intervals: median 1.0 days; 90th percentile 3.0 days; maximum 1018 days; gaps >7d=20, >30d=8; missing calendar days between observations=3708.
+  Modal price range: ₹215.00–₹3,920.00; median ₹1,405.00.
+  Raw exact-series history: 2137 rows, 2009-11-06 to 2025-11-03; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: Bara Bazar (Posta Bazar) APMC; observations=158.0; coverage=2025-11-01 to 2026-11-25; modal range=840.0–1560.0; same-date overlap=2, identical modal prices=2.
+  Other exact labels for same crop/variety: Bara Bazar (Posta Bazar) APMC [2025-11-01..2026-11-25; fresh=True].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: A same-crop/variety market label with an APMC suffix has later observations. This temporal pattern does not establish physical-market equivalence.
+  Recommended action: Continue exact-label collection and monitor both labels; do not merge. Exclude this stale exact series from new experiments until recent exact-label observations return.
+Potato / Bara Bazar (Posta Bazar) / Other — Possible market-label transition
+  Cleaned: 2649 observations on 2649 dates, 2008-10-15 to 2025-10-10; age=413d; last 30/60/90 days=0/0/0.
+  Reporting intervals: median 1.0 days; 90th percentile 3.0 days; maximum 631 days; gaps >7d=41, >30d=11; missing calendar days between observations=3556.
+  Modal price range: ₹290.00–₹3,200.00; median ₹1,000.00.
+  Raw exact-series history: 2674 rows, 2008-10-15 to 2025-10-10; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: Bara Bazar (Posta Bazar) APMC; observations=116.0; coverage=2025-12-04 to 2026-10-14; modal range=560.0–1650.0; same-date overlap=0, identical modal prices=0.
+  Other exact labels for same crop/variety: Bara Bazar (Posta Bazar) APMC [2025-12-04..2026-10-14; fresh=False].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: A same-crop/variety market label with an APMC suffix has later observations. This temporal pattern does not establish physical-market equivalence.
+  Recommended action: Continue exact-label collection and monitor both labels; do not merge. Exclude this stale exact series from new experiments until recent exact-label observations return.
+Potato / Bara Bazar (Posta Bazar) APMC / Other — Confirmed source reporting gap
+  Cleaned: 116 observations on 116 dates, 2025-12-04 to 2026-10-14; age=44d; last 30/60/90 days=0/10/15.
+  Reporting intervals: median 1.0 days; 90th percentile 4.0 days; maximum 84 days; gaps >7d=1, >30d=1; missing calendar days between observations=199.
+  Modal price range: ₹560.00–₹1,650.00; median ₹850.00.
+  Raw exact-series history: 116 rows, 2025-12-04 to 2026-10-14; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: none; observations=n/a; coverage=None to None; modal range=nan–nan; same-date overlap=0, identical modal prices=0.
+  Other exact labels for same crop/variety: Bara Bazar (Posta Bazar) [2008-10-15..2025-10-10; fresh=False].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: No exact-series rows appear in the available recent raw API response window; this confirms a gap in collected source records for that window, not permanent cessation by the source.
+  Recommended action: Continue scheduled collection and monitor exact-label responses; investigate source coverage if the gap persists. Exclude from new experiments until sufficient recent exact-label observations return.
+Tomato / Sealdah Koley Market / Other — Possible market-label transition
+  Cleaned: 4721 observations on 4721 dates, 2008-10-15 to 2025-11-05; age=387d; last 30/60/90 days=0/0/0.
+  Reporting intervals: median 1.0 days; 90th percentile 2.0 days; maximum 67 days; gaps >7d=22, >30d=3; missing calendar days between observations=1510.
+  Modal price range: ₹200.00–₹12,000.00; median ₹2,200.00.
+  Raw exact-series history: 4746 rows, 2008-10-15 to 2025-11-05; rows after cleaned end=0; valid FAQ/numeric rows after end=0; rows in recent raw window=0.
+  APMC comparison: Sealdah Koley Market APMC; observations=290.0; coverage=2025-11-02 to 2026-11-25; modal range=1400.0–6000.0; same-date overlap=3, identical modal prices=3.
+  Other exact labels for same crop/variety: Sealdah Koley Market APMC [2025-11-02..2026-11-25; fresh=True].
+  Raw versus cleaned: 0 raw rows occur after the cleaned end; 0 are FAQ with numeric min/modal/max prices; recent-window raw rows for exact key=0.
+  Assessment: A same-crop/variety market label with an APMC suffix has later observations. This temporal pattern does not establish physical-market equivalence.
+  Recommended action: Continue exact-label collection and monitor both labels; do not merge. Exclude this stale exact series from new experiments until recent exact-label observations return.
+
+VERIFIED FINDINGS
+For each investigated key, the latest cleaned date matches the latest exact-key date in the archived raw exports. No newer exact-key raw rows were found, so the archives provide no evidence of later valid rows lost in preprocessing.
+The latest successful 14-day refresh returned records for all three crops, but its exact-key records are absent for these stale series. This is evidence about those returned API windows only.
+Three non-APMC/APMC pairs have 2–3 overlapping dates with identical modal prices. This is evidence of reporting-label overlap, not evidence that the physical markets are the same.
+One stale series is itself APMC-labelled: Potato / Bara Bazar (Posta Bazar) APMC / Other; its raw and cleaned latest date is 2026-10-14 and no recent-window rows are present.
+Refresh code filters to the requested State/District and Commodity, FAQ grade, and numeric price fields; preprocessing also excludes Onion / Red. No later exact-series raw rows exist in these exports to test whether those filters removed newer observations.
+
+HYPOTHESES AND LIMITATIONS
+The abrupt appearance of APMC-suffixed labels around the end of the older labels' reporting may reflect a source naming/reporting change. Matching names, overlapping dates, and equal prices make this plausible for some series, but they do not establish physical-market identity or continuity.
+Raw snapshots are finite exports; absence from these records establishes absence only in those collected response windows. There is no provider-side market metadata or collection trace sufficient to prove why a label stopped appearing.
+The failed attempt can be narrowed to retry exhaustion after a requests timeout or connection error because those are the client branches producing the recorded generic message; the log cannot distinguish between them.
+No series is automatically removed from existing models. Recommendations to defer new experiments concern use of stale exact-label data only.
+
+RECOMMENDED NEXT STEPS
+Ask the data provider for market-code/label change history and whether the APMC suffix denotes a separate reporting entity.
+Capture per-crop API request outcome and safe error category (timeout, connection failure, HTTP status) in future refresh history while continuing to redact credentials.
+Run a controlled recent-window fetch and inspect raw records, grades, and accepted counts by exact market/variety before attributing gaps to preprocessing.
+Keep each exact label separate until independent source documentation confirms an identity mapping.
+No cleaned data, model, registry, prediction logic, or application behavior was changed.

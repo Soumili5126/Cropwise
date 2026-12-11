@@ -1,0 +1,154 @@
+APMC TRAINING DATA ELIGIBILITY AUDIT
+
+Method: counts are traced from cleaned observations to existing engineered features, exact-date prepared targets,
+the shared chronological split, and the model trainer's eligibility filtering. Source CSVs are read-only.
+Minimum chronological training rows required by train_models.py: 30.
+
+PIPELINE FINDING
+The model trainer intentionally excludes every market whose label contains 'APMC' (case-insensitive).
+The chronological split is calculated first on the crop's complete prepared dataset. These five APMC series
+also have zero chronological training rows because their target-aligned observations occur after the global
+training window and fall in later validation/test date ranges. The APMC eligibility filter is an additional
+independent exclusion before model fitting; target alignment itself is not the cause of the zero train count.
+Current target rows are rebuilt in memory from current feature CSVs. Saved training CSV counts are reported
+separately because automated refresh does not regenerate those files, so they can lag recently refreshed features.
+
+PER-SERIES AND HORIZON COUNTS
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 1-day
+  Raw observations: 206 across 206 unique dates; 2025-11-01 to 2026-11-25
+  Exact 1-day target matches: 125 (no exact target: 81)
+  Rows after feature generation: 206
+  Current in-memory target rows: 125
+  Existing saved training CSV rows: 125 (latest date 2026-11-19)
+  Chronological rows: train=0, validation=0, test=125; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 125
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-02-05).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Onion / Bara Bazar (Posta Bazar) APMC / Nasik / 7-day
+  Raw observations: 206 across 206 unique dates; 2025-11-01 to 2026-11-25
+  Exact 7-day target matches: 138 (no exact target: 68)
+  Rows after feature generation: 206
+  Current in-memory target rows: 138
+  Existing saved training CSV rows: 137 (latest date 2026-11-13)
+  Chronological rows: train=0, validation=0, test=138; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 138
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-01-04).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 1-day
+  Raw observations: 197 across 197 unique dates; 2025-11-18 to 2026-11-25
+  Exact 1-day target matches: 128 (no exact target: 69)
+  Rows after feature generation: 197
+  Current in-memory target rows: 128
+  Existing saved training CSV rows: 128 (latest date 2026-11-19)
+  Chronological rows: train=0, validation=0, test=128; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 128
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-02-05).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Onion / Bara Bazar (Posta Bazar) APMC / Other / 7-day
+  Raw observations: 197 across 197 unique dates; 2025-11-18 to 2026-11-25
+  Exact 7-day target matches: 143 (no exact target: 54)
+  Rows after feature generation: 197
+  Current in-memory target rows: 143
+  Existing saved training CSV rows: 142 (latest date 2026-11-13)
+  Chronological rows: train=0, validation=0, test=143; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 143
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-01-04).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 1-day
+  Raw observations: 158 across 158 unique dates; 2025-11-01 to 2026-11-25
+  Exact 1-day target matches: 96 (no exact target: 62)
+  Rows after feature generation: 158
+  Current in-memory target rows: 96
+  Existing saved training CSV rows: 96 (latest date 2026-11-19)
+  Chronological rows: train=0, validation=0, test=96; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 96
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-08-05).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Potato / Bara Bazar (Posta Bazar) APMC / Jyoti / 7-day
+  Raw observations: 158 across 158 unique dates; 2025-11-01 to 2026-11-25
+  Exact 7-day target matches: 102 (no exact target: 56)
+  Rows after feature generation: 158
+  Current in-memory target rows: 102
+  Existing saved training CSV rows: 101 (latest date 2026-11-16)
+  Chronological rows: train=0, validation=0, test=102; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 102
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-06-12).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 1-day
+  Raw observations: 116 across 116 unique dates; 2025-12-04 to 2026-10-14
+  Exact 1-day target matches: 61 (no exact target: 55)
+  Rows after feature generation: 116
+  Current in-memory target rows: 61
+  Existing saved training CSV rows: 61 (latest date 2026-10-13)
+  Chronological rows: train=0, validation=0, test=61; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 61
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-08-05).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Potato / Bara Bazar (Posta Bazar) APMC / Other / 7-day
+  Raw observations: 116 across 116 unique dates; 2025-12-04 to 2026-10-14
+  Exact 7-day target matches: 67 (no exact target: 49)
+  Rows after feature generation: 116
+  Current in-memory target rows: 67
+  Existing saved training CSV rows: 67 (latest date 2026-10-06)
+  Chronological rows: train=0, validation=0, test=67; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 67
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2021-06-12).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Tomato / Sealdah Koley Market APMC / Other / 1-day
+  Raw observations: 290 across 290 unique dates; 2025-11-02 to 2026-11-25
+  Exact 1-day target matches: 225 (no exact target: 65)
+  Rows after feature generation: 290
+  Current in-memory target rows: 225
+  Existing saved training CSV rows: 220 (latest date 2026-11-19)
+  Chronological rows: train=0, validation=0, test=225; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 225
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2022-02-28).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+Tomato / Sealdah Koley Market APMC / Other / 7-day
+  Raw observations: 290 across 290 unique dates; 2025-11-02 to 2026-11-25
+  Exact 7-day target matches: 221 (no exact target: 69)
+  Rows after feature generation: 290
+  Current in-memory target rows: 221
+  Existing saved training CSV rows: 218 (latest date 2026-11-17)
+  Chronological rows: train=0, validation=0, test=221; purged train=0, purged validation=0
+  Rows after split (train + validation + test): 221
+  Rows after model eligibility: 0
+  30-row training threshold satisfied: no
+  Registry eligible: no
+  Split explanation: All target-aligned observations fall after the chronological training window (validation boundary 2022-03-14).
+  Model eligibility explanation: Training code explicitly excludes APMC-labelled markets before model fitting; this exact pair is also absent from registry eligibility.
+
+CONCLUSION
+All five combinations have more than 30 raw observations and many exact future-date matches, but none has
+a row in the current chronological training partition. Each also fails the trainer's explicit APMC-label
+eligibility rule and is absent from the current model registry. They are candidates for separate model
+development only after a separately designed APMC training/evaluation policy is approved. Keep each exact
+market label separate, retain chronological evaluation, and do not infer equivalence with non-APMC markets.
+No model was trained and no datasets or registry entries were changed.

@@ -1,0 +1,59 @@
+CROPWISE PREPARED TRAINING DATA SYNCHRONIZATION
+Run date: 2026-11-27
+
+Summary
+-------
+All six prepared horizon datasets were regenerated from the current
+datasets/processed/features/ CSVs using the existing
+ml_engine.dataset_preparation.prepare_training_data logic. No target logic,
+feature engineering, model, registry, prediction, raw, or cleaned data was
+changed. Exact commodity, market, and variety labels remain separate.
+
+Before regeneration, every existing prepared CSV was copied to:
+datasets/processed/training/backups/pre_sync_20261127T102257Z/
+
+Pre-regeneration comparison
+---------------------------
+The expected data was rebuilt in memory and compared by exact observation key
+(Arrival_Date, Commodity, Market, Variety) and target value. There were no
+extra saved keys or target-value mismatches. Three files were missing 11 rows:
+
+File                         Old rows  New rows  Added rows  Missing target keys
+potato_1_day_training.csv       3307      3307          0  none
+potato_7_day_training.csv       3612      3613          1  2026-11-18 | Bara Bazar (Posta Bazar) APMC | Jyoti
+tomato_1_day_training.csv       4114      4119          5  2026-11-12, 2026-11-13, 2026-11-20, 2026-11-21, 2026-11-24 | Sealdah Koley Market APMC | Other
+tomato_7_day_training.csv       4020      4023          3  2026-11-13, 2026-11-14, 2026-11-18 | Sealdah Koley Market APMC | Other
+onion_1_day_training.csv        4012      4012          0  none
+onion_7_day_training.csv        4376      4378          2  2026-11-18 | Bara Bazar (Posta Bazar) APMC | Nasik; 2026-11-18 | Bara Bazar (Posta Bazar) APMC | Other
+
+The eleven missing target rows are the expected result of newer observations
+being present in cleaned/features data while the previously saved horizon
+files were not refreshed. All previously saved rows matched current generated
+targets. This is consistent with the November 26 refresh history, which records
+six new observations and updates to cleaned and feature files.
+
+Post-regeneration validation
+----------------------------
+All six files match a fresh in-memory regeneration across all columns and rows.
+Each has zero duplicate Arrival_Date/Commodity/Market/Variety keys and zero
+missing target values. Exact target-date alignment against feature history,
+historical-feature recomputation, chronological ordering, same-date grouping,
+horizon embargo, and input leakage checks passed in the existing model
+readiness validator. Missing historical feature cells remain where the required
+past observations do not exist; no values were filled or fabricated.
+
+Experimental readiness
+----------------------
+Tomato / Sealdah Koley Market APMC / Other / 1-day remains eligible for
+experimental evaluation: 156 train, 33 validation, 34 test rows. Its 7-day
+horizon remains ineligible because validation has 29 rows, below the 30-row
+minimum (151 train, 29 validation, 34 test). Both use exact series keys and
+pass the target alignment, date grouping, and horizon embargo checks. No model
+was trained or promoted.
+
+Generated reports
+-----------------
+datasets/processed/training/audit_report.txt
+datasets/processed/training/model_readiness_report.txt
+ml_engine/evaluation/reports/model_readiness_report.txt
+ml_engine/evaluation/reports/model_readiness_report.csv

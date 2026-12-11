@@ -1,0 +1,26 @@
+[Unit]
+Description=Refresh crop mandi prices and reconcile forecasts
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=crop-price
+Group=crop-price
+WorkingDirectory=/opt/crop-price-prediction-ai
+EnvironmentFile=/etc/crop-price-prediction-ai/refresh.env
+Environment=PYTHONUNBUFFERED=1
+UMask=0077
+ExecStart=/opt/crop-price-prediction-ai/.venv/bin/python backend/manage.py refresh_mandi_data
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/crop-price-prediction-ai/datasets/raw
+ReadWritePaths=/opt/crop-price-prediction-ai/datasets/processed
+ReadWritePaths=/opt/crop-price-prediction-ai/backend
+
+StandardOutput=journal
+StandardError=journal
+TimeoutStartSec=45min

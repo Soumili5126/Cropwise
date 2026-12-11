@@ -1,0 +1,70 @@
+{
+  "analysis_date": "2026-12-11",
+  "conflict_free_valid_observations": 11088,
+  "crop": "Onion",
+  "district": "Hooghly",
+  "eligibility_candidates_reviewed": {
+    "1": 10,
+    "7": 10
+  },
+  "evaluation_partition": "test only; identical origin and target dates for all methods within exact series and horizon",
+  "limitations": [
+    "A series/horizon screen is not evidence of stable future forecast performance.",
+    "Evaluation dates are sparse market observations with exact calendar targets; no prices are imputed.",
+    "MAPE is unstable near zero and omitted for zero-valued actuals.",
+    "Pooled metrics can be dominated by series with more test dates; macro averages are also reported.",
+    "Error patterns are descriptive and do not establish causal effects of gaps or price moves."
+  ],
+  "methods": [
+    "persistence",
+    "training_median"
+  ],
+  "out_of_sample_forecasts_by_horizon": {
+    "1": 122,
+    "7": 118
+  },
+  "production_integration": false,
+  "selected_series": {
+    "1": [
+      {
+        "market_exact": "Champadanga APMC",
+        "variety_exact": "Nasik"
+      },
+      {
+        "market_exact": "Pandua APMC",
+        "variety_exact": "Dry F.A.Q."
+      },
+      {
+        "market_exact": "Sheoraphuly APMC",
+        "variety_exact": "Nasik"
+      }
+    ],
+    "7": [
+      {
+        "market_exact": "Champadanga APMC",
+        "variety_exact": "Nasik"
+      },
+      {
+        "market_exact": "Pandua APMC",
+        "variety_exact": "Dry F.A.Q."
+      },
+      {
+        "market_exact": "Sheoraphuly APMC",
+        "variety_exact": "Nasik"
+      }
+    ]
+  },
+  "selected_series_by_horizon": {
+    "1": 3,
+    "7": 3
+  },
+  "selection_policy": {
+    "eligibility_source": "Phase 4.8 one-day/seven-day qualification report; exact target matches and 70/15/15 chronological splits with horizon embargo",
+    "max_days_since_latest_observation": 30,
+    "max_largest_historical_gap_days": 60,
+    "min_post_embargo_test_rows": 30,
+    "selection_uses_test_performance": false
+  },
+  "source_observations": 11100,
+  "weather_or_arrivals_used": false
+}

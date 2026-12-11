@@ -1,0 +1,173 @@
+arrival_date,market_exact,variety_exact,conflict_record_count,Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+01/02/2025,Bethuadahari,Dry F.A.Q.,2,01/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2725,2500,2600,West Bengal,Dry F.A.Q.
+01/02/2025,Bethuadahari,Dry F.A.Q.,2,01/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2700,2800,West Bengal,Dry F.A.Q.
+01/02/2025,Karimpur,Nasik,2,01/02/2025,Onion,23,Nadia,FAQ,Karimpur,3100,2900,3000,West Bengal,Nasik
+01/02/2025,Karimpur,Nasik,2,01/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+01/03/2025,Bethuadahari,Dry F.A.Q.,2,01/03/2025,Onion,23,Nadia,FAQ,Bethuadahari,3125,2900,3000,West Bengal,Dry F.A.Q.
+01/03/2025,Bethuadahari,Dry F.A.Q.,2,01/03/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2850,2700,2775,West Bengal,Dry F.A.Q.
+02/02/2025,Bethuadahari,Dry F.A.Q.,2,02/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3000,2700,2800,West Bengal,Dry F.A.Q.
+02/02/2025,Bethuadahari,Dry F.A.Q.,2,02/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2800,2450,2550,West Bengal,Dry F.A.Q.
+02/02/2025,Karimpur,Nasik,2,02/02/2025,Onion,23,Nadia,FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+02/02/2025,Karimpur,Nasik,2,02/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+02/02/2025,Nadia,Other,2,02/02/2025,Onion,23,Nadia,FAQ,Nadia,3000,2700,2800,West Bengal,Other
+02/02/2025,Nadia,Other,2,02/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2675,2500,2600,West Bengal,Other
+02/03/2025,Bethuadahari,Dry F.A.Q.,2,02/03/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,3050,2800,2900,West Bengal,Dry F.A.Q.
+02/03/2025,Bethuadahari,Dry F.A.Q.,2,02/03/2025,Onion,23,Nadia,FAQ,Bethuadahari,3275,3000,3150,West Bengal,Dry F.A.Q.
+02/03/2025,Nadia,Other,2,02/03/2025,Onion,23,Nadia,FAQ,Nadia,3250,3000,3100,West Bengal,Other
+02/03/2025,Nadia,Other,2,02/03/2025,Onion,23,Nadia,Non-FAQ,Nadia,2950,2700,2825,West Bengal,Other
+03/02/2025,Bethuadahari,Dry F.A.Q.,2,03/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3000,2700,2800,West Bengal,Dry F.A.Q.
+03/02/2025,Bethuadahari,Dry F.A.Q.,2,03/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2750,2550,2600,West Bengal,Dry F.A.Q.
+03/02/2025,Karimpur,Nasik,2,03/02/2025,Onion,23,Nadia,FAQ,Karimpur,3100,2900,3000,West Bengal,Nasik
+03/02/2025,Karimpur,Nasik,2,03/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+03/02/2025,Nadia,Other,2,03/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2775,2500,2675,West Bengal,Other
+03/02/2025,Nadia,Other,2,03/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2650,2750,West Bengal,Other
+04/02/2025,Bethuadahari,Dry F.A.Q.,2,04/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2825,2650,2750,West Bengal,Dry F.A.Q.
+04/02/2025,Bethuadahari,Dry F.A.Q.,2,04/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3000,2800,2850,West Bengal,Dry F.A.Q.
+04/02/2025,Karimpur,Nasik,2,04/02/2025,Onion,23,Nadia,FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+04/02/2025,Karimpur,Nasik,2,04/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+04/02/2025,Nadia,Other,2,04/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2750,2500,2600,West Bengal,Other
+04/02/2025,Nadia,Other,2,04/02/2025,Onion,23,Nadia,FAQ,Nadia,2975,2800,2850,West Bengal,Other
+05/02/2025,Bethuadahari,Dry F.A.Q.,2,05/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2725,2600,2700,West Bengal,Dry F.A.Q.
+05/02/2025,Bethuadahari,Dry F.A.Q.,2,05/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2850,2700,2800,West Bengal,Dry F.A.Q.
+05/02/2025,Nadia,Other,2,05/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2800,2850,West Bengal,Other
+05/02/2025,Nadia,Other,2,05/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2650,2500,2550,West Bengal,Other
+06/02/2025,Bethuadahari,Dry F.A.Q.,2,06/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2925,2800,2875,West Bengal,Dry F.A.Q.
+06/02/2025,Bethuadahari,Dry F.A.Q.,2,06/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2825,2700,2750,West Bengal,Dry F.A.Q.
+06/02/2025,Karimpur,Nasik,2,06/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+06/02/2025,Karimpur,Nasik,2,06/02/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+06/02/2025,Nadia,Other,2,06/02/2025,Onion,23,Nadia,FAQ,Nadia,3150,2900,3000,West Bengal,Other
+06/02/2025,Nadia,Other,2,06/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2825,2700,2750,West Bengal,Other
+07/02/2025,Bethuadahari,Dry F.A.Q.,2,07/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2875,2700,2800,West Bengal,Dry F.A.Q.
+07/02/2025,Bethuadahari,Dry F.A.Q.,2,07/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2575,2500,2525,West Bengal,Dry F.A.Q.
+07/02/2025,Karimpur,Nasik,2,07/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2700,2500,2600,West Bengal,Nasik
+07/02/2025,Karimpur,Nasik,2,07/02/2025,Onion,23,Nadia,FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+07/02/2025,Nadia,Other,2,07/02/2025,Onion,23,Nadia,FAQ,Nadia,3175,2800,2900,West Bengal,Other
+07/02/2025,Nadia,Other,2,07/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2625,2500,2575,West Bengal,Other
+07/04/2025,Bethuadahari,Nasik,2,07/04/2025,Onion,23,Nadia,FAQ,Bethuadahari,2900,2800,2850,West Bengal,Nasik
+07/04/2025,Bethuadahari,Nasik,2,07/04/2025,Onion,23,Nadia,FAQ,Bethuadahari,2200,2100,2150,West Bengal,Nasik
+08/02/2025,Bethuadahari,Dry F.A.Q.,2,08/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2825,2600,2700,West Bengal,Dry F.A.Q.
+08/02/2025,Bethuadahari,Dry F.A.Q.,2,08/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2625,2500,2550,West Bengal,Dry F.A.Q.
+08/02/2025,Karimpur,Nasik,2,08/02/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+08/02/2025,Karimpur,Nasik,2,08/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+08/02/2025,Nadia,Other,2,08/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2725,2500,2600,West Bengal,Other
+08/02/2025,Nadia,Other,2,08/02/2025,Onion,23,Nadia,FAQ,Nadia,2825,2700,2750,West Bengal,Other
+09/02/2025,Bethuadahari,Dry F.A.Q.,2,09/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2725,2550,2600,West Bengal,Dry F.A.Q.
+09/02/2025,Bethuadahari,Dry F.A.Q.,2,09/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2850,2700,2750,West Bengal,Dry F.A.Q.
+09/02/2025,Karimpur,Nasik,2,09/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+09/02/2025,Karimpur,Nasik,2,09/02/2025,Onion,23,Nadia,FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+09/02/2025,Nadia,Other,2,09/02/2025,Onion,23,Nadia,FAQ,Nadia,3050,2800,2900,West Bengal,Other
+09/02/2025,Nadia,Other,2,09/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2750,2600,2700,West Bengal,Other
+10/02/2025,Bethuadahari,Dry F.A.Q.,2,10/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3125,2800,2900,West Bengal,Dry F.A.Q.
+10/02/2025,Bethuadahari,Dry F.A.Q.,2,10/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2825,2650,2750,West Bengal,Dry F.A.Q.
+10/02/2025,Karimpur,Nasik,2,10/02/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+10/02/2025,Karimpur,Nasik,2,10/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+10/02/2025,Nadia,Other,2,10/02/2025,Onion,23,Nadia,FAQ,Nadia,3125,3000,3000,West Bengal,Other
+10/02/2025,Nadia,Other,2,10/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2850,2700,2750,West Bengal,Other
+11/02/2025,Bethuadahari,Dry F.A.Q.,2,11/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2975,2800,2900,West Bengal,Dry F.A.Q.
+11/02/2025,Bethuadahari,Dry F.A.Q.,2,11/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2725,2600,2650,West Bengal,Dry F.A.Q.
+11/02/2025,Karimpur,Nasik,2,11/02/2025,Onion,23,Nadia,FAQ,Karimpur,2700,2500,2600,West Bengal,Nasik
+11/02/2025,Karimpur,Nasik,2,11/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2550,2450,2500,West Bengal,Nasik
+11/02/2025,Nadia,Other,2,11/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2725,2600,2650,West Bengal,Other
+11/02/2025,Nadia,Other,2,11/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2800,2850,West Bengal,Other
+12/02/2025,Bethuadahari,Dry F.A.Q.,2,12/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2800,2875,West Bengal,Dry F.A.Q.
+12/02/2025,Bethuadahari,Dry F.A.Q.,2,12/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2750,2600,2650,West Bengal,Dry F.A.Q.
+12/02/2025,Karimpur,Nasik,2,12/02/2025,Onion,23,Nadia,FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+12/02/2025,Karimpur,Nasik,2,12/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2700,2500,2600,West Bengal,Nasik
+12/02/2025,Nadia,Other,2,12/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2775,2600,2650,West Bengal,Other
+12/02/2025,Nadia,Other,2,12/02/2025,Onion,23,Nadia,FAQ,Nadia,2950,2800,2875,West Bengal,Other
+13/02/2025,Bethuadahari,Dry F.A.Q.,2,13/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3050,2900,2975,West Bengal,Dry F.A.Q.
+13/02/2025,Bethuadahari,Dry F.A.Q.,2,13/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2875,2700,2800,West Bengal,Dry F.A.Q.
+13/02/2025,Karimpur,Nasik,2,13/02/2025,Onion,23,Nadia,FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+13/02/2025,Karimpur,Nasik,2,13/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2700,2500,2600,West Bengal,Nasik
+13/02/2025,Nadia,Other,2,13/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2800,2850,West Bengal,Other
+13/02/2025,Nadia,Other,2,13/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2775,2600,2700,West Bengal,Other
+14/02/2025,Bethuadahari,Dry F.A.Q.,2,14/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2700,2800,West Bengal,Dry F.A.Q.
+14/02/2025,Bethuadahari,Dry F.A.Q.,2,14/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2675,2500,2600,West Bengal,Dry F.A.Q.
+14/02/2025,Karimpur,Nasik,2,14/02/2025,Onion,23,Nadia,FAQ,Karimpur,2700,2500,2600,West Bengal,Nasik
+14/02/2025,Karimpur,Nasik,2,14/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2600,2400,2500,West Bengal,Nasik
+14/02/2025,Nadia,Other,2,14/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2825,2600,2700,West Bengal,Other
+14/02/2025,Nadia,Other,2,14/02/2025,Onion,23,Nadia,FAQ,Nadia,3125,2800,2900,West Bengal,Other
+15/02/2025,Bethuadahari,Dry F.A.Q.,2,15/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3100,2800,3000,West Bengal,Dry F.A.Q.
+15/02/2025,Bethuadahari,Dry F.A.Q.,2,15/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2775,2600,2700,West Bengal,Dry F.A.Q.
+15/02/2025,Karimpur,Nasik,2,15/02/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+15/02/2025,Karimpur,Nasik,2,15/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+15/02/2025,Nadia,Other,2,15/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2800,2850,West Bengal,Other
+15/02/2025,Nadia,Other,2,15/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2750,2600,2700,West Bengal,Other
+16/02/2025,Bethuadahari,Dry F.A.Q.,2,16/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,3325,3000,3200,West Bengal,Dry F.A.Q.
+16/02/2025,Bethuadahari,Dry F.A.Q.,2,16/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3425,3200,3300,West Bengal,Dry F.A.Q.
+16/02/2025,Karimpur,Nasik,2,16/02/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+16/02/2025,Karimpur,Nasik,2,16/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+16/02/2025,Nadia,Other,2,16/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,3300,3000,3200,West Bengal,Other
+16/02/2025,Nadia,Other,2,16/02/2025,Onion,23,Nadia,FAQ,Nadia,3650,3300,3500,West Bengal,Other
+17/02/2025,Bethuadahari,Dry F.A.Q.,2,17/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3250,3000,3100,West Bengal,Dry F.A.Q.
+17/02/2025,Bethuadahari,Dry F.A.Q.,2,17/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2925,2700,2800,West Bengal,Dry F.A.Q.
+17/02/2025,Karimpur,Nasik,2,17/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,3000,2800,2900,West Bengal,Nasik
+17/02/2025,Karimpur,Nasik,2,17/02/2025,Onion,23,Nadia,FAQ,Karimpur,3100,2900,3000,West Bengal,Nasik
+17/02/2025,Nadia,Other,2,17/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2825,2700,2750,West Bengal,Other
+17/02/2025,Nadia,Other,2,17/02/2025,Onion,23,Nadia,FAQ,Nadia,3200,3000,3125,West Bengal,Other
+18/01/2025,Nadia,Other,2,18/01/2025,Onion,23,Nadia,FAQ,Nadia,2875,2700,2800,West Bengal,Other
+18/01/2025,Nadia,Other,2,18/01/2025,Onion,23,Nadia,Non-FAQ,Nadia,2675,2550,2625,West Bengal,Other
+18/02/2025,Bethuadahari,Dry F.A.Q.,2,18/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3200,3000,3125,West Bengal,Dry F.A.Q.
+18/02/2025,Bethuadahari,Dry F.A.Q.,2,18/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,3075,2850,2950,West Bengal,Dry F.A.Q.
+18/02/2025,Karimpur,Nasik,2,18/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,3100,2900,3000,West Bengal,Nasik
+18/02/2025,Karimpur,Nasik,2,18/02/2025,Onion,23,Nadia,FAQ,Karimpur,3200,3000,3100,West Bengal,Nasik
+18/02/2025,Nadia,Other,2,18/02/2025,Onion,23,Nadia,FAQ,Nadia,3350,3100,3200,West Bengal,Other
+18/02/2025,Nadia,Other,2,18/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,3125,2900,3000,West Bengal,Other
+19/01/2025,Bethuadahari,Dry F.A.Q.,2,19/01/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2725,2500,2600,West Bengal,Dry F.A.Q.
+19/01/2025,Bethuadahari,Dry F.A.Q.,2,19/01/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2700,2800,West Bengal,Dry F.A.Q.
+19/01/2025,Nadia,Other,2,19/01/2025,Onion,23,Nadia,Non-FAQ,Nadia,2725,2450,2650,West Bengal,Other
+19/01/2025,Nadia,Other,2,19/01/2025,Onion,23,Nadia,FAQ,Nadia,2950,2700,2800,West Bengal,Other
+19/02/2025,Bethuadahari,Dry F.A.Q.,2,19/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,3100,2850,2975,West Bengal,Dry F.A.Q.
+19/02/2025,Bethuadahari,Dry F.A.Q.,2,19/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3425,3100,3200,West Bengal,Dry F.A.Q.
+19/02/2025,Nadia,Other,2,19/02/2025,Onion,23,Nadia,FAQ,Nadia,3500,3200,3400,West Bengal,Other
+19/02/2025,Nadia,Other,2,19/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,3250,3000,3125,West Bengal,Other
+20/02/2025,Bethuadahari,Dry F.A.Q.,2,20/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3250,3000,3100,West Bengal,Dry F.A.Q.
+20/02/2025,Bethuadahari,Dry F.A.Q.,2,20/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2925,2800,2900,West Bengal,Dry F.A.Q.
+20/02/2025,Nadia,Other,2,20/02/2025,Onion,23,Nadia,FAQ,Nadia,3425,3200,3300,West Bengal,Other
+20/02/2025,Nadia,Other,2,20/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,3250,3000,3100,West Bengal,Other
+21/02/2025,Bethuadahari,Dry F.A.Q.,2,21/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,3150,2950,3025,West Bengal,Dry F.A.Q.
+21/02/2025,Bethuadahari,Dry F.A.Q.,2,21/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2950,2800,2850,West Bengal,Dry F.A.Q.
+21/02/2025,Karimpur,Nasik,2,21/02/2025,Onion,23,Nadia,FAQ,Karimpur,3500,3400,3450,West Bengal,Nasik
+21/02/2025,Karimpur,Nasik,2,21/02/2025,Onion,23,Nadia,Non-FAQ,Karimpur,3400,3200,3300,West Bengal,Nasik
+21/02/2025,Nadia,Other,2,21/02/2025,Onion,23,Nadia,FAQ,Nadia,3450,3200,3300,West Bengal,Other
+21/02/2025,Nadia,Other,2,21/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,3250,3000,3125,West Bengal,Other
+21/05/2025,Nadia,Local,2,21/05/2025,Onion,23,Nadia,FAQ,Nadia,1800,1700,1750,West Bengal,Local
+21/05/2025,Nadia,Local,2,21/05/2025,Onion,23,Nadia,FAQ,Nadia,2000,1900,1950,West Bengal,Local
+22/02/2025,Bethuadahari,Dry F.A.Q.,2,22/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2750,2600,2650,West Bengal,Dry F.A.Q.
+22/02/2025,Bethuadahari,Dry F.A.Q.,2,22/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2700,2800,West Bengal,Dry F.A.Q.
+22/02/2025,Nadia,Other,2,22/02/2025,Onion,23,Nadia,FAQ,Nadia,3125,2800,2925,West Bengal,Other
+22/02/2025,Nadia,Other,2,22/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2825,2600,2750,West Bengal,Other
+23/01/2025,Bethuadahari,Dry F.A.Q.,2,23/01/2025,Onion,23,Nadia,FAQ,Bethuadahari,2800,2650,2750,West Bengal,Dry F.A.Q.
+23/01/2025,Bethuadahari,Dry F.A.Q.,2,23/01/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2600,2400,2525,West Bengal,Dry F.A.Q.
+23/02/2025,Bethuadahari,Dry F.A.Q.,2,23/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2750,2550,2625,West Bengal,Dry F.A.Q.
+23/02/2025,Bethuadahari,Dry F.A.Q.,2,23/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2525,2400,2450,West Bengal,Dry F.A.Q.
+23/02/2025,Nadia,Other,2,23/02/2025,Onion,23,Nadia,FAQ,Nadia,2750,2600,2650,West Bengal,Other
+23/02/2025,Nadia,Other,2,23/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2625,2500,2550,West Bengal,Other
+24/02/2025,Bethuadahari,Dry F.A.Q.,2,24/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2675,2600,2625,West Bengal,Dry F.A.Q.
+24/02/2025,Bethuadahari,Dry F.A.Q.,2,24/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2550,2475,2525,West Bengal,Dry F.A.Q.
+24/02/2025,Nadia,Other,2,24/02/2025,Onion,23,Nadia,FAQ,Nadia,2675,2600,2625,West Bengal,Other
+24/02/2025,Nadia,Other,2,24/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2625,2450,2525,West Bengal,Other
+25/02/2025,Bethuadahari,Dry F.A.Q.,2,25/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2650,2500,2550,West Bengal,Dry F.A.Q.
+25/02/2025,Bethuadahari,Dry F.A.Q.,2,25/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2700,2800,West Bengal,Dry F.A.Q.
+25/02/2025,Nadia,Other,2,25/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2600,2525,2550,West Bengal,Other
+25/02/2025,Nadia,Other,2,25/02/2025,Onion,23,Nadia,FAQ,Nadia,2925,2750,2850,West Bengal,Other
+26/02/2025,Bethuadahari,Dry F.A.Q.,2,26/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2925,2600,2800,West Bengal,Dry F.A.Q.
+26/02/2025,Bethuadahari,Dry F.A.Q.,2,26/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2625,2400,2500,West Bengal,Dry F.A.Q.
+26/02/2025,Nadia,Other,2,26/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2675,2500,2600,West Bengal,Other
+26/02/2025,Nadia,Other,2,26/02/2025,Onion,23,Nadia,FAQ,Nadia,2825,2600,2700,West Bengal,Other
+27/01/2025,Karimpur,Nasik,2,27/01/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+27/01/2025,Karimpur,Nasik,2,27/01/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+27/01/2025,Nadia,Other,2,27/01/2025,Onion,23,Nadia,FAQ,Nadia,2950,2675,2800,West Bengal,Other
+27/01/2025,Nadia,Other,2,27/01/2025,Onion,23,Nadia,Non-FAQ,Nadia,2750,2400,2600,West Bengal,Other
+27/02/2025,Bethuadahari,Dry F.A.Q.,2,27/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2550,2400,2500,West Bengal,Dry F.A.Q.
+27/02/2025,Bethuadahari,Dry F.A.Q.,2,27/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2950,2600,2800,West Bengal,Dry F.A.Q.
+27/02/2025,Nadia,Other,2,27/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2425,2300,2350,West Bengal,Other
+27/02/2025,Nadia,Other,2,27/02/2025,Onion,23,Nadia,FAQ,Nadia,2625,2500,2575,West Bengal,Other
+28/02/2025,Bethuadahari,Dry F.A.Q.,2,28/02/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2525,2400,2500,West Bengal,Dry F.A.Q.
+28/02/2025,Bethuadahari,Dry F.A.Q.,2,28/02/2025,Onion,23,Nadia,FAQ,Bethuadahari,2750,2600,2650,West Bengal,Dry F.A.Q.
+28/02/2025,Nadia,Other,2,28/02/2025,Onion,23,Nadia,Non-FAQ,Nadia,2125,2000,2050,West Bengal,Other
+28/02/2025,Nadia,Other,2,28/02/2025,Onion,23,Nadia,FAQ,Nadia,2425,2200,2300,West Bengal,Other
+30/01/2025,Karimpur,Nasik,2,30/01/2025,Onion,23,Nadia,Non-FAQ,Karimpur,2800,2600,2700,West Bengal,Nasik
+30/01/2025,Karimpur,Nasik,2,30/01/2025,Onion,23,Nadia,FAQ,Karimpur,2900,2700,2800,West Bengal,Nasik
+31/01/2025,Bethuadahari,Dry F.A.Q.,2,31/01/2025,Onion,23,Nadia,FAQ,Bethuadahari,3150,2800,2900,West Bengal,Dry F.A.Q.
+31/01/2025,Bethuadahari,Dry F.A.Q.,2,31/01/2025,Onion,23,Nadia,Non-FAQ,Bethuadahari,2875,2625,2750,West Bengal,Dry F.A.Q.

@@ -1,0 +1,365 @@
+{
+  "final_test_used_for_new_model_selection": false,
+  "mae_rmse_implementation": "All metrics use ml_engine.models.train_models.calculate_metrics.",
+  "historical_feature_rule": "Feature source uses prior observations only: shifted lags and rolling windows are closed-left; same-day prices are available at the observation time. Raw Arrival_Date and target columns are excluded.",
+  "experiments": [
+    {
+      "crop": "potato",
+      "horizon_days": 1,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 503,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 347,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 402,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 341,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 294,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    },
+    {
+      "crop": "potato",
+      "horizon_days": 7,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 550,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 369,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 409,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 357,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 301,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    },
+    {
+      "crop": "tomato",
+      "horizon_days": 1,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 617,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 559,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 428,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 456,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 467,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    },
+    {
+      "crop": "tomato",
+      "horizon_days": 7,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 598,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 541,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 414,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 450,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 453,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    },
+    {
+      "crop": "onion",
+      "horizon_days": 1,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 564,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 446,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 624,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 460,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 345,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    },
+    {
+      "crop": "onion",
+      "horizon_days": 7,
+      "validation_models_share_same_rows": true,
+      "validation_observation_count": 609,
+      "all_ablation_variants_share_same_rows": true,
+      "seasonal_comparison_models_share_same_rows": true,
+      "seasonal_comparison_observation_count": 484,
+      "target_and_raw_date_excluded_from_model_inputs": true,
+      "walk_forward_folds": [
+        {
+          "fold": 1,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 666,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 2,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 491,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        },
+        {
+          "fold": 3,
+          "same_observation_count_for_all_models": true,
+          "observation_count": 378,
+          "chronological_order": true,
+          "training_target_embargo_respected": true,
+          "validation_targets_end_before_final_test": true
+        }
+      ]
+    }
+  ],
+  "all_checks_pass": true,
+  "potato_1_day_fold_2_diagnosis": {
+    "fold": 2,
+    "train_dates": [
+      "2008-10-16",
+      "2019-11-22"
+    ],
+    "validation_dates": [
+      "2019-11-25",
+      "2021-11-25"
+    ],
+    "train_rows": 1864,
+    "comparable_validation_rows": 341,
+    "model_parameters": {
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "same_evaluation_rows_as_baselines": true,
+    "training_modal_price_range": [
+      215.0,
+      2060.0
+    ],
+    "validation_modal_price_range": [
+      540.0,
+      3920.0
+    ],
+    "jyoti_rows": 223,
+    "jyoti_mae": 206.1014708104155,
+    "jyoti_max_absolute_error": 2007.6783447265625,
+    "top_absolute_errors": [
+      {
+        "date": "2020-11-30",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3920.0,
+        "next_observed_target_price": 3920.0,
+        "prediction": 1912.3216552734375,
+        "absolute_error": 2007.6783447265625
+      },
+      {
+        "date": "2020-11-19",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3620.0,
+        "next_observed_target_price": 3680.0,
+        "prediction": 1926.6561279296875,
+        "absolute_error": 1753.3438720703125
+      },
+      {
+        "date": "2020-11-17",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3500.0,
+        "next_observed_target_price": 3640.0,
+        "prediction": 1923.569580078125,
+        "absolute_error": 1716.430419921875
+      },
+      {
+        "date": "2020-11-18",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3640.0,
+        "next_observed_target_price": 3620.0,
+        "prediction": 1926.6561279296875,
+        "absolute_error": 1693.3438720703125
+      },
+      {
+        "date": "2020-11-10",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3500.0,
+        "next_observed_target_price": 3480.0,
+        "prediction": 1923.569580078125,
+        "absolute_error": 1556.430419921875
+      },
+      {
+        "date": "2020-12-02",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3460.0,
+        "next_observed_target_price": 3440.0,
+        "prediction": 1913.109130859375,
+        "absolute_error": 1526.890869140625
+      },
+      {
+        "date": "2020-11-02",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3400.0,
+        "next_observed_target_price": 3400.0,
+        "prediction": 1924.3302001953125,
+        "absolute_error": 1475.6697998046875
+      },
+      {
+        "date": "2020-10-29",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3100.0,
+        "next_observed_target_price": 3100.0,
+        "prediction": 1926.6561279296875,
+        "absolute_error": 1173.3438720703125
+      },
+      {
+        "date": "2020-09-22",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3000.0,
+        "next_observed_target_price": 3000.0,
+        "prediction": 1944.8275146484375,
+        "absolute_error": 1055.1724853515625
+      },
+      {
+        "date": "2020-09-24",
+        "market": "Bara Bazar (Posta Bazar)",
+        "variety": "Jyoti",
+        "observed_modal_price": 3000.0,
+        "next_observed_target_price": 3000.0,
+        "prediction": 1944.8275146484375,
+        "absolute_error": 1055.1724853515625
+      }
+    ],
+    "error_by_market_variety": [
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Jyoti",
+        "rows": 223,
+        "mae": 206.1014708104155,
+        "rmse": 434.12797199522197,
+        "maximum_absolute_error": 2007.6783447265625
+      },
+      {
+        "Market": "Bara Bazar (Posta Bazar)",
+        "Variety": "Other",
+        "rows": 118,
+        "mae": 48.34152945825609,
+        "rmse": 120.25673806178504,
+        "maximum_absolute_error": 852.54150390625
+      }
+    ],
+    "interpretation": "The fold trains through November 2019, while its validation window includes a strong 2020 price-regime rise. Jyoti observations reach above the fold training Modal_Price maximum of 2060; tree predictions remain near the learned range and underpredict these high-price observations. This is temporal distribution shift and tree extrapolation limitation, not a row-alignment error."
+  }
+}

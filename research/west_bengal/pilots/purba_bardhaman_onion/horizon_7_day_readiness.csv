@@ -1,0 +1,14 @@
+market_exact,variety_exact,horizon_days,valid_conflict_free_source_dates,exact_target_date_matches,no_exact_target_rows,target_months_covered,target_years_covered,train_rows_after_embargo,validation_rows_after_embargo,test_rows_after_embargo,purged_train_rows,purged_validation_rows,horizon_embargo_valid,predictive_experiment_eligible,weather_based_experiment_eligible,classification,conflict_policy
+Burdwan,Nasik,7,4160,3200,960,12,18,2237,474,480,3,6,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Burdwan,Other,7,147,107,40,6,2,68,13,17,6,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Burdwan APMC,Nasik,7,243,149,94,12,2,101,20,23,3,2,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalna,Local,7,1881,1343,538,12,12,936,198,202,4,3,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalna,Nasik,7,5,0,5,0,0,0,0,0,0,0,False,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalna,Other,7,3446,2488,958,12,21,1738,368,374,3,5,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalna APMC,Local,7,235,168,67,10,2,113,19,26,4,6,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalna APMC,Nasik,7,84,62,22,5,1,41,5,10,2,4,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Kalna APMC,Other,7,62,38,24,3,1,23,3,6,3,3,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Katwa,Onion,7,51,30,21,3,2,17,2,5,4,2,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Katwa,Other,7,3638,2775,863,12,19,1936,413,417,6,3,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Katwa APMC,Onion,7,188,126,62,10,2,84,18,19,4,1,True,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records
+Katwa APMC,Other,7,6,0,6,0,0,0,0,0,0,0,False,False,False,insufficient_exact_targets_or_split_coverage,exclude_every_date-market-variety key with multiple distinct source records

@@ -1,0 +1,7 @@
+arrival_date,market_exact,variety_exact,distinct_variants,distinct_price_signatures,varying_source_fields,price_conflict,grade_varies,market_varies_within_exact_key,variety_varies_within_exact_key,exact_duplicate_api_rows_for_variants,resolution
+2024-09-02,Pandua,Nasik,2,2,Min_Price;Min_Price_numeric,True,False,False,False,0,unresolved; all variants excluded from forecasting
+2025-01-28,Pandua,Nasik,2,2,Min_Price;Modal_Price;Min_Price_numeric;Modal_Price_numeric,True,False,False,False,0,unresolved; all variants excluded from forecasting
+2025-03-04,Pandua,Nasik,2,2,Grade;Max_Price;Min_Price;Modal_Price;Min_Price_numeric;Modal_Price_numeric;Max_Price_numeric,True,True,False,False,2,unresolved; all variants excluded from forecasting
+2025-03-05,Pandua,Nasik,2,2,Grade;Max_Price;Min_Price;Modal_Price;Min_Price_numeric;Modal_Price_numeric;Max_Price_numeric,True,True,False,False,0,unresolved; all variants excluded from forecasting
+2025-03-08,Pandua,Nasik,2,2,Grade;Max_Price;Min_Price;Modal_Price;Min_Price_numeric;Modal_Price_numeric;Max_Price_numeric,True,True,False,False,1,unresolved; all variants excluded from forecasting
+2025-12-13,Kalipur APMC,Nasik,2,2,Max_Price;Min_Price;Modal_Price;Min_Price_numeric;Modal_Price_numeric;Max_Price_numeric,True,False,False,False,1,unresolved; all variants excluded from forecasting

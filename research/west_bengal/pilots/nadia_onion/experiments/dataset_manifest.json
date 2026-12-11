@@ -1,0 +1,87 @@
+{
+  "experiment": "Nadia\u2013Onion exact-series expanding walk-forward; isolated research; no production integration",
+  "created_utc": "2026-12-11T05:28:27.719455+00:00",
+  "source_observations": "../historical_observations.csv",
+  "source_sha256": "beafbc6c41cd7846e1340f49ae3983a1d9e718c3daeed6023ec075f33f0ce3e6",
+  "qualification_files": {
+    "1": "f955767c41cc76775e1cfaba17dd7ceff45d96b15f65a672cd9593d630eca209",
+    "7": "72d5a39bd4f41cf2ae337bf018508d34c8584870420e7b9f4e561f9948be2b0e"
+  },
+  "prepared_datasets": {
+    "1": {
+      "file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/experiments/prepared_exact_pairs_1_day.csv",
+      "sha256": "77d04431490704a10272016f4d67b48b93fcac9cf4e4ecf747ac942928634bc8",
+      "rows": 9492
+    },
+    "7": {
+      "file": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/experiments/prepared_exact_pairs_7_day.csv",
+      "sha256": "7a45fe33137dd5eefdee02c6c8b4750681e9a5234444b7c1770fa2f05c7b9a72",
+      "rows": 9735
+    }
+  },
+  "eligible_series": {
+    "1_day": 9,
+    "7_day": 9,
+    "evaluated": 18,
+    "insufficient": 0
+  },
+  "conflict_policy": "Exclude all exact date/market/variety keys with multiple distinct source rows; do not average/select variants.",
+  "target_policy": "Exact calendar target date only; no interpolation or forward-fill.",
+  "split_policy": "Existing 70/15/15 unique-date chronological helper with horizon purge; score only test partition split into three expanding walk-forward windows; training target_date must be strictly before each evaluation window.",
+  "minimums": {
+    "training_pairs": 50,
+    "rows_per_walk_forward_window": 5,
+    "walk_forward_windows": 3
+  },
+  "models": {
+    "persistence": "current known modal price at forecast issue date",
+    "xgboost": {
+      "n_estimators": 180,
+      "max_depth": 3,
+      "learning_rate": 0.04,
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 1
+    }
+  },
+  "features": [
+    "current_price",
+    "previous_price_1",
+    "previous_price_2",
+    "previous_price_3",
+    "mean_last_3_observations",
+    "mean_last_7_observations",
+    "volatility_last_7_observations",
+    "price_change_1_observation",
+    "calendar_days_since_previous",
+    "issue_weekday_sin",
+    "issue_weekday_cos",
+    "target_month_sin",
+    "target_month_cos"
+  ],
+  "weather_features": false,
+  "software": {
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "xgboost": "2.1.4"
+  },
+  "metrics": {
+    "per_series": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/experiments/per_series_model_metrics.csv",
+    "aggregate": "/home/web64/Documents/crop-price-prediction-ai/research/west_bengal/pilots/nadia_onion/experiments/aggregate_metrics.csv"
+  },
+  "error_analysis": {
+    "evaluated_forecasts": 2891,
+    "large_movements_20pct": 131,
+    "persistence_underprediction_rows": 785,
+    "persistence_overprediction_rows": 808,
+    "xgboost_underprediction_rows": 1401,
+    "xgboost_overprediction_rows": 1490,
+    "repeated_target_price_rows": 1298,
+    "forecast_rows_after_7_plus_day_reporting_gap": 41,
+    "error_analysis_note": "20% movement, repeated target price, and source-gap flags are descriptive only; no causal attribution is made."
+  },
+  "status": "evaluated"
+}

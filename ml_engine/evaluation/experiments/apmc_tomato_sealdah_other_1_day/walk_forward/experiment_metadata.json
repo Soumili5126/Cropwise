@@ -1,0 +1,143 @@
+{
+  "experiment_type": "isolated APMC expanding-window walk-forward; research only",
+  "series": {
+    "crop": "tomato",
+    "commodity": "Tomato",
+    "market": "Sealdah Koley Market APMC",
+    "variety": "Other"
+  },
+  "horizon_days": 1,
+  "source_features": "/home/web64/Documents/crop-price-prediction-ai/datasets/processed/features/mandi_prices_tomato_features.csv",
+  "original_experiment_metadata": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/reports/experiment_metrics.json",
+  "parameter_selection": "Fixed to the prior train/validation-selected experiment parameters; no walk-forward window used for tuning.",
+  "selected_parameters": {
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "feature_columns": [
+    "Min_Price",
+    "Modal_Price",
+    "Max_Price",
+    "Source_Record_Count",
+    "year",
+    "month",
+    "day",
+    "day_of_week",
+    "day_of_year",
+    "is_weekend",
+    "previous_observation_price",
+    "price_30_days_earlier",
+    "price_7_days_earlier",
+    "rolling_mean_previous_30_days",
+    "rolling_mean_previous_7_days",
+    "Market",
+    "Variety"
+  ],
+  "windows": [
+    {
+      "window": 1,
+      "training_rows": 190,
+      "training_start": "2025-11-02",
+      "training_end": "2026-10-06",
+      "training_latest_target_date": "2026-10-07",
+      "evaluation_rows": 12,
+      "evaluation_start": "2026-10-08",
+      "evaluation_end": "2026-10-26",
+      "horizon_embargo_days": 1,
+      "embargo_verified": true,
+      "persistence_MAE": 166.66666666666666,
+      "persistence_RMSE": 219.84843263788198,
+      "persistence_MAPE_percent": 4.414160401002506,
+      "xgboost_MAE": 139.284912109375,
+      "xgboost_RMSE": 163.31546722757483,
+      "xgboost_MAPE_percent": 3.626750764392671,
+      "xgboost_wins_MAE": true,
+      "xgboost_wins_RMSE": true,
+      "xgboost_wins_MAPE": true
+    },
+    {
+      "window": 2,
+      "training_rows": 202,
+      "training_start": "2025-11-02",
+      "training_end": "2026-10-22",
+      "training_latest_target_date": "2026-10-23",
+      "evaluation_rows": 11,
+      "evaluation_start": "2026-10-27",
+      "evaluation_end": "2026-11-09",
+      "horizon_embargo_days": 1,
+      "embargo_verified": true,
+      "persistence_MAE": 181.8181818181818,
+      "persistence_RMSE": 248.63262420322442,
+      "persistence_MAPE_percent": 5.86038961038961,
+      "xgboost_MAE": 138.92631392045453,
+      "xgboost_RMSE": 186.90804248585252,
+      "xgboost_MAPE_percent": 4.471317249019099,
+      "xgboost_wins_MAE": true,
+      "xgboost_wins_RMSE": true,
+      "xgboost_wins_MAPE": true
+    },
+    {
+      "window": 3,
+      "training_rows": 214,
+      "training_start": "2025-11-02",
+      "training_end": "2026-11-09",
+      "training_latest_target_date": "2026-11-10",
+      "evaluation_rows": 11,
+      "evaluation_start": "2026-11-12",
+      "evaluation_end": "2026-11-24",
+      "horizon_embargo_days": 1,
+      "embargo_verified": true,
+      "persistence_MAE": 72.72727272727273,
+      "persistence_RMSE": 170.56057308448834,
+      "persistence_MAPE_percent": 2.272727272727273,
+      "xgboost_MAE": 150.33729137073863,
+      "xgboost_RMSE": 176.7945214765223,
+      "xgboost_MAPE_percent": 4.7597439258129555,
+      "xgboost_wins_MAE": false,
+      "xgboost_wins_RMSE": false,
+      "xgboost_wins_MAPE": false
+    }
+  ],
+  "out_of_sample_observations": 34,
+  "aggregate_metrics_same_dates": {
+    "persistence": {
+      "MAE": 141.1764705882353,
+      "RMSE": 215.57037884480818,
+      "MAPE_percent": 4.189241486068111
+    },
+    "xgboost": {
+      "MAE": 142.74466480928308,
+      "RMSE": 175.5799979311589,
+      "MAPE_percent": 4.266549473407784
+    }
+  },
+  "xgboost_window_wins": {
+    "MAE": 2,
+    "RMSE": 2,
+    "MAPE": 2
+  },
+  "evaluation_period": {
+    "rows": 34,
+    "unique_dates": 34,
+    "start": "2026-10-08",
+    "end": "2026-11-24"
+  },
+  "historical_feature_validation_errors": {
+    "rolling_mean_previous_30_days": 0,
+    "price_7_days_earlier": 0,
+    "price_30_days_earlier": 0,
+    "rolling_mean_previous_7_days": 0,
+    "previous_observation_price": 0
+  },
+  "limitations": [
+    "Evaluation is restricted to the original post-validation holdout period to keep all scored dates independent of prior parameter selection.",
+    "The three windows partition one short contiguous holdout; they are not independent seasonal samples.",
+    "Later windows expand training with earlier window labels only after those target dates are available."
+  ]
+}

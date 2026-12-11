@@ -1,0 +1,109 @@
+market_exact,variety_exact,year,observations,mean_modal_price_inr_per_quintal,median_modal_price_inr_per_quintal,minimum_modal_price_inr_per_quintal,maximum_modal_price_inr_per_quintal,period_semantics,source_dataset,analysis_date
+Bethuadahari,Dry F.A.Q.,2016,52,1388.8461538461538,1400.0,1150,1600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2017,310,2109.6129032258063,1500.0,550,5000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2018,176,1939.2045454545455,1700.0,800,4150,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2019,185,1732.162162162162,1200.0,450,5600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2022,123,2129.430894308943,2000.0,1200,5350,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2023,136,2300.735294117647,2000.0,1100,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2024,203,3284.2364532019706,3300.0,1700,4800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Dry F.A.Q.,2025,19,2790.7894736842104,2775.0,2550,3100,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari,Nasik,2025,106,1940.377358490566,1900.0,1400,2900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Local,2026,50,1609.0,1575.0,1000,4000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2025,36,1993.0555555555557,1975.0,1600,2500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Bethuadahari APMC,Nasik,2026,206,3384.4660194174758,3400.0,1400,5100,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Onion,2011,20,975.0,1050.0,600,1250,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Onion,2012,75,612.6666666666666,600.0,500,850,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Onion,2014,102,1672.549019607843,1700.0,700,2950,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2011,91,1037.3626373626373,950.0,750,1650,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2014,54,2235.3703703703704,2255.0,1780,2600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2015,244,2252.622950819672,2000.0,1000,5200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2016,178,1429.9157303370787,1450.0,900,1950,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2017,178,1683.3988764044943,1150.0,700,4800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2018,167,1841.0179640718563,1700.0,1000,4150,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2019,241,2191.410788381743,1450.0,500,6100,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2020,214,3439.345794392523,3350.0,1300,8200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2021,244,2955.3278688524592,2800.0,1400,5800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2022,175,2263.2,2000.0,1100,3600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2023,169,2733.7278106508875,2500.0,1000,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2024,232,3521.9827586206898,3800.0,1300,5100,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah,Other,2025,156,2270.448717948718,2100.0,1350,3600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah APMC,Onion,2026,108,3945.0,4200.0,1300,5300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2025,20,1531.0,1495.0,1340,2000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Chakdah APMC,Other,2026,64,1696.875,1700.0,1000,3900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Big,2008,142,861.0915492957746,825.0,500,1270,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Big,2010,143,2207.867132867133,2050.0,1150,4500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Big,2011,163,1597.3006134969326,1550.0,625,4000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2014,62,2253.2258064516127,2300.0,1900,2500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2015,250,2603.6,2250.0,1100,5850,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2016,129,1378.3720930232557,1450.0,900,1950,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2017,136,1796.3970588235295,1300.0,800,5300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2018,201,1950.7462686567164,1700.0,1100,4500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2019,197,2079.3908629441626,1400.0,600,6400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2020,199,3411.3065326633164,3300.0,1500,8500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2021,204,2979.901960784314,2900.0,1650,5600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2022,175,2384.5714285714284,2500.0,1250,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2023,222,2506.981981981982,2300.0,1000,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2024,269,3528.624535315985,3700.0,1500,4900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Onion,2025,196,2523.469387755102,2350.0,1600,3700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Other,2011,63,831.8253968253969,680.0,600,1550,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Other,2012,258,1119.7286821705427,1050.0,550,2050,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Other,2013,15,1786.6666666666667,1800.0,1700,1900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani,Other,2014,145,1800.9655172413793,1600.0,950,2700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2025,5,1620.0,1600.0,1600,1700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani APMC,Onion,2026,55,1952.7272727272727,1850.0,1300,4600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2025,21,1776.1904761904761,1600.0,1600,2600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Kalyani APMC,Other,2026,151,3536.754966887417,3400.0,1400,5000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Local,2015,1,1050.0,1050.0,1050,1050,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Local,2021,112,3046.875,3400.0,1750,3900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2021,90,3757.777777777778,3800.0,2500,4400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2022,332,2192.635542168675,2100.0,1250,3500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2023,247,2418.825910931174,2100.0,1225,6450,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2024,258,3491.5697674418607,3300.0,1700,5300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur,Nasik,2025,201,2298.7562189054725,2300.0,1500,3400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur APMC,Local,2026,57,1670.1754385964912,1550.0,1000,4300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2025,40,1983.75,1900.0,1600,2600,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Karimpur APMC,Nasik,2026,201,3439.3432835820895,3500.0,1200,5200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Local,2012,1,750.0,750.0,750,750,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Local,2014,97,1974.7422680412371,2150.0,900,2800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Local,2021,75,2062.0,1950.0,1650,3300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Local,2022,57,1388.5964912280701,1300.0,1100,1800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Local,2025,51,1863.7254901960785,1900.0,1400,2400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2008,27,1553.7037037037037,1550.0,1200,1825,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2009,123,1532.3170731707316,1300.0,775,2800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2010,240,1567.5416666666667,1272.5,600,4500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2011,141,1790.5673758865248,1300.0,1050,4200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2014,6,1650.0,1500.0,1400,2500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2018,25,1756.0,1700.0,1000,2400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2019,72,3423.6111111111113,2350.0,1700,11000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2020,267,3143.258426966292,3000.0,1400,8200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2021,235,3230.2127659574467,3200.0,2250,5800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2022,158,2446.2025316455697,2250.0,1250,3500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Nasik,2025,95,2275.2631578947367,2100.0,1550,6200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2014,66,2265.530303030303,2200.0,1850,2800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2015,263,2748.9543726235743,2300.0,1200,5800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2016,145,1350.6896551724137,1350.0,900,2100,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2017,234,2172.4358974358975,1400.0,700,5300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2018,215,2179.767441860465,2000.0,1100,4700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2019,154,2059.090909090909,1200.0,650,6300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2022,7,2500.0,2500.0,2450,2550,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2023,210,2840.2380952380954,2500.0,1200,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2024,253,3554.9407114624505,3600.0,2100,5800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia,Other,2025,17,2675.0,2625.0,2400,2900,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia APMC,Local,2025,6,1448.3333333333333,1450.0,1400,1500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia APMC,Local,2026,31,1637.0967741935483,1500.0,1250,2300,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2025,20,1650.5,1500.0,1450,2200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Nadia APMC,Nasik,2026,142,3259.507042253521,2900.0,1500,4800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2014,40,2352.5,2300.0,2150,2950,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2015,144,3072.5694444444443,2750.0,1150,5950,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2016,131,1540.381679389313,1400.0,950,8000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2017,304,2045.7565789473683,1500.0,600,4700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2018,279,1797.3118279569892,1800.0,700,4200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2019,273,2202.4908424908426,1500.0,550,6500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2020,271,3522.5092250922507,3100.0,1400,8200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2021,307,3076.8729641693812,3000.0,1700,6000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2022,173,2377.7456647398844,2200.0,1200,3700,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2023,288,2576.7361111111113,2300.0,1200,5500,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2024,285,3412.280701754386,3700.0,1400,5200,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat,Other,2025,163,2476.687116564417,2250.0,1440,3800,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2025,14,1550.7142857142858,1480.0,1400,2000,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11
+Ranaghat APMC,Other,2026,166,3186.265060240964,2775.0,1250,5400,calendar year; uneven reporting coverage must be considered,historical_observations.csv,2026-12-11

@@ -1,0 +1,10 @@
+market_exact,variety_exact,horizon_days,valid_conflict_free_source_dates,exact_target_date_matches,no_exact_target_rows,target_months_covered,target_years_covered,train_rows_after_embargo,validation_rows_after_embargo,test_rows_after_embargo,purged_train_rows,purged_validation_rows,horizon_embargo_valid,predictive_experiment_eligible,weather_based_experiment_eligible,classification,conflict_policy
+Bethuadahari,Dry F.A.Q.,1,1204,795,409,12,8,556,118,120,0,1,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Chakdah,Other,1,2343,1511,832,12,13,1056,226,227,1,1,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Big,1,448,367,81,11,3,256,54,56,0,1,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Onion,1,2240,1480,760,12,12,1035,222,222,1,0,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Kalyani,Other,1,481,352,129,12,4,245,52,53,1,1,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Karimpur,Nasik,1,1128,906,222,12,5,633,135,136,1,1,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Nadia,Nasik,1,1389,980,409,12,11,685,147,147,1,0,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Nadia,Other,1,1564,1045,519,12,10,730,157,157,1,0,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records
+Ranaghat,Other,1,2658,2056,602,12,12,1439,308,309,0,0,True,True,False,eligible_for_experimental_analysis,exclude_every_date-market-variety key with multiple distinct source records

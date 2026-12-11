@@ -1,0 +1,7 @@
+market_label_a,market_label_b,shared_normalized_name,overlapping_observation_dates,nonoverlapping_dates_a,nonoverlapping_dates_b,merged,assessment
+Bethuadahari,Bethuadahari APMC,Bethuadahari,4,1402,287,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Chakdah,Chakdah APMC,Chakdah,0,2540,192,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Kalyani,Kalyani APMC,Kalyani,0,3166,232,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Karimpur,Karimpur APMC,Karimpur,5,1259,293,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Nadia,Nadia APMC,Nadia,1,3264,198,False,possible label family only; overlap does not establish equivalence; exact market series remain separate
+Ranaghat,Ranaghat APMC,Ranaghat,0,2658,180,False,possible label family only; overlap does not establish equivalence; exact market series remain separate

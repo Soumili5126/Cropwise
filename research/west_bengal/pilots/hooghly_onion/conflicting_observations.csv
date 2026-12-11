@@ -1,0 +1,13 @@
+arrival_date_exact,market_exact,variety_exact,distinct_variant_count,source_row_sha256,Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+02/09/2024,Pandua,Nasik,2,32fcdd98b985cbb8a9406c3dc394340907888bf58dddd9ef0bb6afb5d2f0bcf9,02/09/2024,Onion,23,Hooghly,FAQ,Pandua,4400,4200,4300,West Bengal,Nasik
+02/09/2024,Pandua,Nasik,2,bec681fc4aa58bcb283fa0cd381b2e53403420e955a444381f978d28941c6dd4,02/09/2024,Onion,23,Hooghly,FAQ,Pandua,4400,4300,4300,West Bengal,Nasik
+04/03/2025,Pandua,Nasik,2,a6a94caadbe82fbf3a2dbeabd08f9bd9a0f549a5bbafddfbb129c748bf666e6e,04/03/2025,Onion,23,Hooghly,Non-FAQ,Pandua,2800,2675,2725,West Bengal,Nasik
+04/03/2025,Pandua,Nasik,2,9d100d9cdb7ea7830b81ee7fa2286f2faa7c9b9950432da5aa578354226aa841,04/03/2025,Onion,23,Hooghly,FAQ,Pandua,3025,2800,2900,West Bengal,Nasik
+05/03/2025,Pandua,Nasik,2,fbae2b35b66e37f8654f371f8f4f5fd1cd1e16d310003f7f645962aa43b60165,05/03/2025,Onion,23,Hooghly,FAQ,Pandua,2925,2600,2800,West Bengal,Nasik
+05/03/2025,Pandua,Nasik,2,7afde8bba358012ddaf38b32846eb6a79c30c0c5814ab6d1acb08620106b989f,05/03/2025,Onion,23,Hooghly,Non-FAQ,Pandua,2625,2400,2500,West Bengal,Nasik
+08/03/2025,Pandua,Nasik,2,4db8b45dff1b8cd3bb929e2c7d7c067a11ef73b296e6337be51bac8b4ce8ea8c,08/03/2025,Onion,23,Hooghly,FAQ,Pandua,2525,2300,2400,West Bengal,Nasik
+08/03/2025,Pandua,Nasik,2,06a1228e1830c959f4a397af84a85e532280d9b0b78cebda04605194ea89f346,08/03/2025,Onion,23,Hooghly,Non-FAQ,Pandua,2325,2100,2200,West Bengal,Nasik
+13/12/2025,Kalipur APMC,Nasik,2,85a3489d7f859fb44be9e1eaa2da865708a9feee47fcad944a6bedb8fba8df42,13/12/2025,Onion,23,Hooghly,FAQ,Kalipur APMC,1700,1600,1700,West Bengal,Nasik
+13/12/2025,Kalipur APMC,Nasik,2,e8b2c483e5941c01f61412a38e132c65c8316353153a66368e8baa876de4e22e,13/12/2025,Onion,23,Hooghly,FAQ,Kalipur APMC,2000,1800,1800,West Bengal,Nasik
+28/01/2025,Pandua,Nasik,2,8cfe1f2862bccae2210b296d1a02a1758f047904261bd3daf7c94f4de8dbb588,28/01/2025,Onion,23,Hooghly,FAQ,Pandua,2800,2700,2750,West Bengal,Nasik
+28/01/2025,Pandua,Nasik,2,9619a07ade5e0d427dd0919f656a38f87a4af95094615b3d88d0e2e2be5d3e0f,28/01/2025,Onion,23,Hooghly,FAQ,Pandua,2800,2600,2700,West Bengal,Nasik

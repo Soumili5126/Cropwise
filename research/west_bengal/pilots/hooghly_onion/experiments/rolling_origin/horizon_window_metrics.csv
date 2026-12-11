@@ -1,0 +1,25 @@
+window_id,horizon_days,method,evaluated_forecasts,mae_inr_per_quintal,rmse_inr_per_quintal,mape_percent,mape_defined_forecasts,mape_limitation
+W01,1,persistence,96,40.625,79.8566423870509,2.14620540496453,96,percentage errors are unstable near zero; undefined when actual price is zero
+W01,1,training_median,96,286.953125,349.15830712944523,14.934689281978946,96,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,persistence,101,103.31683168316832,162.99258927453064,5.516273654509395,101,percentage errors are unstable near zero; undefined when actual price is zero
+W01,7,training_median,101,352.6980198019802,402.37791027001884,18.405973657838267,101,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,persistence,121,42.35537190082645,60.00172173838221,2.9330732164086073,121,percentage errors are unstable near zero; undefined when actual price is zero
+W02,1,training_median,121,183.67768595041323,197.59007779485086,13.047647264430688,121,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,persistence,116,74.13793103448276,94.17289675250848,5.2224340536658325,116,percentage errors are unstable near zero; undefined when actual price is zero
+W02,7,training_median,116,239.6551724137931,257.9135447232738,17.11146942643584,116,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,persistence,136,59.4485294117647,90.54268574090604,3.7442370277760295,136,percentage errors are unstable near zero; undefined when actual price is zero
+W03,1,training_median,136,139.6691176470588,171.2202099464828,8.629838362800763,136,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,persistence,125,147.64,204.13769862521718,9.027620656110358,125,percentage errors are unstable near zero; undefined when actual price is zero
+W03,7,training_median,125,142.0,179.8193537970816,8.795739214551409,125,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,persistence,100,110.3,253.17286584466353,4.010822401897631,100,percentage errors are unstable near zero; undefined when actual price is zero
+W04,1,training_median,100,1062.25,1191.6296614300938,38.03420547610202,100,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,persistence,98,335.9183673469388,532.8293749946064,11.718228915338063,98,percentage errors are unstable near zero; undefined when actual price is zero
+W04,7,training_median,98,1059.3877551020407,1178.476836030825,38.304600835069294,98,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,persistence,108,80.78703703703704,131.69567191065923,1.8118257070201162,108,percentage errors are unstable near zero; undefined when actual price is zero
+W05,1,training_median,108,2716.550925925926,2735.7487951029802,61.794881978676905,108,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,persistence,111,263.2882882882883,355.8788765503999,5.9830614641120645,111,percentage errors are unstable near zero; undefined when actual price is zero
+W05,7,training_median,111,2737.725225225225,2757.1286086097643,62.34875476960461,111,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,persistence,76,118.42105263157895,182.76926783011933,2.9279155504590326,76,percentage errors are unstable near zero; undefined when actual price is zero
+W06,1,training_median,76,2486.184210526316,2519.1536015934107,58.404798895914034,76,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,persistence,75,313.0,453.38541367509094,8.159622594262759,75,percentage errors are unstable near zero; undefined when actual price is zero
+W06,7,training_median,75,2481.6666666666665,2517.1155780641725,58.519749975751694,75,percentage errors are unstable near zero; undefined when actual price is zero

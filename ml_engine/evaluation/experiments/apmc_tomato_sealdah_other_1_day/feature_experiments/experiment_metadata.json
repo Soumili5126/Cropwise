@@ -1,0 +1,105 @@
+{
+  "scope": {
+    "crop": "tomato",
+    "commodity": "Tomato",
+    "market": "Sealdah Koley Market APMC",
+    "variety": "Other",
+    "horizon_days": 1
+  },
+  "source_features": "/home/web64/Documents/crop-price-prediction-ai/datasets/processed/features/mandi_prices_tomato_features.csv",
+  "parent_experiment_metadata": "/home/web64/Documents/crop-price-prediction-ai/ml_engine/evaluation/experiments/apmc_tomato_sealdah_other_1_day/reports/experiment_metrics.json",
+  "fixed_xgboost_parameters": {
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "final_test_period_used": false,
+  "validation_rows": 33,
+  "walk_forward_windows": [
+    {
+      "window": 1,
+      "rows": 24,
+      "start": "2026-03-01",
+      "end": "2026-03-26"
+    },
+    {
+      "window": 2,
+      "rows": 23,
+      "start": "2026-03-27",
+      "end": "2026-05-25"
+    },
+    {
+      "window": 3,
+      "rows": 24,
+      "start": "2026-05-26",
+      "end": "2026-08-12"
+    }
+  ],
+  "walk_forward_domain": "within the original pre-validation training interval; no previously evaluated final test dates are included",
+  "feature_sets": {
+    "original_features": [],
+    "recent_price_change": [
+      "recent_price_change",
+      "recent_price_change_pct"
+    ],
+    "short_term_rolling_averages": [
+      "rolling_mean_previous_3_observations",
+      "rolling_mean_previous_7_observations"
+    ],
+    "recent_momentum": [
+      "momentum_3_observations",
+      "momentum_3_observations_pct"
+    ],
+    "recent_volatility": [
+      "volatility_previous_7_observations"
+    ],
+    "price_plateau": [
+      "consecutive_repeated_price_count",
+      "is_price_plateau"
+    ],
+    "observation_gap": [
+      "calendar_days_since_previous_observation"
+    ],
+    "controlled_price_dynamics": [
+      "recent_price_change",
+      "recent_price_change_pct",
+      "momentum_3_observations",
+      "momentum_3_observations_pct",
+      "calendar_days_since_previous_observation"
+    ],
+    "controlled_smoothing_volatility": [
+      "rolling_mean_previous_3_observations",
+      "rolling_mean_previous_7_observations",
+      "volatility_previous_7_observations"
+    ],
+    "controlled_plateau_dynamics": [
+      "consecutive_repeated_price_count",
+      "is_price_plateau",
+      "recent_price_change",
+      "recent_price_change_pct",
+      "calendar_days_since_previous_observation"
+    ],
+    "all_candidate_features": [
+      "recent_price_change",
+      "recent_price_change_pct",
+      "rolling_mean_previous_3_observations",
+      "rolling_mean_previous_7_observations",
+      "momentum_3_observations",
+      "momentum_3_observations_pct",
+      "volatility_previous_7_observations",
+      "consecutive_repeated_price_count",
+      "is_price_plateau",
+      "calendar_days_since_previous_observation"
+    ]
+  },
+  "limitations": [
+    "Existing hyperparameters were selected on the parent validation partition and are held fixed; pre-validation walk-forward scores are diagnostic and not a fully nested hyperparameter evaluation.",
+    "The original final test period was excluded entirely from feature comparison and candidate selection.",
+    "This one-market, approximately one-year dataset is too short to establish reliable seasonal improvement."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "unmapped",
+  "agricultural_evidence": "Nadia onion top-five growing blocks listed in the official West Bengal Food Processing Industries Survey; vintage/rank unresolved",
+  "candidate_blocks": [
+    "Karimpur-I",
+    "Chapra",
+    "Krishnaganj",
+    "Nakashipara",
+    "Krishnagar-I"
+  ],
+  "boundary_source": {
+    "name": "NATMO Nadia District Planning Map Series",
+    "url": "https://www.geoportal.natmo.gov.in/dataset/nadia",
+    "metadata_claim": "geographical features and administrative boundaries/blocks",
+    "limitation": "catalog metadata and map service identified, but no validated downloadable block geometry acquired for this audit"
+  },
+  "weather_grid": "NASA POWER point grid cannot be selected reproducibly without defensible block/field coordinates",
+  "coordinates": null,
+  "production_location_separate_from_market": true,
+  "market_locations_used_as_weather_proxies": false,
+  "conclusion": "No verified agricultural location or coordinate was established; retain unmapped status."
+}
