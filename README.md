@@ -61,9 +61,9 @@ See [documentation/cropwise_2_upgrade.md](documentation/cropwise_2_upgrade.md) f
 
 See [documentation/portfolio_project_overview.md](documentation/portfolio_project_overview.md) for the end-to-end architecture, methodology, scope, and limitations. The final portfolio assessment and genuine local-app screenshots are in [documentation/phase_4_16_portfolio_readiness_report.md](documentation/phase_4_16_portfolio_readiness_report.md) and [documentation/screenshots/](documentation/screenshots/).
 
-Read [documentation/model_evaluation_methodology.md](documentation/model_evaluation_methodology.md) for the offline evaluation design and [documentation/research_readiness.md](documentation/research_readiness.md) for the separate evidence dimensions and status meanings shown in Research Readiness.
+Read [documentation/model_evaluation_methodology.md](documentation/model_evaluation_methodology.md) for the offline evaluation design and [documentation/research_readiness.md](documentation/research_readiness.md) for the research assessment methodology.
 
-Research Progress also includes a read-only District Observation Explorer over approved Nadia, Hooghly, and Purba Bardhaman Onion artifacts. Its API, filters, record definitions, and statistics are documented in [documentation/district_observation_explorer.md](documentation/district_observation_explorer.md).
+The Research Progress page contains only the read-only District Observation Explorer over approved Nadia, Hooghly, and Purba Bardhaman Onion artifacts. Its API, filters, record definitions, and statistics are documented in [documentation/district_observation_explorer.md](documentation/district_observation_explorer.md).
 
 The separate daily weather collector, source notes, data-quality rules, and experimental past-only feature utilities are described in [documentation/weather_intelligence.md](documentation/weather_intelligence.md).
 
