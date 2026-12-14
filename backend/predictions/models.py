@@ -3,7 +3,6 @@ import uuid
 
 from django.db import models
 
-
 class ForecastRecord(models.Model):
     """One successful prediction request; repeated requests remain distinct events."""
 

@@ -1,6 +1,8 @@
-# Crop Price Prediction Using AI
+# Cropwise – Crop Price Prediction and Market Intelligence
 
-An incremental project to explore wholesale crop prices reported by agricultural markets in West Bengal. The initial data collection module retrieves source records for Tomato, Potato, and Onion; no training data or predictions are fabricated.
+Cropwise is a research-led agricultural market price application for exploring actual mandi observations and short-horizon estimates for Potato, Tomato, and Onion in Kolkata district, West Bengal. The repository includes a paginated data collection and validation pipeline, exact-series history, chronological model evaluation, a registry-driven prediction service, Django REST APIs, and a React dashboard. Production-facing estimates are based on actual local observations and the registered strategy; unsupported exact market/variety combinations stay unavailable.
+
+District research pilots and the Nadia–Hooghly benchmark use isolated research datasets. They do not feed production predictions or automatically promote models. Model registry selections remain provisional.
 
 ## Phase 1 data collection
 
@@ -56,6 +58,12 @@ All API calls in the test suite are mocked. No live API compatibility is claimed
 The repository includes the data refresh and preprocessing pipeline, leakage-safe feature generation, chronological model evaluation, a registry-driven prediction service, Django REST APIs, and a React dashboard. Model registry selections remain provisional and are not replaced automatically. The dashboard uses backend catalog, forecast, and actual price-history data; it does not ship mock prices.
 
 See [documentation/cropwise_2_upgrade.md](documentation/cropwise_2_upgrade.md) for the architecture audit, current priorities, and implementation phases. See [documentation/prediction_engine.md](documentation/prediction_engine.md), [documentation/django_api.md](documentation/django_api.md), and [documentation/frontend.md](documentation/frontend.md) for local API and UI usage.
+
+See [documentation/portfolio_project_overview.md](documentation/portfolio_project_overview.md) for the end-to-end architecture, methodology, scope, and limitations. The final portfolio assessment and genuine local-app screenshots are in [documentation/phase_4_16_portfolio_readiness_report.md](documentation/phase_4_16_portfolio_readiness_report.md) and [documentation/screenshots/](documentation/screenshots/).
+
+Read [documentation/model_evaluation_methodology.md](documentation/model_evaluation_methodology.md) for the offline evaluation design and [documentation/research_readiness.md](documentation/research_readiness.md) for the separate evidence dimensions and status meanings shown in Research Readiness.
+
+Research Progress also includes a read-only District Observation Explorer over approved Nadia, Hooghly, and Purba Bardhaman Onion artifacts. Its API, filters, record definitions, and statistics are documented in [documentation/district_observation_explorer.md](documentation/district_observation_explorer.md).
 
 The separate daily weather collector, source notes, data-quality rules, and experimental past-only feature utilities are described in [documentation/weather_intelligence.md](documentation/weather_intelligence.md).
 

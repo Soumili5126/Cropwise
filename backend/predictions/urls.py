@@ -5,7 +5,7 @@ from django.urls import path
 from .views import (
     CommoditiesView, DataMonitoringSummaryView, DataRefreshHistoryView, HealthView, MarketFreshnessView, ModelReadinessView,
     MarketsView, MonitoringMetricsView, MonitoringSummaryView,
-    PredictionView, PriceHistoryView, VarietiesView,
+    PredictionView, PriceHistoryView, ResearchObservationsView, ResearchProgressView, ResearchReadinessView, VarietiesView,
 )
 
 urlpatterns = [
@@ -21,4 +21,7 @@ urlpatterns = [
     path("data-monitoring/refresh-history/", DataRefreshHistoryView.as_view(), name="data-refresh-history"),
     path("data-monitoring/market-freshness/", MarketFreshnessView.as_view(), name="market-freshness"),
     path("data-monitoring/model-readiness/", ModelReadinessView.as_view(), name="data-model-readiness"),
+    path("research/progress/", ResearchProgressView.as_view(), name="research-progress"),
+    path("research/readiness/", ResearchReadinessView.as_view(), name="research-readiness"),
+    path("research/observations/", ResearchObservationsView.as_view(), name="research-observations"),
 ]

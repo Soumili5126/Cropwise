@@ -52,10 +52,13 @@ Open the Vite URL printed in Terminal 2, normally `http://127.0.0.1:5173`. The d
 - `GET /api/varieties/?commodity=...&market=...` fills varieties when the exact market changes.
 - `GET /api/prices/history/?commodity=...&market=...&variety=...&start_date=...&end_date=...` loads exact-series records for the history chart.
 - `POST /api/predictions/` submits commodity, exact market label, variety, and horizon.
+- `GET /api/research/observations/` provides the approved district catalog, dependent exact filters, paginated research observations, and selected-series chart data on the Research Progress page.
 
-The client unwraps the API's `{ "success": true, "data": ... }` shape and reports its `{ "success": false, "error": ... }` messages. APMC and non-APMC names remain separate options. Stale predictions show an explicit warning, age, and stale status; the UI does not label them fresh.
+The client unwraps the API's `{ "success": true, "data": ... }` shape. Unsupported exact-series forecast responses use a clear, generic explanation and do not expose model internals; server failures use a safe retry message. APMC and non-APMC names remain separate options. Stale predictions show an explicit warning, age, and stale status; the UI does not label them fresh.
 
-The price-history panel supports 7-day, 30-day, 90-day, 1-year, and custom inclusive date ranges. The chart shows modal, minimum, and maximum historical prices in INR per quintal. Empty ranges and API errors are shown without filling missing dates. The model forecast remains a separate card and never appears as an observed chart point. See [price_history_api.md](price_history_api.md) for the endpoint contract.
+The price-history panel supports 7-day, 30-day, 90-day, 1-year, and custom inclusive date ranges. The chart shows modal, minimum, and maximum historical prices in INR per quintal with date and price axes. Empty ranges and API errors are shown without filling missing dates. The model forecast remains a separate card and never appears as an observed chart point. A forecast result shows the last actual observation, an expected calendar target date computed from the requested horizon, the estimated change relative to the observed modal price, and freshness. See [price_history_api.md](price_history_api.md) for the endpoint contract.
+
+The About Cropwise page describes actual application scope, intended users, source, methodology, technology, and limitations. Research Progress and Research Readiness are separate from the production forecast interface and load curated backend summaries. The read-only District Observation Explorer uses approved local research artifacts; see [district_observation_explorer.md](district_observation_explorer.md) for its filters and record semantics. See [portfolio_project_overview.md](portfolio_project_overview.md) for full project context.
 
 ## Build
 

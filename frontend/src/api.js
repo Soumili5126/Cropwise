@@ -67,9 +67,35 @@ export async function getModelReadiness(signal) {
   return getData(await api.get('/data-monitoring/model-readiness/', { signal }))
 }
 
+export async function getResearchProgress(signal) {
+  return getData(await api.get('/research/progress/', { signal }))
+}
+
+export async function getResearchReadiness(signal) {
+  return getData(await api.get('/research/readiness/', { signal }))
+}
+
+export async function getResearchObservations(request = {}, signal) {
+  return getData(await api.get('/research/observations/', { params: request, signal }))
+}
+
 export function getApiError(error) {
   const payload = error?.response?.data?.error
   if (payload) {
+    if (payload.code === 'no_historical_observations') {
+      return {
+        code: payload.code,
+        message: 'A reliable forecast is currently unavailable for this selected market and variety. No other market or model was substituted.',
+        details: [],
+      }
+    }
+    if (Number(error?.response?.status) >= 500) {
+      return {
+        code: payload.code || 'server_error',
+        message: 'The forecast service could not complete this request. Please try again later.',
+        details: [],
+      }
+    }
     const fieldErrors = Object.values(payload.details || {}).flat()
     return {
       code: payload.code || 'request_error',
@@ -88,4 +114,12 @@ export function getApiError(error) {
     }
   }
   return { code: 'request_error', message: error?.message || 'Something went wrong. Please try again.' }
+}
+
+export function getResearchApiError(error) {
+  if (error?.code === 'ERR_CANCELED') return null
+  if (Number(error?.response?.status) >= 500) {
+    return { code: error.response.data?.error?.code || 'research_service_unavailable', message: 'Approved research observations are temporarily unavailable. Please try again.' }
+  }
+  return getApiError(error)
 }

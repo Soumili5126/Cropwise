@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 import re
 import logging
+import json
 from functools import lru_cache
 from datetime import date
 
@@ -33,7 +34,10 @@ from ml_engine.prediction.prediction_service import PredictionService
 
 from . import catalog
 from .catalog import CatalogError
-from .serializers import PredictionRequestSerializer
+from .serializers import DistrictExplorerRequestSerializer, DistrictExplorerSerializer, PredictionRequestSerializer
+from .research_progress import build_research_progress
+from .research_readiness import build_research_readiness
+from .research_observations import ResearchArtifactError, build_observation_explorer
 from .monitoring import (
     filtered_forecasts, monitoring_metrics, monitoring_summary, record_successful_forecast,
 )
@@ -517,3 +521,65 @@ class ModelReadinessView(APIView):
             },
             "series": records,
         }})
+
+
+class ResearchProgressView(APIView):
+    """Read-only access to fixed, curated research summary artifacts."""
+
+    authentication_classes = []
+    permission_classes = []
+    http_method_names = ["get", "head", "options"]
+
+    def get(self, request):
+        return Response({"success": True, "data": build_research_progress()})
+
+
+class ResearchReadinessView(APIView):
+    """Read-only evidence assessment from a fixed set of research artifacts."""
+
+    authentication_classes = []
+    permission_classes = []
+    http_method_names = ["get", "head", "options"]
+
+    def get(self, request):
+        return Response({"success": True, "data": build_research_readiness()})
+
+
+class ResearchObservationsView(APIView):
+    """Paginated read-only observations from the fixed district research allowlist."""
+
+    authentication_classes = []
+    permission_classes = []
+    http_method_names = ["get", "head", "options"]
+    allowed_parameters = frozenset(("district", "commodity", "market", "variety", "start_date", "end_date", "page", "page_size"))
+
+    def get(self, request):
+        unexpected = sorted(set(request.query_params) - self.allowed_parameters)
+        if unexpected:
+            return _error_response("invalid_query", f"Unsupported query parameter(s): {', '.join(unexpected)}.", status.HTTP_400_BAD_REQUEST)
+        request_serializer = DistrictExplorerRequestSerializer(data=request.query_params)
+        if not request_serializer.is_valid():
+            return _error_response("invalid_query", "Observation explorer filters are invalid.", status.HTTP_400_BAD_REQUEST, request_serializer.errors)
+        values = request_serializer.validated_data
+        district = values.get("district")
+        if district is None and any(key in values for key in ("commodity", "market", "variety", "start_date", "end_date")):
+            return _error_response("invalid_query", "Select a district before applying observation filters.", status.HTTP_400_BAD_REQUEST)
+        start_date, end_date = values.get("start_date"), values.get("end_date")
+        if start_date and end_date and start_date > end_date:
+            return _error_response("invalid_date_range", "start_date must be on or before end_date.", status.HTTP_400_BAD_REQUEST)
+        try:
+            result = build_observation_explorer(
+                district=district, commodity=values.get("commodity"), market=values.get("market"),
+                variety=values.get("variety"), start_date=start_date, end_date=end_date,
+                page=values.get("page", 1), page_size=values.get("page_size", 50),
+            )
+        except (ResearchArtifactError, OSError, UnicodeError, json.JSONDecodeError):
+            logger.exception("Could not load approved research observations.")
+            return _error_response("research_observations_unavailable", "Approved district observations are temporarily unavailable.", status.HTTP_503_SERVICE_UNAVAILABLE)
+        except ValueError as error:
+            return _error_response("invalid_filter", str(error), status.HTTP_400_BAD_REQUEST)
+        response_serializer = DistrictExplorerSerializer(data=result)
+        if not response_serializer.is_valid():
+            logger.error("Approved research observations failed response validation: %s", response_serializer.errors)
+            return _error_response("research_observations_unavailable", "Approved district observations could not be validated.", status.HTTP_503_SERVICE_UNAVAILABLE)
+        return Response({"success": True, "data": response_serializer.validated_data})

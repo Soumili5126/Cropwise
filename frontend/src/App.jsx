@@ -3,11 +3,13 @@ import { getApiError, getCommodities, getHealth, getMarkets, getPriceHistory, ge
 
 const PriceHistory = lazy(() => import('./PriceHistory.jsx'))
 const MarketPricesPage = lazy(() => import('./MarketPricesPage.jsx'))
+const ResearchProgressPage = lazy(() => import('./ResearchProgressPage.jsx'))
 
 const NAV_ITEMS = [
   { id: 'overview', label: 'Overview', icon: 'overview' },
   { id: 'forecast', label: 'Price Forecast', icon: 'forecast' },
   { id: 'markets', label: 'Market Prices', icon: 'chart' },
+  { id: 'research', label: 'Research Progress', icon: 'research' },
   { id: 'about', label: 'About Cropwise', icon: 'leaf' },
 ]
 
@@ -18,6 +20,7 @@ function Icon({ name, size = 20, strokeWidth = 1.8 }) {
     overview: <><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></>,
     forecast: <><path d="M12 21v-9" /><path d="M12 12c0-4.6-2.5-7-7-7 0 4.5 2.3 7 7 7Z" /><path d="M12 15c0-4.4 2.4-6.8 7-6.8 0 4.5-2.4 6.8-7 6.8Z" /></>,
     chart: <><path d="M4 19V5" /><path d="M4 19h17" /><path d="m7 15 4-4 3 2 5-6" /><path d="M16 7h3v3" /></>,
+    research: <><circle cx="8" cy="8" r="4" /><circle cx="16" cy="8" r="4" /><path d="M2.5 20c.5-3.5 2.3-5.2 5.5-5.2" /><path d="M21.5 20c-.5-3.5-2.3-5.2-5.5-5.2" /><path d="M8 20c.3-4.4 1.7-6.6 4-6.6s3.7 2.2 4 6.6" /></>,
     arrow: <><path d="M7 17 17 7" /><path d="M8 7h9v9" /></>,
     chevron: <path d="m7 10 5 5 5-5" />,
     alert: <><path d="M10.3 3.9 2.7 17a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" /><path d="M12 9v4" /><path d="M12 17h.01" /></>,
@@ -35,6 +38,15 @@ function formatDate(value) {
   if (!value) return '—'
   const date = new Date(`${value}T00:00:00`)
   return Number.isNaN(date.getTime()) ? value : date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })
+}
+
+function targetDate(value, horizonDays) {
+  if (!value || !Number.isInteger(Number(horizonDays))) return '—'
+  const [year, month, day] = value.split('-').map(Number)
+  const target = new Date(year, month - 1, day)
+  if (Number.isNaN(target.getTime())) return '—'
+  target.setDate(target.getDate() + Number(horizonDays))
+  return formatDate(`${target.getFullYear()}-${String(target.getMonth() + 1).padStart(2, '0')}-${String(target.getDate()).padStart(2, '0')}`)
 }
 
 function daysSince(value) {
@@ -90,6 +102,8 @@ function ResultPanel({ result }) {
       <div className="result-detail-grid">
         <div className="detail-card"><span>Last observed price</span><strong>₹{formatPrice(result.last_observed_price)}</strong><small>INR per quintal</small></div>
         <div className="detail-card"><span>Last observed</span><strong>{formatDate(result.last_observed_date)}</strong><small>{result.days_since_last_observation ?? '—'} days ago</small></div>
+        <div className="detail-card"><span>Expected target date</span><strong>{targetDate(result.last_observed_date, result.horizon_days)}</strong><small>Calendar days after last observation</small></div>
+        <div className="detail-card"><span>Change vs observed</span><strong>{Number(result.forecast_change_percent) > 0 ? '+' : ''}{formatPrice(result.forecast_change_percent)}%</strong><small>Compared with last modal price</small></div>
         <div className="detail-card"><span>Forecast horizon</span><strong>{result.horizon_days} day{result.horizon_days === 1 ? '' : 's'}</strong><small>From latest observation</small></div>
         <div className="detail-card"><span>Model version</span><strong className="model-name">{result.model_version}</strong><small>{result.model_type}</small></div>
       </div>
@@ -199,8 +213,15 @@ function PageHeading({ kicker, title, description }) {
 }
 
 function AboutPage() {
-  return <><PageHeading kicker="ABOUT CROPWISE" title="Market context for better decisions" description="Cropwise brings local mandi observations and price estimates together in one clear view." />
-    <section className="about-grid"><article className="about-card about-primary"><span className="about-icon"><Icon name="leaf" size={22} /></span><p className="eyebrow">OUR FOCUS</p><h2>Built around local market data.</h2><p>Cropwise helps users explore observed prices and estimates for Potato, Tomato and Onion in Kolkata district, West Bengal.</p></article><article className="about-card"><span className="about-icon"><Icon name="chart" size={22} /></span><h3>Actual observations</h3><p>Historical charts come from cleaned mandi observations. Missing dates are left missing; prices are not invented.</p></article><article className="about-card"><span className="about-icon"><Icon name="forecast" size={22} /></span><h3>Forecasts are estimates</h3><p>Each forecast is tied to the selected crop, market and variety. Market labels remain distinct.</p></article></section>
+  return <><PageHeading kicker="ABOUT CROPWISE" title="Market context for better decisions" description="A research-led agricultural price intelligence project for exploring local mandi observations and short-horizon estimates." />
+    <section className="about-grid">
+      <article className="about-card about-primary"><span className="about-icon"><Icon name="leaf" size={22} /></span><p className="eyebrow">THE PROJECT</p><h2>Wholesale price context for local decisions.</h2><p>Cropwise explores how historical wholesale market observations can help farmers, traders, researchers and agricultural planners understand recent price context in West Bengal.</p></article>
+      <article className="about-card"><span className="about-icon"><Icon name="chart" size={22} /></span><h3>Current application scope</h3><p>Potato, Tomato and Onion observations from Kolkata district. The interface provides 1-day and 7-day horizons where the exact market/variety series is supported by the registered strategy and available data.</p></article>
+      <article className="about-card"><span className="about-icon"><Icon name="pin" size={22} /></span><h3>Data source</h3><p>Market observations are collected from the Government of India Open Government Data platform (Data.gov.in) and retained as exact market and variety labels. Research uses separately documented source datasets.</p></article>
+      <article className="about-card"><span className="about-icon"><Icon name="forecast" size={22} /></span><h3>How estimates are produced</h3><p>The prediction service reads cleaned historical observations and uses the strategy selected in a local model registry. Current strategies include persistence and one registered XGBoost model. Models and choices remain provisional.</p></article>
+      <article className="about-card"><span className="about-icon"><Icon name="overview" size={22} /></span><h3>Technology</h3><p>Python, pandas and NumPy support data processing and modeling; Django REST Framework exposes read-only catalogs, prices and forecast requests; React presents the application.</p></article>
+      <article className="about-card"><span className="about-icon"><Icon name="alert" size={22} /></span><h3>Limitations and responsible use</h3><p>Coverage can be sparse or stale, labels may represent distinct markets, and unsupported series remain unavailable. Forecasts are decision-support estimates, not guaranteed future prices, financial advice or a substitute for local market verification.</p></article>
+    </section>
   </>
 }
 
@@ -285,8 +306,9 @@ export default function App() {
       {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} selectedSeries={selectedSeries} onMarkets={() => setPage('markets')} />}
       {page === 'forecast' && <ForecastPage {...{ apiState, checkHealth, commodities, commodity, setCommodity, market, setMarket, markets, variety, setVariety, varieties, horizon, setHorizon, loading, catalogError, predictionError, result, setResult, setPredictionError, canPredict, handlePrediction }} />}
       {page === 'markets' && <Suspense fallback={<section className="panel loading-page" role="status">Loading market price tools…</section>}><MarketPricesPage commodities={commodities} /></Suspense>}
+      {page === 'research' && <Suspense fallback={<section className="panel loading-page" role="status">Loading research dashboard…</section>}><ResearchProgressPage /></Suspense>}
       {page === 'about' && <AboutPage />}
-      <footer className="page-footer"><span><strong>Cropwise</strong><span className="footer-separator">·</span>Price Intelligence</span><span>Kolkata District, West Bengal <span className="footer-separator">·</span> INR / quintal</span></footer>
+      <footer className="page-footer"><span><strong>Cropwise</strong><span className="footer-separator">·</span>Price Intelligence</span><span>{page === 'research' ? 'West Bengal research pilots' : 'Kolkata District, West Bengal'} <span className="footer-separator">·</span> INR / quintal</span></footer>
     </main>
   </div>
 }

@@ -3,13 +3,17 @@ import React from 'react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 
-const { getHealth, getCommodities, getMarkets, getVarieties, getPriceHistory, predictPrice } = vi.hoisted(() => ({
-  getHealth: vi.fn(), getCommodities: vi.fn(), getMarkets: vi.fn(), getVarieties: vi.fn(), getPriceHistory: vi.fn(), predictPrice: vi.fn(),
+const { getHealth, getCommodities, getMarkets, getVarieties, getPriceHistory, getResearchProgress, predictPrice } = vi.hoisted(() => ({
+  getHealth: vi.fn(), getCommodities: vi.fn(), getMarkets: vi.fn(), getVarieties: vi.fn(), getPriceHistory: vi.fn(), getResearchProgress: vi.fn(), predictPrice: vi.fn(),
 }))
 
 vi.mock('./api.js', () => ({
-  getHealth, getCommodities, getMarkets, getVarieties, getPriceHistory, predictPrice,
-  getApiError: (error) => error?.response?.data?.error || { message: error?.message || 'Request failed' },
+  getHealth, getCommodities, getMarkets, getVarieties, getPriceHistory, getResearchProgress, predictPrice,
+  getApiError: (error) => {
+    const payload = error?.response?.data?.error
+    if (payload?.code === 'no_historical_observations') return { code: payload.code, message: 'A reliable forecast is currently unavailable for this selected market and variety. No other market or model was substituted.' }
+    return payload || { message: error?.message || 'Request failed' }
+  },
 }))
 
 vi.mock('recharts', async (importOriginal) => {
@@ -29,6 +33,10 @@ describe('Cropwise dashboard navigation and forecast flow', () => {
     getMarkets.mockReset().mockResolvedValue(['Bara Bazar APMC'])
     getVarieties.mockReset().mockResolvedValue(['Jyoti'])
     getPriceHistory.mockReset().mockResolvedValue(history)
+    getResearchProgress.mockReset().mockResolvedValue({
+      refreshed_at: '2026-12-14T10:00:00Z', refresh_interval_seconds: 300,
+      pilots: [], benchmark: null, milestones: [],
+    })
     predictPrice.mockReset().mockResolvedValue({
       status: 'success', commodity: 'potato', market: 'Bara Bazar APMC', variety: 'Jyoti', horizon_days: 1,
       predicted_price: 1260, last_observed_price: 1250, last_observed_date: '2026-11-26',
@@ -43,7 +51,7 @@ describe('Cropwise dashboard navigation and forecast flow', () => {
     render(<App />)
     expect(await screen.findByRole('heading', { name: /Understand the Market/i })).toBeTruthy()
     const navigation = within(screen.getByRole('navigation', { name: 'Main navigation' }))
-    for (const item of ['Overview', 'Price Forecast', 'Market Prices', 'About Cropwise']) expect(navigation.getByRole('button', { name: new RegExp(item) })).toBeTruthy()
+    for (const item of ['Overview', 'Price Forecast', 'Market Prices', 'Research Progress', 'About Cropwise']) expect(navigation.getByRole('button', { name: new RegExp(item) })).toBeTruthy()
     expect(screen.queryByText('Model performance')).toBeNull()
     expect(screen.queryByText('Refresh & data freshness')).toBeNull()
     expect(screen.queryByText('Model readiness')).toBeNull()
@@ -78,6 +86,28 @@ describe('Cropwise dashboard navigation and forecast flow', () => {
     expect(predictPrice).toHaveBeenCalledWith({ commodity: 'potato', market: 'Bara Bazar APMC', variety: 'Jyoti', horizon_days: 1 })
     expect(screen.getByText(/Actual market prices may vary/)).toBeTruthy()
     expect(screen.getByText(/The 1-day estimate is 0.8% above/)).toBeTruthy()
+    expect(screen.getByText('27 Nov 2026')).toBeTruthy()
+    expect(screen.getByText('+0.8%')).toBeTruthy()
+  })
+
+  it('explains an unsupported exact series without exposing service internals or showing a forecast', async () => {
+    getMarkets.mockResolvedValueOnce(['Bara Bazar (Posta Bazar) APMC'])
+    getVarieties.mockResolvedValueOnce(['Nasik', 'Other'])
+    predictPrice.mockRejectedValue({ response: { data: { error: {
+      code: 'no_historical_observations',
+      message: 'The XGBoost artifact was not trained for this exact market-variety combination.',
+    } } } })
+    render(<App />)
+    fireEvent.click(within(screen.getByRole('navigation', { name: 'Main navigation' })).getByRole('button', { name: 'Price Forecast' }))
+    fireEvent.change(await screen.findByLabelText('Commodity'), { target: { value: 'onion' } })
+    await waitFor(() => expect(getMarkets).toHaveBeenCalledWith('onion', expect.anything()))
+    fireEvent.change(await screen.findByLabelText('Market'), { target: { value: 'Bara Bazar (Posta Bazar) APMC' } })
+    await waitFor(() => expect(getVarieties).toHaveBeenCalledWith('onion', 'Bara Bazar (Posta Bazar) APMC', expect.anything()))
+    fireEvent.change(await screen.findByLabelText('Variety'), { target: { value: 'Nasik' } })
+    fireEvent.click(screen.getByRole('button', { name: /Predict Crop Price/i }))
+    expect(await screen.findByText(/A reliable forecast is currently unavailable/)).toBeTruthy()
+    expect(screen.queryByText(/XGBoost artifact/)).toBeNull()
+    expect(screen.queryByText('₹1,260')).toBeNull()
   })
 
   it('offers market prices with API-driven selection and historical actuals', async () => {
@@ -91,5 +121,20 @@ describe('Cropwise dashboard navigation and forecast flow', () => {
     fireEvent.change(await screen.findByLabelText('Variety'), { target: { value: 'Jyoti' } })
     expect(await screen.findByRole('heading', { name: 'Historical observations' })).toBeTruthy()
     expect(getPriceHistory).toHaveBeenCalledWith(expect.objectContaining({ commodity: 'tomato', market: 'Bara Bazar APMC', variety: 'Jyoti' }), expect.anything())
+  })
+
+  it('opens the research progress page through the main navigation', async () => {
+    render(<App />)
+    fireEvent.click(within(screen.getByRole('navigation', { name: 'Main navigation' })).getByRole('button', { name: /Research Progress/ }))
+    expect(await screen.findByRole('heading', { name: 'Research progress' })).toBeTruthy()
+    await waitFor(() => expect(getResearchProgress).toHaveBeenCalled())
+  })
+
+  it('shows the complete project scope on About Cropwise', async () => {
+    render(<App />)
+    fireEvent.click(within(screen.getByRole('navigation', { name: 'Main navigation' })).getByRole('button', { name: /About Cropwise/ }))
+    expect(await screen.findByRole('heading', { name: /Wholesale price context for local decisions/ })).toBeTruthy()
+    expect(screen.getByText(/decision-support estimates, not guaranteed future prices/)).toBeTruthy()
+    expect(screen.getByText(/Government of India Open Government Data platform/)).toBeTruthy()
   })
 })
