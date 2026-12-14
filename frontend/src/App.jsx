@@ -166,16 +166,13 @@ function LatestCropCards({ commodities, onForecast }) {
   </div>
 }
 
-function OverviewPage({ commodities, onForecast, selectedSeries, onMarkets }) {
+function OverviewPage({ commodities, onForecast }) {
   return <>
     <section className="welcome-hero">
       <div className="welcome-copy"><p className="eyebrow">KOLKATA DISTRICT · WEST BENGAL</p><h1>Understand the Market.<br /><em>Plan with Confidence.</em></h1><p>Explore mandi prices and AI-powered crop price forecasts.</p><button className="primary-action" type="button" onClick={() => onForecast(commodities[0] || '')}>Explore Price Forecast <Icon name="arrow" size={18} /></button></div>
       <div className="welcome-art" aria-hidden="true"><div className="welcome-sun" /><div className="welcome-field field-back" /><div className="welcome-field field-front" /><div className="welcome-stem stem-a" /><div className="welcome-stem stem-b" /><div className="welcome-stem stem-c" /><div className="welcome-art-caption">LOCAL MARKET<br />INTELLIGENCE</div></div>
     </section>
     <section className="overview-section"><div className="section-heading"><div><p className="eyebrow">TODAY’S MARKET SNAPSHOT</p><h2>Explore commodities</h2></div><span>Latest observed prices · INR / quintal</span></div><LatestCropCards commodities={commodities} onForecast={onForecast} /></section>
-    <section className="overview-trends panel"><div className="section-heading trend-heading"><div><p className="eyebrow">ACTUAL MARKET OBSERVATIONS</p><h2>Explore market trends</h2></div><button className="subtle-action" type="button" onClick={onMarkets}>Open market prices <Icon name="arrow" size={16} /></button></div>
-      {selectedSeries.commodity && selectedSeries.market && selectedSeries.variety ? <Suspense fallback={<div className="chart-loading" role="status">Loading observed prices…</div>}><PriceHistory {...selectedSeries} compact /></Suspense> : <div className="trend-empty"><span className="trend-empty-icon"><Icon name="chart" size={20} /></span><div><strong>Choose a market series to see its price trend</strong><p>Historical charts show actual observations only. No missing dates or prices are filled.</p></div><button className="subtle-action" type="button" onClick={onMarkets}>Choose a series <Icon name="arrow" size={16} /></button></div>}
-    </section>
   </>
 }
 
@@ -283,7 +280,6 @@ export default function App() {
 
   const canPredict = Boolean(commodity && market && variety && apiState === 'online' && !loading.prediction)
   const goToForecast = (crop) => { if (crop) setCommodity(crop); setPage('forecast') }
-  const selectedSeries = { commodity, market, variety }
   const pageName = NAV_ITEMS.find((item) => item.id === page)?.label || 'Overview'
 
   return <div className="app-shell">
@@ -303,7 +299,7 @@ export default function App() {
           <strong>Cropwise</strong>
         </div>
         <div className="breadcrumb">Cropwise <span>/</span> {pageName}</div></header>
-      {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} selectedSeries={selectedSeries} onMarkets={() => setPage('markets')} />}
+      {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} />}
       {page === 'forecast' && <ForecastPage {...{ apiState, checkHealth, commodities, commodity, setCommodity, market, setMarket, markets, variety, setVariety, varieties, horizon, setHorizon, loading, catalogError, predictionError, result, setResult, setPredictionError, canPredict, handlePrediction }} />}
       {page === 'markets' && <Suspense fallback={<section className="panel loading-page" role="status">Loading market price tools…</section>}><MarketPricesPage commodities={commodities} /></Suspense>}
       {page === 'research' && <Suspense fallback={<section className="panel loading-page" role="status">Loading research dashboard…</section>}><ResearchProgressPage /></Suspense>}
