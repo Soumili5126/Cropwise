@@ -48,7 +48,10 @@ button:disabled { cursor: not-allowed; }
 .main-content { margin-left: 244px; max-width: 1700px; padding: 0 48px 20px; }
 .topbar { height: 75px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e5eae2; }
 .breadcrumb { color: #7b8980; font-size: 11px; }
-.breadcrumb span { padding: 0 8px; color: #b0b9b1; }
+.breadcrumb button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.breadcrumb button:hover { text-decoration: underline; }
+.breadcrumb button:focus-visible { outline: 2px solid #56875d; outline-offset: 3px; }
+.breadcrumb span[aria-hidden] { padding: 0 8px; color: #b0b9b1; }
 .api-status { border: 1px solid #e1e8df; border-radius: 20px; background: #fff; min-height: 34px; display: flex; gap: 8px; align-items: center; padding: 0 11px; color: #4c6254; font-size: 10px; font-weight: 600; cursor: pointer; }
 .api-status svg { color: var(--green-700); }
 .status-light { width: 7px; height: 7px; border-radius: 50%; background: #d4ab42; box-shadow: 0 0 0 3px #f6f0dc; }

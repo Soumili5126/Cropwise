@@ -298,7 +298,7 @@ export default function App() {
           </span>
           <strong>Cropwise</strong>
         </div>
-        <div className="breadcrumb">Cropwise <span>/</span> {pageName}</div></header>
+        <nav className="breadcrumb" aria-label="Breadcrumb"><button type="button" onClick={() => setPage('overview')}>Cropwise</button> <span aria-hidden="true">/</span> <span aria-current="page" className="breadcrumb-current">{pageName}</span></nav></header>
       {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} />}
       {page === 'forecast' && <ForecastPage {...{ apiState, checkHealth, commodities, commodity, setCommodity, market, setMarket, markets, variety, setVariety, varieties, horizon, setHorizon, loading, catalogError, predictionError, result, setResult, setPredictionError, canPredict, handlePrediction }} />}
       {page === 'markets' && <Suspense fallback={<section className="panel loading-page" role="status">Loading market price tools…</section>}><MarketPricesPage commodities={commodities} /></Suspense>}

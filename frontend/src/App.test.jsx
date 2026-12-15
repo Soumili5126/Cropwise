@@ -64,6 +64,15 @@ describe('Cropwise dashboard navigation and forecast flow', () => {
     expect(screen.getAllByText(/Observed 26 Nov 2026/).length).toBeGreaterThan(0)
   })
 
+  it('returns to the overview when the Cropwise breadcrumb is clicked', async () => {
+    render(<App />)
+    fireEvent.click(within(screen.getByRole('navigation', { name: 'Main navigation' })).getByRole('button', { name: 'Price Forecast' }))
+    expect(screen.getByRole('heading', { name: /Plan ahead with a market estimate/i })).toBeTruthy()
+    fireEvent.click(within(screen.getByRole('navigation', { name: 'Breadcrumb' })).getByRole('button', { name: 'Cropwise' }))
+    expect(await screen.findByRole('heading', { name: /Understand the Market/i })).toBeTruthy()
+    expect(within(screen.getByRole('navigation', { name: 'Main navigation' })).getByRole('button', { name: /Overview/ }).getAttribute('aria-current')).toBe('page')
+  })
+
   it('marks an older latest observation with a visible freshness warning', async () => {
     const old = new Date(); old.setDate(old.getDate() - 45)
     const oldDate = `${old.getFullYear()}-${String(old.getMonth() + 1).padStart(2, '0')}-${String(old.getDate()).padStart(2, '0')}`
