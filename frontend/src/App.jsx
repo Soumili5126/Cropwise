@@ -93,6 +93,7 @@ function ResultPanel({ result }) {
     <div className="result-content" aria-live="polite">
       {stale ? <div className="freshness-banner stale-banner" role="alert"><Icon name="alert" size={20} /><div><strong>This forecast uses an older observation</strong><p>{result.stale_data_warning || `The last observation is ${result.days_since_last_observation} days old.`}</p></div></div>
         : !confirmedFresh ? <div className="freshness-banner unknown-banner" role="status"><Icon name="alert" size={20} /><div><strong>Data freshness could not be confirmed</strong><p>Check the observation date before relying on this estimate.</p></div></div> : null}
+      {result.model_type === 'persistence' && <div className="freshness-banner unknown-banner" role="status"><div><strong>Last observed price baseline</strong><p>This estimate carries forward the latest observed price for this market and variety.</p></div></div>}
       <div className={`prediction-price-card ${stale ? 'prediction-is-stale' : ''}`}>
         <div className="price-topline"><span>Predicted modal price <span className="forecast-origin">ESTIMATE</span></span><span className={`freshness-pill ${stale ? 'pill-stale' : confirmedFresh ? 'pill-fresh' : 'pill-unknown'}`}>{freshnessLabel}</span></div>
         <div className="predicted-price"><span className="rupee">₹</span>{formatPrice(result.predicted_price)}</div>

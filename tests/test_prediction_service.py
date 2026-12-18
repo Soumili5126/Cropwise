@@ -173,6 +173,24 @@ def test_xgboost_uses_training_feature_order_and_past_only_historical_features(s
     assert features["Modal_Price"] == 115.0
 
 
+def test_uncovered_one_day_series_uses_its_own_latest_price_as_baseline(setup_prediction):
+    _, processed_dir, service, model = setup_prediction
+    path = processed_dir / "mandi_prices_onion_cleaned.csv"
+    rows = pd.read_csv(path)
+    rows = pd.concat([rows, pd.DataFrame([
+        _raw_row("onion", "Uncovered market", "Nasik", "2025-01-02", 230.0),
+    ])], ignore_index=True)
+    rows.to_csv(path, index=False)
+
+    result = service.predict("onion", "Uncovered market", "Nasik", 1)
+
+    assert result["predicted_price"] == 230.0
+    assert result["model_type"] == "persistence"
+    assert result["model_version"] == "persistence-fallback-v1"
+    assert "does not cover" in result["explanation"]
+    assert model.features is None
+
+
 def test_market_and_variety_are_filtered_exactly_without_cross_series_price_borrowing(setup_prediction):
     registry, processed_dir, service, _ = setup_prediction
     path = processed_dir / "mandi_prices_potato_cleaned.csv"

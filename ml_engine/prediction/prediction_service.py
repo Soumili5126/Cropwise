@@ -119,15 +119,12 @@ class PredictionService:
         return entry
 
     @staticmethod
-    def _verify_xgboost_series(entry: dict[str, Any], request: PredictionRequest) -> None:
+    def _xgboost_covers_series(entry: dict[str, Any], request: PredictionRequest) -> bool:
         eligible = entry.get("eligible_market_variety_combinations", [])
-        if not any(
+        return any(
             str(item.get("Market")) == request.market and str(item.get("Variety")) == request.variety
             for item in eligible if isinstance(item, dict)
-        ):
-            raise NoHistoricalObservationsError(
-                "The XGBoost artifact was not trained for this exact market-variety combination."
-            )
+        )
 
     def predict(
         self, commodity: str, market: str, variety: str, horizon_days: int,
@@ -173,11 +170,18 @@ class PredictionService:
                 f"maximum of {self.max_staleness_days} days. Treat this forecast as stale."
             )
         algorithm = str(entry["selected_algorithm"]).casefold()
+        fallback = (request.horizon_days == 1 and algorithm == "xgboost"
+                    and not self._xgboost_covers_series(entry, request))
+        if fallback:
+            algorithm = "persistence"
 
         if algorithm == "persistence":
             predicted = last_price
         elif algorithm == "xgboost":
-            self._verify_xgboost_series(entry, request)
+            if not self._xgboost_covers_series(entry, request):
+                raise NoHistoricalObservationsError(
+                    "The XGBoost artifact was not trained for this exact market-variety combination."
+                )
             model_row = self.feature_builder.build_latest_model_row(
                 source_data, request.commodity, request.market, request.variety,
                 latest["Arrival_Date"], entry,
@@ -210,6 +214,8 @@ class PredictionService:
             f"{'above' if forecast_change > 0 else 'below' if forecast_change < 0 else 'equal to'} "
             f"the last observed modal price. {trend_text}"
         )
+        if fallback:
+            explanation += " The one-day model does not cover this market and variety, so this baseline carries forward the latest observed price."
         response = PredictionResponse(
             commodity=crop,
             market=request.market,
@@ -223,7 +229,7 @@ class PredictionService:
             explanation=explanation,
             price_unit=PRICE_UNIT,
             model_type=algorithm,
-            model_version=str(entry["model_version"]),
+            model_version="persistence-fallback-v1" if fallback else str(entry["model_version"]),
             status="stale_data" if is_stale else "success",
             data_freshness_status="stale" if is_stale else "fresh",
             days_since_last_observation=days_since_last_observation,
