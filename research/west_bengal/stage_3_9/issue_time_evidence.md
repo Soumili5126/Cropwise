@@ -1,0 +1,7 @@
+# Issue-time evidence
+
+The four completed archives retain 20 observation occurrences with source resource ID, acquisition run and page references, exact identities, observation dates, record fingerprints, archive-scoped first-seen times and UTC retrieval times. Archive hashes and record-to-page consistency passed. Source publication and revision timestamps are absent for all 20 occurrences and remain null; resource-level created/updated fields are not record publication or revision times.
+
+First-seen establishes this archive's possession of an exact version from its capture time, not when the provider first published it. All captures occurred on 15 December 2026; records for 8, 13 and 14 December were therefore obtained later. The newly visible 13-to-14 December pairs are descriptive and cannot establish what was available on 13 December. Exact-date targets are not issue-time-qualified pairs.
+
+Historical replay would require an independently verifiable time-stamped version history or source publication/revision feed, or prospective archived copies actually held at or before each future simulated issue time, with defensible feature availability and target evaluation rules. Future issues and source revisions must be defined explicitly. An archival first-seen timestamp cannot retrospectively prove that an earlier source response existed. No old evaluation holdout is an untouched future test.

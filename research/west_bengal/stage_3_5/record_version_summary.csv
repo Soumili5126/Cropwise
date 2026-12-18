@@ -1,0 +1,1 @@
+run_id,page_id,source_id,source_record_sha256,snapshot_sha256,classification,state,district,commodity,market,variety,grade,observation_date_raw,first_collection_at_utc,retrieval_at_utc,source_publication_at_utc,source_revision_at_utc

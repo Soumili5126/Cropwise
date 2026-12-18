@@ -1,0 +1,161 @@
+state,district,commodity,market,variety,grade,horizon_days,observations,aligned_pairs,eligible,reason
+West Bengal,Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,1198,531,True,
+West Bengal,Nadia,onion,Bethuadahari,Dry F.A.Q.,Non-FAQ,1,6,1,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Bethuadahari,Local,FAQ,1,57,41,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari,Nasik,FAQ,1,106,37,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari,Other,FAQ,1,8,2,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,FAQ,1,10,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,Grade A,1,39,8,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,Grade Range-1,1,1,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Nasik,FAQ,1,8,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Nasik,Grade A,1,234,139,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah,Onion,FAQ,1,197,101,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah,Other,FAQ,1,2343,1073,True,
+West Bengal,Nadia,onion,Chakdah APMC,Onion,FAQ,1,108,57,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah APMC,Other,FAQ,1,84,25,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani,Big,FAQ,1,448,291,True,
+West Bengal,Nadia,onion,Kalyani,Onion,FAQ,1,2239,1112,True,
+West Bengal,Nadia,onion,Kalyani,Onion,Non-FAQ,1,1,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Kalyani,Other,FAQ,1,481,264,True,
+West Bengal,Nadia,onion,Kalyani APMC,Onion,FAQ,1,2,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Onion,Local,1,55,21,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Onion,Medium,1,3,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Other,Local,1,33,2,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Other,Medium,1,139,63,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur,Local,FAQ,1,113,52,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur,Nasik,FAQ,1,1123,738,True,
+West Bengal,Nadia,onion,Karimpur,Nasik,Non-FAQ,1,5,1,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Karimpur,Other,FAQ,1,3,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Local,FAQ,1,10,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Local,Grade A,1,47,15,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Nasik,FAQ,1,11,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Nasik,Grade A,1,230,141,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia,Local,FAQ,1,281,155,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia,Nasik,FAQ,1,1389,783,True,
+West Bengal,Nadia,onion,Nadia,Other,FAQ,1,1561,775,True,
+West Bengal,Nadia,onion,Nadia,Other,Non-FAQ,1,3,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Nadia APMC,Local,FAQ,1,37,6,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia APMC,Nasik,FAQ,1,161,83,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia APMC,Nasik,Grade A,1,1,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Ranaghat,Other,FAQ,1,2658,1652,True,
+West Bengal,Nadia,onion,Ranaghat APMC,Other,FAQ,1,180,76,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Ranaghat(Kalyani),Nasik,FAQ,1,6,1,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,1198,516,True,
+West Bengal,Nadia,onion,Bethuadahari,Dry F.A.Q.,Non-FAQ,7,6,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Bethuadahari,Local,FAQ,7,57,36,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari,Nasik,FAQ,7,106,31,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari,Other,FAQ,7,8,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,FAQ,7,10,2,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,Grade A,7,39,9,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Local,Grade Range-1,7,1,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Nasik,FAQ,7,8,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Bethuadahari APMC,Nasik,Grade A,7,234,131,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah,Onion,FAQ,7,197,86,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah,Other,FAQ,7,2343,1148,True,
+West Bengal,Nadia,onion,Chakdah APMC,Onion,FAQ,7,108,47,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Chakdah APMC,Other,FAQ,7,84,20,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani,Big,FAQ,7,448,266,True,
+West Bengal,Nadia,onion,Kalyani,Onion,FAQ,7,2239,1191,True,
+West Bengal,Nadia,onion,Kalyani,Onion,Non-FAQ,7,1,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Kalyani,Other,FAQ,7,481,263,True,
+West Bengal,Nadia,onion,Kalyani APMC,Onion,FAQ,7,2,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Onion,Local,7,55,20,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Onion,Medium,7,3,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Other,Local,7,33,2,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Kalyani APMC,Other,Medium,7,139,51,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur,Local,FAQ,7,113,37,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur,Nasik,FAQ,7,1123,692,True,
+West Bengal,Nadia,onion,Karimpur,Nasik,Non-FAQ,7,5,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Karimpur,Other,FAQ,7,3,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Local,FAQ,7,10,2,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Local,Grade A,7,47,12,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Nasik,FAQ,7,11,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Karimpur APMC,Nasik,Grade A,7,230,136,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia,Local,FAQ,7,281,145,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia,Nasik,FAQ,7,1389,833,True,
+West Bengal,Nadia,onion,Nadia,Other,FAQ,7,1561,844,True,
+West Bengal,Nadia,onion,Nadia,Other,Non-FAQ,7,3,0,False,Insufficient grade-specific history.
+West Bengal,Nadia,onion,Nadia APMC,Local,FAQ,7,37,5,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia APMC,Nasik,FAQ,7,161,90,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Nadia APMC,Nasik,Grade A,7,1,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Ranaghat,Other,FAQ,7,2658,1643,True,
+West Bengal,Nadia,onion,Ranaghat APMC,Other,FAQ,7,180,71,False,Existing horizon-specific research screen not passed.
+West Bengal,Nadia,onion,Ranaghat(Kalyani),Nasik,FAQ,7,6,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Champadanga,Nasik,FAQ,1,1361,1138,True,
+West Bengal,Hooghly,onion,Champadanga,Other,FAQ,1,37,15,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,300,189,True,
+West Bengal,Hooghly,onion,Champadanga APMC,Other,FAQ,1,35,24,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur,Nasik,FAQ,1,1331,1077,True,
+West Bengal,Hooghly,onion,Kalipur,Nasik,Non-FAQ,1,1,0,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Kalipur,Other,FAQ,1,48,29,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur APMC,Nasik,FAQ,1,278,212,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Kalipur(Arambagh Kishak Bazar)APMC,Nasik,FAQ,1,47,29,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur(Arambagh Krishak Bazar)APMC,Nasik,FAQ,1,110,72,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur(Arambagh)APMC,Nasik,FAQ,1,50,39,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Dry F.A.Q.,FAQ,1,207,162,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Local,FAQ,1,76,54,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Nasik,FAQ,1,924,666,True,
+West Bengal,Hooghly,onion,Pandua,Nasik,Non-FAQ,1,2,0,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,346,255,True,
+West Bengal,Hooghly,onion,Sheoraphuly,1st Sort,FAQ,1,95,64,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Bellary,FAQ,1,11,3,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Local,FAQ,1,1108,776,True,
+West Bengal,Hooghly,onion,Sheoraphuly,Medium,FAQ,1,121,82,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,2812,2009,True,
+West Bengal,Hooghly,onion,Sheoraphuly,Onion,FAQ,1,17,6,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Other,FAQ,1,1426,1050,True,
+West Bengal,Hooghly,onion,Sheoraphuly APMC,Local,FAQ,1,40,29,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,305,218,True,
+West Bengal,Hooghly,onion,Champadanga,Nasik,FAQ,7,1361,1133,True,
+West Bengal,Hooghly,onion,Champadanga,Other,FAQ,7,37,12,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,300,183,True,
+West Bengal,Hooghly,onion,Champadanga APMC,Other,FAQ,7,35,17,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur,Nasik,FAQ,7,1331,1058,True,
+West Bengal,Hooghly,onion,Kalipur,Nasik,Non-FAQ,7,1,0,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Kalipur,Other,FAQ,7,48,24,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur APMC,Nasik,FAQ,7,278,205,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Kalipur(Arambagh Kishak Bazar)APMC,Nasik,FAQ,7,47,27,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur(Arambagh Krishak Bazar)APMC,Nasik,FAQ,7,110,67,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Kalipur(Arambagh)APMC,Nasik,FAQ,7,50,34,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Dry F.A.Q.,FAQ,7,207,158,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Local,FAQ,7,76,49,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Pandua,Nasik,FAQ,7,924,648,True,
+West Bengal,Hooghly,onion,Pandua,Nasik,Non-FAQ,7,2,0,False,Insufficient grade-specific history.
+West Bengal,Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,346,250,True,
+West Bengal,Hooghly,onion,Sheoraphuly,1st Sort,FAQ,7,95,57,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Bellary,FAQ,7,11,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Local,FAQ,7,1108,662,True,
+West Bengal,Hooghly,onion,Sheoraphuly,Medium,FAQ,7,121,75,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,2812,1890,True,
+West Bengal,Hooghly,onion,Sheoraphuly,Onion,FAQ,7,17,3,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly,Other,FAQ,7,1426,1002,True,
+West Bengal,Hooghly,onion,Sheoraphuly APMC,Local,FAQ,7,40,22,False,Existing horizon-specific research screen not passed.
+West Bengal,Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,305,202,True,
+West Bengal,Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,4160,2514,True,
+West Bengal,Purba Bardhaman,onion,Burdwan,Other,FAQ,1,147,79,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Burdwan APMC,Nasik,FAQ,1,243,100,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna,Local,FAQ,1,1880,997,True,
+West Bengal,Purba Bardhaman,onion,Kalna,Nasik,FAQ,1,5,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna,Other,FAQ,1,3445,1940,True,
+West Bengal,Purba Bardhaman,onion,Kalna,Other,Non-FAQ,1,1,0,False,Insufficient grade-specific history.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Local,FAQ,1,235,119,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Nasik,FAQ,1,84,48,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Other,FAQ,1,62,29,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa,Onion,FAQ,1,51,20,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa,Other,FAQ,1,3638,2025,True,
+West Bengal,Purba Bardhaman,onion,Katwa APMC,Onion,FAQ,1,188,74,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa APMC,Other,FAQ,1,6,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,4160,2561,True,
+West Bengal,Purba Bardhaman,onion,Burdwan,Other,FAQ,7,147,77,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Burdwan APMC,Nasik,FAQ,7,243,96,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna,Local,FAQ,7,1880,988,True,
+West Bengal,Purba Bardhaman,onion,Kalna,Nasik,FAQ,7,5,0,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna,Other,FAQ,7,3445,1876,True,
+West Bengal,Purba Bardhaman,onion,Kalna,Other,Non-FAQ,7,1,0,False,Insufficient grade-specific history.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Local,FAQ,7,235,120,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Nasik,FAQ,7,84,42,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Kalna APMC,Other,FAQ,7,62,28,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa,Onion,FAQ,7,51,18,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa,Other,FAQ,7,3638,2171,True,
+West Bengal,Purba Bardhaman,onion,Katwa APMC,Onion,FAQ,7,188,89,False,Existing horizon-specific research screen not passed.
+West Bengal,Purba Bardhaman,onion,Katwa APMC,Other,FAQ,7,6,0,False,Existing horizon-specific research screen not passed.

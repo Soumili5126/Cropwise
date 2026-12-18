@@ -1,0 +1,11 @@
+feature,status,availability,reason
+calendar_weekday_month,conditionally_eligible,"Deterministic calendar known at issue time, subject to verified issue timestamp.",Not external; no historical label is needed.
+festival_calendar,not_qualified,Historical as-announced calendar and local applicability not validated.,Do not reconstruct announcements or local observance retrospectively.
+lagged_modal_price,not_qualified,Original publication and revision timestamps absent.,Collection timestamp is retrospective and not first publication; historical issue-time availability cannot be demonstrated.
+rolling_price_statistics,not_qualified,Depends on individual lagged prices being available before issue.,No row-level publication and revision timestamps.
+historical_seasonal_price,not_qualified,Depends on historical prices and training labels available before issue.,Original publication and revision timestamps not established.
+market_arrivals,not_qualified,Retrospective CEDA collection; no publication or revision times.,Unit and conversion unverified; variety granularity and exact availability unresolved.
+weather_observations,not_qualified,Backfill collection time is later than historical origins; revisions possible.,No validated district production-area mapping; Kolkata grid point is not a substitute.
+weather_forecasts,not_qualified,No archived as-issued district forecasts in the retained research datasets.,Forecast issue time and geographic mapping are not established.
+other_market_prices,not_qualified,No verified issue-time publication or revision information.,No verified market identity or contemporaneous information-transfer mapping.
+annual_production,not_qualified,Historical estimate release and revision dates are not aligned.,Sparse annual district totals do not establish market-level availability or season.

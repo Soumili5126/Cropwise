@@ -1,0 +1,529 @@
+district,commodity,market,variety,grade,horizon_days,split,window,population,n,mae,rmse,mape_percent,mape_excluded_zero
+Hooghly,onion,Champadanga,Nasik,FAQ,1,holdout,1,strict,228,57.01754385964912,106.9923755276638,2.1490951380507286,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,holdout,1,additional_no_prior7,64,49.21875,84.54843286542926,1.7719035987754908,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,holdout,1,alternative_all,292,55.30821917808219,102.49457052108356,2.066423019853416,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,1,strict,76,60.526315789473685,133.52508142076175,2.179958301979922,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,1,alternative_all,76,60.526315789473685,133.52508142076175,2.179958301979922,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,2,strict,76,48.68421052631579,81.11071056538127,2.3561896955734687,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,2,additional_no_prior7,3,16.666666666666668,28.867513459481287,0.8547008547008547,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,2,alternative_all,79,47.46835443037975,79.75436974655926,2.2991711319960273,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,3,strict,76,62.5,101.22603680039929,2.2597487710332027,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Champadanga,Nasik,FAQ,1,validation,3,alternative_all,76,62.5,101.22603680039929,2.2597487710332027,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,holdout,1,strict,227,235.68281938325993,362.20081075665104,8.574848746426165,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,holdout,1,additional_no_prior7,59,203.38983050847457,317.0307155091935,7.95876651428155,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,holdout,1,alternative_all,286,229.020979020979,353.35554312921124,8.447754859375353,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,1,strict,76,355.2631578947368,514.0141304631512,13.305753246075897,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,1,alternative_all,76,355.2631578947368,514.0141304631512,13.305753246075897,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,2,strict,76,219.73684210526315,265.567911821955,10.486656689758698,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,2,additional_no_prior7,3,133.33333333333334,141.4213562373095,7.309941520467836,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,2,alternative_all,79,216.45569620253164,261.93051547444577,10.366021936494489,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,3,strict,75,256.0,318.04087787578504,9.362039095213147,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Champadanga,Nasik,FAQ,7,validation,3,alternative_all,75,256.0,318.04087787578504,9.362039095213147,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,holdout,1,strict,38,44.73684210526316,90.32106474595007,1.0390857537684752,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,holdout,1,additional_no_prior7,7,28.571428571428573,53.45224838248488,0.6211180124223602,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,holdout,1,alternative_all,45,42.22222222222222,85.63488385776752,0.9740685495590798,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,1,strict,13,61.53846153846154,96.07689228305227,3.158692629516428,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,1,additional_no_prior7,1,200.0,200.0,8.0,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,1,alternative_all,14,71.42857142857143,106.90449676496976,3.504500298836683,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,2,strict,13,38.46153846153846,112.6601424298216,1.3187079007108036,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,2,additional_no_prior7,7,0.0,0.0,0.0,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,2,alternative_all,20,25.0,90.82951062292474,0.8571601354620224,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,3,strict,12,145.83333333333334,212.62251370288456,3.4824720618259946,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,3,additional_no_prior7,7,14.285714285714286,37.79644730092272,0.303951367781155,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,1,validation,3,alternative_all,19,97.36842105263158,170.52550357181488,2.3114381219147377,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,holdout,1,strict,37,213.51351351351352,362.796942685053,5.405707053304307,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,holdout,1,additional_no_prior7,8,150.0,165.83123951777,3.3620365142104274,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,holdout,1,alternative_all,45,202.22222222222223,336.3199534834517,5.042387846354284,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,1,strict,13,276.9230769230769,325.8125936084211,12.544404616486998,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,1,additional_no_prior7,2,150.0,158.11388300841898,7.828282828282829,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,1,alternative_all,15,260.0,308.7609647175843,11.915588378059775,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,2,strict,12,166.66666666666666,220.79402165819616,6.112486337329104,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,2,additional_no_prior7,5,0.0,0.0,0.0,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,2,alternative_all,17,117.6470588235294,185.50408272025268,4.314696238114662,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,3,strict,12,500.0,605.5300708194984,12.484291546791548,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,3,additional_no_prior7,8,400.0,489.89794855663564,8.997598589353908,0
+Hooghly,onion,Champadanga APMC,Nasik,FAQ,7,validation,3,alternative_all,20,460.0,562.1387729022078,11.089614363816489,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,holdout,1,strict,216,40.74074074074074,95.74271077563381,1.6115501724645862,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,holdout,1,additional_no_prior7,42,57.142857142857146,113.38934190276817,2.0985292569282437,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,holdout,1,alternative_all,258,43.41085271317829,98.83036912035246,1.6908258373772744,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,1,strict,72,50.0,80.79466429027215,2.4688021028833385,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,1,additional_no_prior7,8,18.75,30.618621784789728,0.9375000000000001,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,1,alternative_all,80,46.875,77.25768570181222,2.315671892595005,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,2,strict,72,66.66666666666667,105.16191220103302,2.2131890315881737,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,2,additional_no_prior7,0,,,,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,2,alternative_all,72,66.66666666666667,105.16191220103302,2.2131890315881737,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,3,strict,71,70.4225352112676,125.59716512455185,1.645013274015405,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,3,additional_no_prior7,5,80.0,141.4213562373095,1.8730158730158728,0
+Hooghly,onion,Kalipur,Nasik,FAQ,1,validation,3,alternative_all,76,71.05263157894737,126.6989801811655,1.6600134450022779,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,holdout,1,strict,212,203.06603773584905,336.2704717763355,8.642711930752075,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,holdout,1,additional_no_prior7,44,190.9090909090909,292.90861125179396,7.321225224293077,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,holdout,1,alternative_all,256,200.9765625,329.22434884892704,8.415581403079434,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,1,strict,71,185.91549295774647,241.18253271020072,9.314966612495496,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,1,additional_no_prior7,7,278.57142857142856,340.69257193462346,13.371578113572882,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,1,alternative_all,78,194.23076923076923,251.72481922803047,9.679021490797316,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,2,strict,71,235.2112676056338,302.9491195136314,7.805063811741587,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,2,additional_no_prior7,0,,,,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,2,alternative_all,71,235.2112676056338,302.9491195136314,7.805063811741587,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,3,strict,70,320.0,416.1043825085926,7.403913122972507,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,3,additional_no_prior7,5,200.0,260.76809620810593,4.451505940867643,0
+Hooghly,onion,Kalipur,Nasik,FAQ,7,validation,3,alternative_all,75,312.0,407.5945698035406,7.207085977498849,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,holdout,1,strict,134,106.34328358208955,169.11755162802208,3.0512906848064056,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,holdout,1,additional_no_prior7,32,100.0,154.61646096066227,3.0993514380150904,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,holdout,1,alternative_all,166,105.12048192771084,166.42050093822613,3.060555408316514,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,1,strict,45,110.0,260.4483314082341,2.8220130784071626,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,1,additional_no_prior7,26,145.0,311.009522485925,3.4844091245882467,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,1,alternative_all,71,122.8169014084507,280.02514977594825,3.0645806446143204,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,2,strict,44,65.9090909090909,122.00968664972316,3.0504613380710057,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,2,additional_no_prior7,16,31.25,90.13878188659973,1.1696428571428572,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,2,alternative_all,60,56.666666666666664,114.38239957848994,2.548909743156833,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,3,strict,44,59.09090909090909,110.91048806869603,2.4145744784266734,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Pandua,Nasik,FAQ,1,validation,3,alternative_all,44,59.09090909090909,110.91048806869603,2.4145744784266734,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,holdout,1,strict,130,334.2307692307692,437.4093312641182,9.364169307154715,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,holdout,1,additional_no_prior7,25,318.0,409.7560249709576,9.543484497430867,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,holdout,1,alternative_all,155,331.61290322580646,433.0685708946958,9.393091112037965,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,1,strict,44,392.04545454545456,611.0255908939271,11.633406400634529,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,1,additional_no_prior7,29,372.41379310344826,600.574437661489,9.944166148445593,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,1,alternative_all,73,384.24657534246575,606.8953104187074,10.962338355244402,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,2,strict,43,198.8372093023256,277.76098140433203,9.735312725249404,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,2,additional_no_prior7,16,153.125,226.72946434021318,7.425463950046733,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,2,alternative_all,59,186.4406779661017,264.89524632470045,9.108913057397832,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,3,strict,43,241.86046511627907,306.5657484774431,9.56040099354718,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Pandua,Nasik,FAQ,7,validation,3,alternative_all,43,241.86046511627907,306.5657484774431,9.56040099354718,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,holdout,1,strict,51,123.03921568627452,182.13736466700934,3.1183168231592133,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,holdout,1,additional_no_prior7,17,120.58823529411765,180.68497121656083,3.2024617258762573,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,holdout,1,alternative_all,68,122.42647058823529,181.7753542473916,3.1393530488384744,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,1,strict,17,26.470588235294116,46.96682183138621,1.6796403312057961,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,1,alternative_all,17,26.470588235294116,46.96682183138621,1.6796403312057961,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,2,strict,17,189.7058823529412,500.40424834797903,8.659259058450662,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,2,additional_no_prior7,2,125.0,145.7737973711325,5.303030303030303,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,2,alternative_all,19,182.89473684210526,475.6920166839487,8.305971821037994,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,3,strict,17,73.52941176470588,121.57060403200225,2.853304634579121,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,3,additional_no_prior7,6,25.0,32.274861218395145,1.0598093794321723,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,1,validation,3,alternative_all,23,60.869565217391305,105.80950890119964,2.385436307149482,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,holdout,1,strict,50,288.5,378.07076057267375,7.181484790206211,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,holdout,1,additional_no_prior7,11,309.09090909090907,360.2398191104466,7.840851216519665,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,holdout,1,alternative_all,61,292.21311475409834,374.91802382676127,7.300386932656178,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,1,strict,17,95.58823529411765,132.42645017473797,5.910558480879973,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,1,alternative_all,17,95.58823529411765,132.42645017473797,5.910558480879973,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,2,strict,17,464.70588235294116,828.2689247851243,18.74430765287079,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,2,additional_no_prior7,2,75.0,106.06601717798213,3.3333333333333335,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,2,alternative_all,19,423.6842105263158,784.2193570679061,17.122099829761584,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,3,strict,16,390.625,583.1621772714687,11.072472543712106,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,3,additional_no_prior7,8,196.875,276.84043237937624,7.149995015948964,0
+Hooghly,onion,Pandua APMC,Dry F.A.Q.,FAQ,7,validation,3,alternative_all,24,326.0416666666667,502.260515071611,9.764980034457722,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,holdout,1,strict,156,38.46153846153846,79.2593923901217,2.279804377827199,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,holdout,1,additional_no_prior7,23,30.434782608695652,55.16772843673704,2.413433752947819,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,holdout,1,alternative_all,179,37.43016759776536,76.58930596179533,2.296974632730966,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,1,strict,52,40.38461538461539,63.54889093022425,4.677130071048265,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,1,additional_no_prior7,24,40.625,72.3489806424389,5.492716276385007,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,1,alternative_all,76,40.46052631578947,66.45388191108651,4.934683609575657,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,2,strict,52,33.65384615384615,69.6833497384363,2.1684615660860005,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,2,additional_no_prior7,19,84.21052631578948,155.5973210430998,4.318741430929797,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,2,alternative_all,71,47.183098591549296,100.17590163110903,2.7438885721709596,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,3,strict,51,41.1764705882353,77.96429549831781,2.134211755924756,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,1,validation,3,alternative_all,51,41.1764705882353,77.96429549831781,2.134211755924756,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,holdout,1,strict,133,121.05263157894737,158.7071829653971,6.668264698570642,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,holdout,1,additional_no_prior7,22,88.63636363636364,126.58091196040291,6.371802490751268,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,holdout,1,alternative_all,155,116.45161290322581,154.55451068860316,6.626186191654343,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,1,strict,44,64.77272727272727,101.96924670079343,4.800159733314813,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,1,additional_no_prior7,23,195.65217391304347,245.83486857786397,21.072570332480815,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,1,alternative_all,67,109.70149253731343,166.0560955390426,10.386211133028516,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,2,strict,44,102.27272727272727,158.83095645141952,5.624421480652131,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,2,additional_no_prior7,7,171.42857142857142,213.80899352993953,10.637254901960784,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,2,alternative_all,51,111.76470588235294,167.44914358178877,6.3124574404395934,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,3,strict,44,120.45454545454545,168.54996561581052,5.815276899067083,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly,Local,FAQ,7,validation,3,alternative_all,44,120.45454545454545,168.54996561581052,5.815276899067083,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,holdout,1,strict,402,63.55721393034826,114.80840626562905,2.4168982303961166,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,holdout,1,additional_no_prior7,63,74.2063492063492,118.39703181607698,2.8207408433789904,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,holdout,1,alternative_all,465,65.0,115.301148470905,2.4716123908647645,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,1,strict,134,78.35820895522389,140.62759118674072,2.5362741494636714,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,1,additional_no_prior7,1,0.0,0.0,0.0,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,1,alternative_all,135,77.77777777777777,140.1057801435388,2.5174869335417185,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,2,strict,134,39.73880597014925,82.43609012576883,2.130618631676951,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,2,additional_no_prior7,15,13.333333333333334,36.51483716701107,0.7407407407407407,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,2,alternative_all,149,37.080536912751676,79.0304078765099,1.9906980386296815,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,3,strict,134,64.92537313432835,141.02503218043432,2.533014954821829,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,3,additional_no_prior7,69,57.68115942028985,104.00668874811767,2.9012064677038327,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,1,validation,3,alternative_all,203,62.46305418719212,129.6338154509632,2.6581637941758105,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,holdout,1,strict,378,254.43121693121694,356.3552824101073,9.594457416968057,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,holdout,1,additional_no_prior7,61,338.5245901639344,500.7166994566429,14.716116452054376,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,holdout,1,alternative_all,439,266.11617312072894,379.7122306854475,10.306123023210121,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,1,strict,126,301.58730158730157,403.75224211869465,9.437011726333937,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,1,additional_no_prior7,1,200.0,200.0,5.0,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,1,alternative_all,127,300.78740157480314,402.55092111991024,9.402074626126582,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,2,strict,126,222.22222222222223,288.55482821967973,12.78045544844697,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,2,additional_no_prior7,18,88.88888888888889,124.72191289246472,5.045579635362917,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,2,alternative_all,144,205.55555555555554,273.49652140790056,11.813595971811461,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,3,strict,126,283.6507936507937,419.44596867167604,11.603456980881589,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,3,additional_no_prior7,65,231.53846153846155,297.6187545786103,9.090912869080615,0
+Hooghly,onion,Sheoraphuly,Nasik,FAQ,7,validation,3,alternative_all,191,265.91623036649213,382.3686168637584,10.74840270199644,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,holdout,1,strict,210,16.19047619047619,44.45436397239844,1.2872881503867535,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,holdout,1,additional_no_prior7,17,10.294117647058824,27.785946511310563,0.5838413796891306,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,holdout,1,alternative_all,227,15.748898678414097,43.42825365886856,1.2346071146957425,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,1,strict,70,214.64285714285714,400.63565564166726,5.57123814249055,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,1,additional_no_prior7,6,62.5,153.09310892394862,1.2195121951219512,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,1,alternative_all,76,202.6315789473684,386.89468851355406,5.227680830856187,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,2,strict,70,53.957142857142856,137.0389412852107,2.21766285395463,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,2,additional_no_prior7,9,11.11111111111111,33.333333333333336,0.3968253968253968,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,2,alternative_all,79,49.075949367088604,129.48666907583356,2.0102256752943375,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,3,strict,70,27.142857142857142,62.10590034081188,1.2479452442512267,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,1,validation,3,alternative_all,70,27.142857142857142,62.10590034081188,1.2479452442512267,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,holdout,1,strict,201,90.54726368159204,147.19601443879745,7.254822882565009,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,holdout,1,additional_no_prior7,10,87.5,100.31201323869439,5.505427119270932,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,holdout,1,alternative_all,211,90.40284360189574,145.31588406343417,7.171913130750125,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,1,strict,67,692.9104477611941,815.5496727095882,19.004488326957166,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,1,additional_no_prior7,9,591.6666666666666,633.7169890591716,13.393365050709194,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,1,alternative_all,76,680.921052631579,796.1874613960023,18.34001320213833,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,2,strict,67,211.9402985074627,318.0608690453927,9.48647398540209,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,2,additional_no_prior7,9,166.66666666666666,179.50549357115014,6.681574374811089,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,2,alternative_all,76,206.57894736842104,304.95689945681795,9.154314820989997,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,3,strict,66,148.4848484848485,196.17555526835775,6.831023315265044,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,3,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly,Other,FAQ,7,validation,3,alternative_all,66,148.4848484848485,196.17555526835775,6.831023315265044,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,holdout,1,strict,44,132.38636363636363,201.66212742199176,2.986870985437858,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,holdout,1,additional_no_prior7,11,150.0,183.09212782838938,3.528200065800808,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,holdout,1,alternative_all,55,135.9090909090909,198.08744625451752,3.095136801510448,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,1,strict,15,86.66666666666667,116.90451944500121,4.778155746047487,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,1,alternative_all,15,86.66666666666667,116.90451944500121,4.778155746047487,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,2,strict,15,65.0,90.5998528328459,2.801356393483234,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,2,additional_no_prior7,4,62.5,66.14378277661477,2.510604241696679,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,2,alternative_all,19,64.47368421052632,86.03090020146067,2.7401454141597488,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,3,strict,14,143.21428571428572,185.93873799107672,3.659159686034652,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,3,additional_no_prior7,3,75.0,92.42113755341181,1.886098397726305,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,1,validation,3,alternative_all,17,131.1764705882353,173.1456374405832,3.34626651750965,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,holdout,1,strict,41,275.609756097561,386.3920036540675,6.568170633990592,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,holdout,1,additional_no_prior7,9,341.6666666666667,452.0785330006281,8.57019412008952,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,holdout,1,alternative_all,50,287.5,399.01441076733056,6.928534861488399,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,1,strict,14,321.42857142857144,372.2518348798681,15.346990838532108,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,1,additional_no_prior7,0,,,,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,1,alternative_all,14,321.42857142857144,372.2518348798681,15.346990838532108,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,2,strict,13,215.3846153846154,352.32742638718236,7.7271295497561345,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,2,additional_no_prior7,7,139.28571428571428,170.34628596731173,5.545284869622082,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,2,alternative_all,20,188.75,301.40296946115177,6.963483911709215,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,3,strict,13,470.7692307692308,622.2106989164955,11.672683251816709,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,3,additional_no_prior7,3,533.3333333333334,567.1566509057852,11.86524583734938,0
+Hooghly,onion,Sheoraphuly APMC,Nasik,FAQ,7,validation,3,alternative_all,16,482.5,612.2652611409535,11.708788736604086,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,holdout,1,strict,107,105.14018691588785,341.69041023797865,3.4965464413887926,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,holdout,1,additional_no_prior7,95,56.8421052631579,136.1114094757441,1.8383241459839357,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,holdout,1,alternative_all,202,82.42574257425743,265.62554600992223,2.7166894212726467,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,1,strict,36,56.94444444444444,91.66666666666667,3.625638215499341,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,1,additional_no_prior7,49,61.224489795918366,96.36241116594316,4.587827802091728,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,1,alternative_all,85,59.411764705882355,94.40214354495534,4.18031221247613,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,2,strict,35,15.714285714285714,45.51294949163998,1.9474969474969475,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,2,additional_no_prior7,27,66.66666666666667,130.52600138300812,8.612395834618058,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,2,alternative_all,62,37.903225806451616,92.67529162306074,4.849952914469043,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,3,strict,35,72.0,190.11274850166453,2.5619174863340826,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,3,additional_no_prior7,43,41.86046511627907,77.7593185920953,2.0309534227022885,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,1,validation,3,alternative_all,78,55.38461538461539,139.82589907196038,2.2692065281780933,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,holdout,1,strict,104,234.375,382.7798749834005,7.764000341016223,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,holdout,1,additional_no_prior7,97,191.75257731958763,290.12972569517717,7.203956723972162,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,holdout,1,alternative_all,201,213.80597014925374,341.2234718061505,7.493730535776052,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,1,strict,35,180.0,270.9770680861601,11.203222055759408,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,1,additional_no_prior7,31,172.58064516129033,234.6926610724978,12.461896756438852,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,1,alternative_all,66,176.5151515151515,254.5792726452923,11.794417748502783,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,2,strict,34,105.88235294117646,155.29857391110687,11.667393064451888,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,2,additional_no_prior7,22,106.81818181818181,143.41611422075908,13.56906981906982,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,2,alternative_all,56,106.25,150.74221136003771,12.41448036090893,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,3,strict,34,250.0,419.03249909060474,8.522724311947927,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,3,additional_no_prior7,28,269.64285714285717,410.4396597378405,10.577488994653542,0
+Nadia,onion,Bethuadahari,Dry F.A.Q.,FAQ,7,validation,3,alternative_all,62,258.8709677419355,415.1738850634872,9.450682555750463,0
+Nadia,onion,Chakdah,Other,FAQ,1,holdout,1,strict,215,50.372093023255815,120.83623359256615,1.7810173010706938,0
+Nadia,onion,Chakdah,Other,FAQ,1,holdout,1,additional_no_prior7,83,50.12048192771084,109.56650618281316,1.8370231985538863,0
+Nadia,onion,Chakdah,Other,FAQ,1,holdout,1,alternative_all,298,50.30201342281879,117.80572108120678,1.7966162590945363,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,1,strict,72,126.38888888888889,292.261298612503,3.3689983497579616,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,1,additional_no_prior7,13,119.23076923076923,194.63970659815377,2.9304896140595935,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,1,alternative_all,85,125.29411764705883,279.54795442558583,3.301932307827623,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,2,strict,72,38.888888888888886,78.17359599705716,1.3130093165414933,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,2,additional_no_prior7,16,25.0,50.0,0.9279100529100529,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,2,alternative_all,88,36.36363636363637,73.85489458759965,1.2429912686085038,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,3,strict,71,46.478873239436616,89.60005030179674,1.8579858623813807,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,3,additional_no_prior7,65,24.615384615384617,58.17744738827396,1.1173568852182807,0
+Nadia,onion,Chakdah,Other,FAQ,1,validation,3,alternative_all,136,36.029411764705884,76.21563835205846,1.5040087777078401,0
+Nadia,onion,Chakdah,Other,FAQ,7,holdout,1,strict,230,241.17391304347825,374.17677756585215,8.151751135166782,0
+Nadia,onion,Chakdah,Other,FAQ,7,holdout,1,additional_no_prior7,85,232.11764705882354,321.24207474774425,8.348416195641017,0
+Nadia,onion,Chakdah,Other,FAQ,7,holdout,1,alternative_all,315,238.73015873015873,360.6590088087647,8.20481948481856,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,1,strict,77,438.961038961039,679.141933791285,14.381617289153347,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,1,additional_no_prior7,20,322.5,489.004089962446,10.603720018181113,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,1,alternative_all,97,414.9484536082474,644.5449125777791,13.602669398231237,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,2,strict,77,161.03896103896105,261.86146828319085,5.005569057689936,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,2,additional_no_prior7,25,168.0,249.79991993593592,5.442594280848256,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,2,alternative_all,102,162.7450980392157,258.95718474182513,5.112683082973839,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,3,strict,76,159.21052631578948,229.128784747792,6.606997278443353,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,3,additional_no_prior7,68,180.88235294117646,257.5335500702087,8.651826506468197,0
+Nadia,onion,Chakdah,Other,FAQ,7,validation,3,alternative_all,144,169.44444444444446,242.9563289518875,7.572611080566196,0
+Nadia,onion,Kalyani,Big,FAQ,1,holdout,1,strict,59,39.49152542372882,72.77781371744774,2.4377619366945162,0
+Nadia,onion,Kalyani,Big,FAQ,1,holdout,1,additional_no_prior7,22,130.0,462.6799404261301,8.659162758508822,0
+Nadia,onion,Kalyani,Big,FAQ,1,holdout,1,alternative_all,81,64.07407407407408,249.0004710194365,4.127525122866302,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,1,strict,20,60.0,89.44271909999159,2.264880191503986,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,1,additional_no_prior7,0,,,,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,1,alternative_all,20,60.0,89.44271909999159,2.264880191503986,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,2,strict,19,78.94736842105263,245.48555536881767,2.0374718577016995,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,2,additional_no_prior7,1,100.0,100.0,3.3333333333333335,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,2,alternative_all,20,80.0,240.3122968139583,2.102264931483281,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,3,strict,19,30.789473684210527,70.04697671825973,1.758934594453332,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,3,additional_no_prior7,19,50.0,104.5038402719199,2.538601206517126,0
+Nadia,onion,Kalyani,Big,FAQ,1,validation,3,alternative_all,38,40.39473684210526,88.95963011093113,2.148767900485229,0
+Nadia,onion,Kalyani,Big,FAQ,7,holdout,1,strict,54,243.5185185185185,454.1964822017498,15.478589552011412,0
+Nadia,onion,Kalyani,Big,FAQ,7,holdout,1,additional_no_prior7,21,444.76190476190476,855.3417584857668,31.8479266194853,0
+Nadia,onion,Kalyani,Big,FAQ,7,holdout,1,alternative_all,75,299.8666666666667,594.4599790285858,20.062003930904098,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,1,strict,18,319.44444444444446,386.40077064565435,11.380473504311103,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,1,additional_no_prior7,0,,,,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,1,alternative_all,18,319.44444444444446,386.40077064565435,11.380473504311103,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,2,strict,18,480.55555555555554,657.3304597638339,11.96968538624804,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,2,additional_no_prior7,1,250.0,250.0,7.936507936507936,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,2,alternative_all,19,468.42105263157896,642.3640548375729,11.757412888893297,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,3,strict,17,142.94117647058823,215.82945336810837,10.775808204876444,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,3,additional_no_prior7,14,292.14285714285717,477.5757232403794,21.384348582618802,0
+Nadia,onion,Kalyani,Big,FAQ,7,validation,3,alternative_all,31,210.32258064516128,358.53645155935567,15.566761923856868,0
+Nadia,onion,Kalyani,Onion,FAQ,1,holdout,1,strict,223,39.91031390134529,113.44582476649668,1.4524186615419066,0
+Nadia,onion,Kalyani,Onion,FAQ,1,holdout,1,additional_no_prior7,61,31.147540983606557,91.43662142547109,0.8555683808221504,0
+Nadia,onion,Kalyani,Onion,FAQ,1,holdout,1,alternative_all,284,38.028169014084504,109.09357657856958,1.3242219463168885,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,1,strict,74,42.567567567567565,78.62844544077183,1.5593171863999162,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,1,additional_no_prior7,27,16.666666666666668,46.14791034954486,0.6676689132829484,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,1,alternative_all,101,35.64356435643565,71.40735186932855,1.320955766853796,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,2,strict,74,51.351351351351354,90.04503377814963,2.6868981939987457,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,2,additional_no_prior7,19,36.8421052631579,66.88560540599387,1.7901391422655886,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,2,alternative_all,93,48.38709677419355,85.82302370488623,2.5036893554726167,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,3,strict,74,91.89189189189189,191.72051730776434,3.605684957554236,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,3,additional_no_prior7,36,119.44444444444444,177.16909687891084,4.136452361101241,0
+Nadia,onion,Kalyani,Onion,FAQ,1,validation,3,alternative_all,110,100.9090909090909,187.08286933869707,3.779390653260528,0
+Nadia,onion,Kalyani,Onion,FAQ,7,holdout,1,strict,239,225.10460251046024,339.0856521557761,7.9774864681296105,0
+Nadia,onion,Kalyani,Onion,FAQ,7,holdout,1,additional_no_prior7,76,189.47368421052633,275.2988806446741,7.293101698832305,0
+Nadia,onion,Kalyani,Onion,FAQ,7,holdout,1,alternative_all,315,216.5079365079365,324.84428504101703,7.812365063473753,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,1,strict,80,236.25,499.49974974968706,8.753394655905012,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,1,additional_no_prior7,42,302.3809523809524,690.3242854250595,9.501708275616028,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,1,alternative_all,122,259.0163934426229,572.4193693667515,9.011010820067822,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,2,strict,79,132.91139240506328,173.57010767548948,8.167404803975066,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,2,additional_no_prior7,25,144.0,193.39079605813717,8.202849884893228,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,2,alternative_all,104,135.57692307692307,178.53571071357126,8.175925256118854,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,3,strict,79,286.0759493670886,436.3252764113524,9.04861465140462,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,3,additional_no_prior7,31,219.3548387096774,325.2790365407879,6.485563703074189,0
+Nadia,onion,Kalyani,Onion,FAQ,7,validation,3,alternative_all,110,267.27272727272725,408.0998095386159,8.326300293238772,0
+Nadia,onion,Kalyani,Other,FAQ,1,holdout,1,strict,53,29.245283018867923,48.07619738204116,1.4232691135266264,0
+Nadia,onion,Kalyani,Other,FAQ,1,holdout,1,additional_no_prior7,10,15.0,27.386127875258307,0.7535321821036106,0
+Nadia,onion,Kalyani,Other,FAQ,1,holdout,1,alternative_all,63,26.984126984126984,45.425676257949796,1.316961664094402,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,1,strict,18,33.333333333333336,88.19171036881968,2.0189647775854676,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,1,additional_no_prior7,7,0.0,0.0,0.0,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,1,alternative_all,25,24.0,74.83314773547883,1.4536546398615364,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,2,strict,18,19.444444444444443,45.64354645876384,1.0772301123178316,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,2,additional_no_prior7,13,38.46153846153846,55.47001962252291,2.070767257832703,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,2,alternative_all,31,27.419354838709676,50.0,1.4938747217272939,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,3,strict,17,43.8235294117647,61.72757987842273,3.741365048961515,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,3,additional_no_prior7,9,36.666666666666664,48.87626099538393,2.7820364629526266,0
+Nadia,onion,Kalyani,Other,FAQ,1,validation,3,alternative_all,26,41.34615384615385,57.60442023637796,3.4092897691892077,0
+Nadia,onion,Kalyani,Other,FAQ,7,holdout,1,strict,53,80.18867924528301,105.28487859316436,3.992156686723976,0
+Nadia,onion,Kalyani,Other,FAQ,7,holdout,1,additional_no_prior7,14,89.28571428571429,121.74328963613793,3.9047652147106544,0
+Nadia,onion,Kalyani,Other,FAQ,7,holdout,1,alternative_all,67,82.08955223880596,108.92966373670234,3.9738957821241776,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,1,strict,18,194.44444444444446,230.9401076758503,14.271934633045744,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,1,additional_no_prior7,7,71.42857142857143,155.83874449479592,4.713087471708161,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,1,alternative_all,25,160.0,212.60291625469299,11.59545742787122,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,2,strict,18,46.111111111111114,66.70832032063167,2.9436994674181594,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,2,additional_no_prior7,18,99.16666666666667,138.6091627562911,6.158504090849245,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,2,alternative_all,36,72.63888888888889,108.77154958903546,4.5511017791337025,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,3,strict,17,158.8235294117647,218.7867616169304,12.70548282008728,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,3,additional_no_prior7,7,128.57142857142858,190.86270308410553,10.741464049734725,0
+Nadia,onion,Kalyani,Other,FAQ,7,validation,3,alternative_all,24,150.0,211.02428770167666,12.132644012067788,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,holdout,1,strict,148,67.0608108108108,108.40910378646151,2.4327938337604644,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,holdout,1,additional_no_prior7,53,67.9245283018868,125.89303635933794,2.7640343751918968,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,holdout,1,alternative_all,201,67.28855721393035,113.28155826429149,2.5201358670732303,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,1,strict,50,79.5,153.01143748099355,3.2262272053575938,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,1,additional_no_prior7,20,80.0,124.7497494987465,2.6891013989009136,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,1,alternative_all,70,79.64285714285714,145.49791358346985,3.072762689227114,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,2,strict,49,118.36734693877551,188.23834218720626,3.8255084137939828,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,2,additional_no_prior7,21,85.71428571428571,113.12656207813905,2.6007125786733125,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,2,alternative_all,70,108.57142857142857,169.24200761884487,3.4580696632577816,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,3,strict,49,79.59183673469387,130.34491136353327,2.2990254923726603,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,3,additional_no_prior7,25,118.0,206.15528128088303,3.402325154985078,0
+Nadia,onion,Karimpur,Nasik,FAQ,1,validation,3,alternative_all,74,92.56756756756756,160.02533583188665,2.671761864876855,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,holdout,1,strict,139,246.58273381294964,367.33166751157535,9.182224912583226,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,holdout,1,additional_no_prior7,60,211.66666666666666,307.3746356917998,7.616124679967749,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,holdout,1,alternative_all,199,236.05527638190955,350.33634233949965,8.710033887674037,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,1,strict,46,179.8913043478261,233.33242753447374,8.789591581857968,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,1,additional_no_prior7,22,165.0,203.39728254196157,7.745570112754195,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,1,alternative_all,68,175.0735294117647,224.08556007760544,8.451819930089101,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,2,strict,46,390.2173913043478,504.22131096848995,12.840298503277497,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,2,additional_no_prior7,27,356.48148148148147,467.58342491929636,10.437272019710946,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,2,alternative_all,73,377.73972602739724,490.98900749349986,11.951507886067953,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,3,strict,46,263.5869565217391,330.7805327850556,8.591353019673672,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,3,additional_no_prior7,21,310.7142857142857,413.21186771322,10.389547153406907,0
+Nadia,onion,Karimpur,Nasik,FAQ,7,validation,3,alternative_all,67,278.35820895522386,358.6614834373668,9.15496610636618,0
+Nadia,onion,Nadia,Nasik,FAQ,1,holdout,1,strict,157,68.47133757961784,115.58491515533058,2.457713424990291,0
+Nadia,onion,Nadia,Nasik,FAQ,1,holdout,1,additional_no_prior7,61,61.47540983606557,91.66045681897018,2.464977214204547,0
+Nadia,onion,Nadia,Nasik,FAQ,1,holdout,1,alternative_all,218,66.5137614678899,109.41881494615167,2.459745953164923,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,1,strict,53,150.0,271.6997510432815,3.731001841093119,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,1,additional_no_prior7,1,50.0,50.0,1.2195121951219512,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,1,alternative_all,54,148.14814814814815,269.2582403567252,3.6844927735751347,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,2,strict,52,101.92307692307692,152.542553961938,2.8489194211914297,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,2,additional_no_prior7,9,83.33333333333333,146.24940645653538,2.4731806017138527,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,2,alternative_all,61,99.18032786885246,151.63048268302956,2.7934825461865413,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,3,strict,52,47.11538461538461,86.32452187485939,1.587341034855071,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,3,additional_no_prior7,4,50.0,70.71067811865476,1.7549261083743841,0
+Nadia,onion,Nadia,Nasik,FAQ,1,validation,3,alternative_all,56,47.32142857142857,85.30407794640134,1.5993113972493078,0
+Nadia,onion,Nadia,Nasik,FAQ,7,holdout,1,strict,167,257.4850299401198,533.4892486668441,8.848297910960905,0
+Nadia,onion,Nadia,Nasik,FAQ,7,holdout,1,additional_no_prior7,65,178.46153846153845,261.7985132472328,6.954695991173867,0
+Nadia,onion,Nadia,Nasik,FAQ,7,holdout,1,alternative_all,232,235.3448275862069,473.3637880764317,8.317762890330915,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,1,strict,56,695.5357142857143,906.450101061435,15.342482572005265,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,1,additional_no_prior7,3,433.3333333333333,568.6240703077327,12.777777777777777,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,1,alternative_all,59,682.2033898305085,892.3640284783077,15.212073853654715,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,2,strict,56,366.07142857142856,499.732071071232,8.998955948590497,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,2,additional_no_prior7,7,292.85714285714283,473.9650378908313,8.081168831168831,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,2,alternative_all,63,357.93650793650795,496.9350505291858,8.896979602210314,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,3,strict,55,96.36363636363636,128.27527218659665,3.5622312436250114,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,3,additional_no_prior7,5,60.0,83.66600265340756,2.3425890272251455,0
+Nadia,onion,Nadia,Nasik,FAQ,7,validation,3,alternative_all,60,93.33333333333333,125.16655570345725,3.460594392258356,0
+Nadia,onion,Nadia,Other,FAQ,1,holdout,1,strict,155,102.25806451612904,171.1912720114645,3.205945592798499,0
+Nadia,onion,Nadia,Other,FAQ,1,holdout,1,additional_no_prior7,52,88.46153846153847,154.42199922988254,3.1347407772317175,0
+Nadia,onion,Nadia,Other,FAQ,1,holdout,1,alternative_all,207,98.79227053140097,167.13701746978631,3.1880583927527373,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,1,strict,52,13.461538461538462,40.430377003131994,1.1790159626698087,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,1,additional_no_prior7,13,42.30769230769231,115.19214716824567,1.8438134996876903,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,1,alternative_all,65,19.23076923076923,62.94075358254349,1.311975470073385,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,2,strict,52,72.11538461538461,118.28095626678292,3.215327321987881,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,2,additional_no_prior7,29,115.51724137931035,297.5474462310519,4.111456358224851,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,2,alternative_all,81,87.65432098765432,201.69038734079274,3.536163643603586,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,3,strict,51,120.58823529411765,224.80928736659104,3.563315405833989,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,3,additional_no_prior7,19,168.42105263157896,482.8642611923584,4.126752736799182,0
+Nadia,onion,Nadia,Other,FAQ,1,validation,3,alternative_all,70,133.57142857142858,316.3971283958545,3.7162483956673973,0
+Nadia,onion,Nadia,Other,FAQ,7,holdout,1,strict,169,263.0177514792899,390.8154121711841,8.034835877315508,0
+Nadia,onion,Nadia,Other,FAQ,7,holdout,1,additional_no_prior7,47,343.6170212765957,450.3544703188481,9.788768886155271,0
+Nadia,onion,Nadia,Other,FAQ,7,holdout,1,alternative_all,216,280.55555555555554,404.5173163898664,8.416478707942678,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,1,strict,57,118.42105263157895,155.45631755148025,11.002952921952785,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,1,additional_no_prior7,15,140.0,174.16467303484174,15.187857633509807,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,1,alternative_all,72,122.91666666666667,159.53491432563874,11.874808070193833,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,2,strict,56,235.71428571428572,426.5727203118897,9.358029881417963,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,2,additional_no_prior7,35,215.71428571428572,344.03072952447553,8.938433920939952,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,2,alternative_all,91,228.02197802197801,396.8626966596886,9.19664681969565,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,3,strict,56,294.64285714285717,443.00112866673373,9.142537890616598,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,3,additional_no_prior7,20,560.0,840.6842451241727,14.511027328146891,0
+Nadia,onion,Nadia,Other,FAQ,7,validation,3,alternative_all,76,364.4736842105263,574.971395169497,10.555298268914045,0
+Nadia,onion,Ranaghat,Other,FAQ,1,holdout,1,strict,331,46.76737160120846,122.45475149271257,1.6462255484787445,0
+Nadia,onion,Ranaghat,Other,FAQ,1,holdout,1,additional_no_prior7,95,53.68421052631579,107.84979808682269,1.7296227706970237,0
+Nadia,onion,Ranaghat,Other,FAQ,1,holdout,1,alternative_all,426,48.309859154929576,119.35271434925647,1.6648235205696753,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,1,strict,110,58.63636363636363,193.12031106399593,2.0670975429192744,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,1,additional_no_prior7,16,21.875,45.069390943299865,0.8333333333333334,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,1,alternative_all,126,53.96825396825397,181.1559005869263,1.9104290718607424,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,2,strict,110,54.54545454545455,173.20508075688772,1.908918667902217,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,2,additional_no_prior7,58,68.10344827586206,238.25876978468253,2.186149629723323,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,2,alternative_all,168,59.226190476190474,198.0935925984771,2.00462935710236,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,3,strict,110,19.09090909090909,53.08655025693248,1.1679669724065764,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,3,additional_no_prior7,23,4.3478260869565215,20.851441405707476,0.3105590062111801,0
+Nadia,onion,Ranaghat,Other,FAQ,1,validation,3,alternative_all,133,16.541353383458645,49.051147158797264,1.0196934143427108,0
+Nadia,onion,Ranaghat,Other,FAQ,7,holdout,1,strict,329,239.2401215805471,355.5008453770958,8.091254952423961,0
+Nadia,onion,Ranaghat,Other,FAQ,7,holdout,1,additional_no_prior7,102,288.72549019607845,435.5805231606009,10.108691778906415,0
+Nadia,onion,Ranaghat,Other,FAQ,7,holdout,1,alternative_all,431,250.95127610208817,375.9961247763968,8.568699398598463,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,1,strict,110,322.72727272727275,661.1285117818692,11.856000053972789,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,1,additional_no_prior7,21,140.47619047619048,189.29694486000912,6.376813144320146,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,1,alternative_all,131,293.51145038167937,610.5466203104552,10.977657114257482,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,2,strict,110,180.0,300.30287741181934,5.9374814810509555,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,2,additional_no_prior7,53,204.71698113207546,363.48678312895225,7.0954680367714325,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,2,alternative_all,163,188.03680981595093,322.20958769860954,6.314004716960069,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,3,strict,109,101.8348623853211,160.5609433011698,5.647146807645399,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,3,additional_no_prior7,21,61.904761904761905,104.65362369445671,3.7454961264485074,0
+Nadia,onion,Ranaghat,Other,FAQ,7,validation,3,alternative_all,130,95.38461538461539,152.92029095125142,5.339957082221285,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,holdout,1,strict,503,93.53876739562624,187.17582977640328,3.4504680306403723,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,holdout,1,additional_no_prior7,232,87.06896551724138,176.5937281660541,3.6470474548022804,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,holdout,1,alternative_all,735,91.49659863945578,183.90140807279445,3.512517590375832,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,1,strict,168,23.720238095238095,72.40449374372916,2.0243992561358155,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,1,additional_no_prior7,30,30.833333333333332,75.41551564499179,2.4631505577326007,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,1,alternative_all,198,24.7979797979798,72.86870717151832,2.090876726074722,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,2,strict,168,40.17857142857143,85.30407794640134,1.6102806317120064,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,2,additional_no_prior7,46,52.17391304347826,83.56850873489316,2.248797120016968,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,2,alternative_all,214,42.757009345794394,84.93400406626884,1.7475318394784933,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,3,strict,167,93.7125748502994,241.7810659095028,3.6032286467684678,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,3,additional_no_prior7,67,99.25373134328358,231.55863832963485,4.002207173794891,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,1,validation,3,alternative_all,234,95.2991452991453,238.89882706419797,3.717466088267486,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,holdout,1,strict,513,245.6140350877193,386.05062844049127,9.657580552326134,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,holdout,1,additional_no_prior7,211,232.9383886255924,343.7836584124807,8.804032417447278,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,holdout,1,alternative_all,724,241.91988950276243,374.2257199909734,9.408825501967794,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,1,strict,171,234.7953216374269,516.2845219472874,12.952376456441488,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,1,additional_no_prior7,18,347.22222222222223,431.24496776452037,13.227966595533792,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,1,alternative_all,189,245.5026455026455,508.7982521350298,12.978623136355043,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,2,strict,171,157.89473684210526,249.9415136265245,7.574133354464848,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,2,additional_no_prior7,45,107.77777777777777,183.93839548428528,5.544098454506072,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,2,alternative_all,216,147.4537037037037,237.70702477972674,7.151209416973438,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,3,strict,170,340.5882352941176,576.0412566924045,12.641033450458952,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,3,additional_no_prior7,81,260.4938271604938,411.0360291798647,9.13167305385739,0
+Purba Bardhaman,onion,Burdwan,Nasik,FAQ,7,validation,3,alternative_all,251,314.7410358565737,528.4533548073769,11.508530692989922,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,holdout,1,strict,200,30.545,80.05875967063191,1.3565686583635963,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,holdout,1,additional_no_prior7,46,54.34782608695652,122.02993217987989,2.1913335307028605,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,holdout,1,alternative_all,246,34.99593495934959,89.41728702836043,1.5126629027847596,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,1,strict,67,66.41791044776119,165.60607819258433,2.5757657266854066,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,1,additional_no_prior7,28,78.57142857142857,106.06601717798213,2.772684280876802,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,1,alternative_all,95,70.0,150.5253956541623,2.633804879499713,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,2,strict,66,46.96969696969697,136.79225567305048,2.571693505411723,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,2,additional_no_prior7,14,42.857142857142854,92.58200997725514,2.6136512297226577,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,2,alternative_all,80,46.25,130.1441508482037,2.5790361071661363,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,3,strict,66,40.90909090909091,86.16404368553292,1.7954538444547155,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,3,additional_no_prior7,18,61.111111111111114,116.66666666666667,2.6993346697338785,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,1,validation,3,alternative_all,84,45.23809523809524,93.54143466934853,1.989142592728822,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,holdout,1,strict,198,93.27272727272727,167.18800280770233,4.003345794808695,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,holdout,1,additional_no_prior7,51,160.7843137254902,247.33877696033693,6.922732448673714,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,holdout,1,alternative_all,249,107.1004016064257,186.43195944367488,4.6012924588533375,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,1,strict,66,140.9090909090909,203.7526724122938,6.823202263829888,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,1,additional_no_prior7,26,96.15384615384616,155.04341823651058,5.017673209980902,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,1,alternative_all,92,128.2608695652174,191.24875674503542,6.312944052959522,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,2,strict,66,307.57575757575756,498.0264079647816,12.377195445710157,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,2,additional_no_prior7,24,170.83333333333334,290.1149197588202,7.717390939869088,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,2,alternative_all,90,271.1111111111111,452.03244721295545,11.134580910819206,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,3,strict,66,115.15151515151516,155.9428799855313,6.3811853916341335,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,3,additional_no_prior7,20,127.5,193.97164741270822,5.3130368195023365,0
+Purba Bardhaman,onion,Kalna,Local,FAQ,7,validation,3,alternative_all,86,118.02325581395348,165.56808477987062,6.1327787469523205,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,holdout,1,strict,388,68.86340206185567,140.99408666403994,2.9281488957244646,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,holdout,1,additional_no_prior7,120,73.16666666666667,144.72387501722028,2.4998904512738047,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,holdout,1,alternative_all,508,69.87992125984252,141.88398415829013,2.8269854836495063,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,1,strict,130,101.53846153846153,239.79157616563597,3.0726395690135124,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,1,additional_no_prior7,36,23.61111111111111,62.91528696058958,0.8475082016748684,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,1,alternative_all,166,84.63855421686748,214.21613902054037,2.590080959229228,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,2,strict,129,126.44186046511628,228.20976682521413,3.40947677300255,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,2,additional_no_prior7,74,150.0,308.1110715836619,4.2938736043428625,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,2,alternative_all,203,135.0295566502463,260.1939500173203,3.731867736151236,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,3,strict,129,102.71317829457364,168.72756813295808,4.602906993515198,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,3,additional_no_prior7,53,100.94339622641509,156.46447544242014,4.234459181285996,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,1,validation,3,alternative_all,182,102.1978021978022,165.25039276108336,4.495611751492409,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,holdout,1,strict,376,205.18351063829786,347.6259950676999,8.670794801038493,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,holdout,1,additional_no_prior7,116,185.3448275862069,290.1396809861737,6.834876819609084,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,holdout,1,alternative_all,492,200.5060975609756,334.9623234485952,8.23793608996977,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,1,strict,125,303.6,492.8488612140643,8.643777545296105,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,1,additional_no_prior7,43,289.5348837209302,513.0279470151745,10.564509744183525,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,1,alternative_all,168,300.0,498.09159608975347,9.135393524773242,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,2,strict,125,388.16,594.850986382304,12.002282078320976,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,2,additional_no_prior7,56,491.07142857142856,699.1065727054781,12.607126055986678,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,2,alternative_all,181,420.0,628.9558215124213,12.189416126659534,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,3,strict,125,210.0,316.0063290505429,8.561857451553651,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,3,additional_no_prior7,45,185.55555555555554,307.589192123376,8.046938275001683,0
+Purba Bardhaman,onion,Kalna,Other,FAQ,7,validation,3,alternative_all,170,203.52941176470588,313.80023619381507,8.425555316584015,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,holdout,1,strict,405,62.22222222222222,149.1953727809923,2.6325979447053722,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,holdout,1,additional_no_prior7,121,67.76859504132231,148.26824027545538,2.675488963868822,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,holdout,1,alternative_all,526,63.49809885931559,148.98260801346677,2.642464509950196,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,1,strict,135,149.25925925925927,304.5640478770586,4.138226478045639,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,1,additional_no_prior7,48,133.33333333333334,231.61570182812162,4.640605336139117,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,1,alternative_all,183,145.08196721311475,287.22813232690146,4.2699979818078635,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,2,strict,135,62.22222222222222,137.70607453181927,2.4750164648709676,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,2,additional_no_prior7,8,50.0,86.60254037844386,2.9389880952380953,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,2,alternative_all,143,61.53846153846154,135.35759425196034,2.500972919716681,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,3,strict,135,48.888888888888886,103.27955589886444,2.0431705049782107,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,3,additional_no_prior7,30,33.333333333333336,93.09493362512627,2.175438596491228,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,1,validation,3,alternative_all,165,46.06060606060606,101.50384378451047,2.0672192488896686,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,holdout,1,strict,435,174.2528735632184,309.31886609054453,7.603668008668422,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,holdout,1,additional_no_prior7,131,170.61068702290078,284.69214657347095,7.331987179491414,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,holdout,1,alternative_all,566,173.40989399293287,303.796647161971,7.5407878167564295,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,1,strict,145,398.9655172413793,635.6506305651958,14.475698635873538,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,1,additional_no_prior7,40,560.0,880.3408430829504,14.501262571313605,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,1,alternative_all,185,433.7837837837838,695.8855917151589,14.481225973265982,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,2,strict,145,172.41379310344828,313.81962752621075,6.071301460602076,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,2,additional_no_prior7,10,290.0,350.71355833500365,9.457008890512727,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,2,alternative_all,155,180.0,316.3297585258653,6.289734198015666,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,3,strict,144,113.88888888888889,174.40374613713624,5.189877357671205,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,3,additional_no_prior7,29,106.89655172413794,209.2680182165346,6.673128746631468,0
+Purba Bardhaman,onion,Katwa,Other,FAQ,7,validation,3,alternative_all,173,112.71676300578035,180.71790043482758,5.438514873739689,0

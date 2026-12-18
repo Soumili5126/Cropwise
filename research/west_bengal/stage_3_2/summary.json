@@ -1,0 +1,21 @@
+{
+  "aggregation": "forecast-weighted; series comparisons are separate",
+  "analysis_code_sha256": "54e6c33f989629b93911013c8a3584f2271824f7024fbedf1d0718953672294d",
+  "input_sha256": {
+    "README.md": "652d3fa5a4dbfa9b603f5050c1f20186eab9b94c7a4b527d0f9eea1146144086",
+    "eligibility.csv": "68ad1b385ceab3f247b87b523f4e0426559515fcd2e07ab76d694931bf9d2664",
+    "forecasts.csv": "41ea6aedb3c398168e2b979cc95b3e34193dfece229db3538442bee613e97bf6",
+    "metrics.csv": "38c3bb3a51f1b43155a5cc6c1c910da057a6aeb4b902ee5ae0956d4bbcfe48dc",
+    "summary.json": "da96af771373131811ebfcf31127d025f9b28f5a78f42f5054cf7fe9a1384a17"
+  },
+  "large_change": "absolute actual-vs-origin change >=10%; outcome-defined retrospective subset",
+  "metric_verification": {
+    "forecast_rows": 70632,
+    "pooled_metric_rows_verified": 16,
+    "series_metric_rows_verified": 352
+  },
+  "production_promotion": false,
+  "sensitivity": "Persistence-only, exact target, fixed Stage 3.1 origin-date window. Compare strict 7-day prior to additional origins without it; no filling or model refit.",
+  "source_files_verified": 312,
+  "stage_3_1_run": "stage_3_1_run2"
+}

@@ -1,0 +1,33 @@
+{
+  "capture_completed_at_utc": "2026-12-15T12:21:49.048215+00:00",
+  "capture_started_at_utc": "2026-12-15T12:21:48.686109+00:00",
+  "first_collection_scope": "this archive only; exact record version",
+  "observations": 4,
+  "observations_sha256": "99b81deb2fa817b0358c448d5e904959dcac264bb02bd9d7faf5bfcebfc9e672",
+  "pages": [
+    {
+      "file": "page_000000.json",
+      "records": 4,
+      "retrieval_at_utc": "2026-12-15T12:21:49.046167+00:00",
+      "sha256": "28bd52354cf23fe8f6ce5d80d5bee2f9f81a8a8e05d57eb456f5e692cb32693a"
+    }
+  ],
+  "query_parameters": {
+    "arrival_date": "2026-12-14",
+    "commodity": "Onion",
+    "district": "Nadia",
+    "max_pages": 5,
+    "max_records": 100,
+    "page_size": 25,
+    "state": "West Bengal"
+  },
+  "requested_scope": {
+    "commodity": "Onion",
+    "district": "Nadia",
+    "state": "West Bengal"
+  },
+  "schema_version": 1,
+  "source_id": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+  "source_time_policy": "source publication and revision timestamps not inferred",
+  "status": "complete"
+}

@@ -223,6 +223,7 @@ def _load_dataset_cached(research_root_text: str, district: str) -> dict[str, An
                 "commodity": row.get("Commodity"),
                 "market": row.get("Market"),
                 "variety": row.get("Variety"),
+                "_source_row": row,
             })
 
     reported_source_count = manifest.get("collected_records", manifest.get("records_retrieved", summary.get("records_collected")))
