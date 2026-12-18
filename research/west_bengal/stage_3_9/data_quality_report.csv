@@ -1,0 +1,8 @@
+state,district,commodity,market,variety,grade,unique_versions,archived_occurrences,repeated_identical_occurrences,missing_price_fields,invalid_nonpositive_price_fields,invalid_price_relationship_versions,invalid_date_versions,missing_identity_versions,conflicting_modal_dates,missing_calendar_days_between_valid_dates,largest_gap_days,consecutive_changes_over_50_percent,units_status,integrity,unit_consistency,changed_price_candidates,changed_metadata_candidates
+West Bengal,Nadia,Onion,Bethuadahari APMC,Nasik,Grade A,3,4,1,0,0,0,0,0,0,4,4,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Chakdah APMC,Onion,FAQ,1,2,1,0,0,0,0,0,0,0,0,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Kalyani APMC,Other,Local,1,2,1,0,0,0,0,0,0,0,0,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Kalyani APMC,Other,Medium,2,2,0,0,0,0,0,0,0,0,0,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Karimpur APMC,Nasik,Grade A,3,4,1,0,0,0,0,0,0,4,4,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Nadia APMC,Nasik,FAQ,3,4,1,0,0,0,0,0,0,4,4,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0
+West Bengal,Nadia,Onion,Ranaghat APMC,Other,FAQ,1,2,1,0,0,0,0,0,0,0,0,0,unverified: source records do not specify units,pass,not verifiable from retained record fields,0,0

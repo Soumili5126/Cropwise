@@ -3,13 +3,14 @@
 from django.urls import path
 
 from .views import (
-    CommoditiesView, DataMonitoringSummaryView, DataRefreshHistoryView, HealthView, MarketFreshnessView, ModelReadinessView,
+    CommoditiesView, DataMonitoringSummaryView, DataRefreshHistoryView, DistrictAvailabilityView, HealthView, MarketFreshnessView, ModelReadinessView,
     MarketsView, MonitoringMetricsView, MonitoringSummaryView,
     PredictionView, PriceHistoryView, ResearchObservationsView, ResearchProgressView, ResearchReadinessView, VarietiesView,
 )
 
 urlpatterns = [
     path("health/", HealthView.as_view(), name="health"),
+    path("district-availability/", DistrictAvailabilityView.as_view(), name="district-availability"),
     path("commodities/", CommoditiesView.as_view(), name="commodities"),
     path("markets/", MarketsView.as_view(), name="markets"),
     path("varieties/", VarietiesView.as_view(), name="varieties"),

@@ -1,0 +1,2 @@
+runs_total,complete_runs,failed_runs,partial_runs,interrupted_runs,total_acquired_record_occurrences,unique_exact_series,incomplete_identity_series,retrieval_timestamps,source_publication_timestamps,source_publication_missing,source_revision_timestamps,source_revision_missing,earliest_first_seen_at_utc,latest_first_seen_at_utc,latest_retrieval_at_utc,status
+0,0,0,0,0,0,0,0,0,0,0,0,0,,,,no_live_acquisitions

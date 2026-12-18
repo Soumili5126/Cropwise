@@ -33,6 +33,7 @@ from ml_engine.prediction.exceptions import (
 from ml_engine.prediction.prediction_service import PredictionService
 
 from . import catalog
+from .district_availability import build_catalogue
 from .catalog import CatalogError
 from .serializers import DistrictExplorerRequestSerializer, DistrictExplorerSerializer, PredictionRequestSerializer
 from .research_progress import build_research_progress
@@ -90,6 +91,14 @@ class HealthView(APIView):
 
     def get(self, request):
         return Response({"success": True, "data": {"status": "ok", "service": "crop-price-prediction-api"}})
+
+
+class DistrictAvailabilityView(APIView):
+    authentication_classes = []
+    permission_classes = []
+
+    def get(self, request):
+        return Response({"success": True, "data": build_catalogue()})
 
 
 class CommoditiesView(APIView):

@@ -1,0 +1,29 @@
+{
+  "boundary_status": "not_prespecified_without_qualified_post_holdout_data",
+  "final_holdout_end": null,
+  "final_holdout_start": null,
+  "forecast_results": "not_run",
+  "horizons": [
+    1,
+    7
+  ],
+  "metrics": [
+    "mae",
+    "rmse",
+    "mape_excluding_zero",
+    "forecast_count",
+    "large_change_secondary"
+  ],
+  "minimum_final_pairs": 15,
+  "minimum_train_pairs": 50,
+  "minimum_validation_pairs": 15,
+  "models": [
+    "persistence",
+    "training_median",
+    "seasonal_naive",
+    "xgboost_if_features_qualified"
+  ],
+  "old_holdout_policy": "No Stage 3.1 or 3.2 inspected holdout is treated as new final test",
+  "population": "Stage 3.1 eligible exact onion district/market/variety/grade series; excludes Kolkata and bounded samples",
+  "status": "deferred_no_qualified_issue_time_price_feed"
+}

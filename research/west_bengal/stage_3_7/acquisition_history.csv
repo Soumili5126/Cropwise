@@ -1,0 +1,3 @@
+run_id,status,records,new,identical,revised_values,source_metadata_changed,identity_incomplete,latest_retrieval_at_utc,started_at_utc,completed_at_utc,source_id,page_count,records_archived,query_parameters
+20261215T114543433874Z,complete,6,6,0,0,0,0,2026-12-15T11:45:43.959472+00:00,2026-12-15T11:45:43.434295+00:00,,35985678-0d79-46b4-9ed6-6f13308a1d24,1,6,"{""commodity"": ""Onion"", ""district"": ""Nadia"", ""state"": ""West Bengal""}"
+20261215T114724985440Z,complete,6,0,6,0,0,0,2026-12-15T11:47:25.576385+00:00,2026-12-15T11:47:24.986196+00:00,,35985678-0d79-46b4-9ed6-6f13308a1d24,1,6,"{""commodity"": ""Onion"", ""district"": ""Nadia"", ""state"": ""West Bengal""}"
