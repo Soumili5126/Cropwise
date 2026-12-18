@@ -284,7 +284,7 @@ export default function App() {
 
   return <div className="app-shell">
     <aside className="sidebar">
-      <button type="button" className="brand-lockup" onClick={() => setPage('overview')} aria-label="Cropwise overview"><span className="brand-mark"><Icon name="leaf" size={23} /></span><span><strong>Cropwise</strong><small>PRICE INTELLIGENCE</small></span></button>
+      <button type="button" className="brand-lockup" onClick={() => setPage('overview')} aria-label="Cropwise overview"><span className="brand-mark"><Icon name="leaf" size={23} /></span><span><strong>Cropwise</strong><small>By Webguru Infosystems</small></span></button>
       <p className="side-section-label">WORKSPACE</p>
       <nav className="side-nav" aria-label="Main navigation">{NAV_ITEMS.map((item) => <button key={item.id} type="button" className={`nav-item ${page === item.id ? 'active' : ''}`} aria-current={page === item.id ? 'page' : undefined} onClick={() => setPage(item.id)}><span className="nav-dot"><Icon name={item.icon} size={18} /></span><span>{item.label}</span>{page === item.id && <span className="nav-arrow">›</span>}</button>)}</nav>
       <div className="sidebar-note"><span className="note-icon"><Icon name="pin" size={17} /></span><div><strong>Kolkata District</strong><span>West Bengal, India</span></div></div>
