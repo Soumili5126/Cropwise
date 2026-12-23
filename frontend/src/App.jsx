@@ -25,6 +25,8 @@ function Icon({ name, size = 20, strokeWidth = 1.8 }) {
     chevron: <path d="m7 10 5 5 5-5" />,
     alert: <><path d="M10.3 3.9 2.7 17a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" /><path d="M12 9v4" /><path d="M12 17h.01" /></>,
     pin: <><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></>,
+    menu: <><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></>,
+    close: <><path d="m6 6 12 12" /><path d="M18 6 6 18" /></>,
   }
   return <svg {...common}>{paths[name]}</svg>
 }
@@ -237,6 +239,7 @@ export default function App() {
   const [catalogError, setCatalogError] = useState(null)
   const [predictionError, setPredictionError] = useState(null)
   const [result, setResult] = useState(null)
+  const [sidebarOpen, setSidebarOpen] = useState(false)
 
   const checkHealth = async () => {
     setApiState('checking')
@@ -284,10 +287,11 @@ export default function App() {
   const pageName = NAV_ITEMS.find((item) => item.id === page)?.label || 'Overview'
 
   return <div className="app-shell">
-    <aside className="sidebar">
-      <button type="button" className="brand-lockup" onClick={() => setPage('overview')} aria-label="Cropwise overview"><span className="brand-mark"><Icon name="leaf" size={23} /></span><span><strong>Cropwise</strong><small>By Webguru Infosystems</small></span></button>
+    {sidebarOpen && <div className="sidebar-overlay" onClick={() => setSidebarOpen(false)} aria-hidden="true" />}
+    <aside className={`sidebar ${sidebarOpen ? 'open' : ''}`} id="sidebar">
+      <button type="button" className="brand-lockup" onClick={() => { setPage('overview'); setSidebarOpen(false) }} aria-label="Cropwise overview"><span className="brand-mark"><Icon name="leaf" size={23} /></span><span><strong>Cropwise</strong><small>By Webguru Infosystems</small></span></button>
       <p className="side-section-label">WORKSPACE</p>
-      <nav className="side-nav" aria-label="Main navigation">{NAV_ITEMS.map((item) => <button key={item.id} type="button" className={`nav-item ${page === item.id ? 'active' : ''}`} aria-current={page === item.id ? 'page' : undefined} onClick={() => setPage(item.id)}><span className="nav-dot"><Icon name={item.icon} size={18} /></span><span>{item.label}</span>{page === item.id && <span className="nav-arrow">›</span>}</button>)}</nav>
+      <nav className="side-nav" aria-label="Main navigation">{NAV_ITEMS.map((item) => <button key={item.id} type="button" className={`nav-item ${page === item.id ? 'active' : ''}`} aria-current={page === item.id ? 'page' : undefined} onClick={() => { setPage(item.id); setSidebarOpen(false) }}><span className="nav-dot"><Icon name={item.icon} size={18} /></span><span>{item.label}</span>{page === item.id && <span className="nav-arrow">›</span>}</button>)}</nav>
       <div className="sidebar-note"><span className="note-icon"><Icon name="pin" size={17} /></span><div><strong>Kolkata District</strong><span>West Bengal, India</span></div></div>
       <div className="sidebar-bottom"><span className="leaf-line"><Icon name="leaf" size={17} /> Cropwise price intelligence</span><span>Crop Price Prediction · v1.0</span></div>
     </aside>
@@ -299,7 +303,9 @@ export default function App() {
           </span>
           <strong>Cropwise</strong>
         </div>
-        <nav className="breadcrumb" aria-label="Breadcrumb"><button type="button" onClick={() => setPage('overview')}>Cropwise</button> <span aria-hidden="true">/</span> <span aria-current="page" className="breadcrumb-current">{pageName}</span></nav></header>
+        <nav className="breadcrumb" aria-label="Breadcrumb"><button type="button" onClick={() => setPage('overview')}>Cropwise</button> <span aria-hidden="true">/</span> <span aria-current="page" className="breadcrumb-current">{pageName}</span></nav>
+        <button type="button" className="mobile-menu-button" onClick={() => setSidebarOpen((open) => !open)} aria-expanded={sidebarOpen} aria-controls="sidebar" aria-label={sidebarOpen ? 'Close menu' : 'Open menu'}><Icon name={sidebarOpen ? 'close' : 'menu'} size={20} /></button>
+      </header>
       {page === 'overview' && <OverviewPage commodities={commodities} onForecast={goToForecast} />}
       {page === 'forecast' && <ForecastPage {...{ apiState, checkHealth, commodities, commodity, setCommodity, market, setMarket, markets, variety, setVariety, varieties, horizon, setHorizon, loading, catalogError, predictionError, result, setResult, setPredictionError, canPredict, handlePrediction }} />}
       {page === 'markets' && <Suspense fallback={<section className="panel loading-page" role="status">Loading market price tools…</section>}><MarketPricesPage commodities={commodities} /></Suspense>}
